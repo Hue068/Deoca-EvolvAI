@@ -4,13 +4,13 @@ import type { Location } from './types';
 export const MIN_REPORTING_SIZE = 5;
 
 /**
- * Eligible engineers per work location, used only to compute participation rates.
+ * Eligible engineers per region, used only to compute participation rates.
  * PLACEHOLDER: illustrative numbers, replace with real headcount.
  */
 export const HEADCOUNT_BY_LOCATION: Record<Location, number> = {
-  office: 30,
-  site_near: 25,
-  site_far: 40,
+  mountain: 75,
+  central: 24,
+  south: 60,
 };
 
 export const STORAGE_KEY = 'hai-dashboard-responses-v1';

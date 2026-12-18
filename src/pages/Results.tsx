@@ -8,26 +8,22 @@ import { evaluateRules, type RuleResult } from '../lib/diagnostics';
 import { downloadAggregatedCsv } from '../lib/exportCsv';
 import { formatValue, participationByLocation, recordSeries, surveyMetric } from '../lib/metrics';
 import { HIDDEN_TEXT, type Filter } from '../lib/privacy';
-import { clearLocalResponses, DEMO, loadLocalResponses, loadSourceMode, saveSourceMode, type DataSourceMode } from '../lib/store';
+import { clearLocalResponses, DEMO, loadLocalResponses, type DataSourceMode } from '../lib/store';
 
-const ROUND_SHORT: Record<Round, string> = { 0: 'Baseline', 6: 'Tháng 6', 12: 'Tháng 12' };
-/** Overconfidence flag on the gap view: self-efficacy minus pass rate, in points. ASSUMPTION. */
+const ROUND_SHORT: Record<Round, string> = { 0: 'Baseline', 6: 'Month 6', 12: 'Month 12' };
+/** Overconfidence flag on the gap view: self-efficacy minus pass rate, in points. */
 const GAP_ATTENTION = 20;
 
-const hiddenLabel = (reason?: string) => (reason === 'subtraction' ? 'Ẩn để tránh suy ra nhóm dưới 5' : HIDDEN_TEXT);
+const hiddenLabel = (reason?: string) => (reason === 'subtraction' ? 'Hidden so a group under 5 cannot be worked out' : HIDDEN_TEXT);
 
 export default function Results() {
-  const [mode, setMode] = useState<DataSourceMode>(loadSourceMode());
+  // Always open on the illustrative data, so a first-time visitor sees a filled dashboard.
+  const [mode, setMode] = useState<DataSourceMode>('demo');
   const [localVersion, setLocalVersion] = useState(0);
   const [filter, setFilter] = useState<Filter>({ round: 12, group: 'all', location: 'all' });
 
   const responses: SurveyResponse[] = useMemo(() => (mode === 'demo' ? DEMO.responses : loadLocalResponses()), [mode, localVersion]);
   const records: OrgRecords | null = mode === 'demo' ? DEMO.records : null;
-
-  const switchMode = (m: DataSourceMode) => {
-    setMode(m);
-    saveSourceMode(m);
-  };
 
   const round = filter.round === 'all' ? 12 : filter.round;
   const cell: Filter = { ...filter, round };
@@ -36,32 +32,42 @@ export default function Results() {
 
   return (
     <div className="page">
-      {mode === 'demo' && (
-        <div className="demo-banner" role="status">
-          <strong>Dữ liệu minh họa, không phải dữ liệu của Deo Ca</strong>
-          <span> · 120 phản hồi giả lập để thử dashboard.</span>
+      {mode === 'local' && (
+        <div className="demo-banner local" role="status">
+          <strong>Data on this device only.</strong>
+          <span>
+            {' '}
+            These are the answers saved in this browser on this device. Nothing is sent to a server, so this mode cannot be
+            used for a real survey: answers from other devices are not included.
+          </span>
         </div>
       )}
       <div className="results-head">
-        <h1>Kết quả tổng hợp</h1>
-        <div className="source-toggle" role="group" aria-label="Nguồn dữ liệu">
-          <button type="button" className={`btn ${mode === 'demo' ? 'btn-primary' : 'btn-secondary'}`} aria-pressed={mode === 'demo'} onClick={() => switchMode('demo')}>
-            Dữ liệu minh họa
+        <h1>
+          Aggregated results
+        </h1>
+        <div className="source-toggle" role="group" aria-label="Data source">
+          <button type="button" className={`btn ${mode === 'demo' ? 'btn-primary' : 'btn-secondary'}`} aria-pressed={mode === 'demo'} onClick={() => setMode('demo')}>
+            Illustrative data
           </button>
-          <button type="button" className={`btn ${mode === 'local' ? 'btn-primary' : 'btn-secondary'}`} aria-pressed={mode === 'local'} onClick={() => switchMode('local')}>
-            Dữ liệu thu trên máy này
+          <button type="button" className={`btn ${mode === 'local' ? 'btn-primary' : 'btn-secondary'}`} aria-pressed={mode === 'local'} onClick={() => setMode('local')}>
+            Answers saved on this device
           </button>
         </div>
       </div>
-
-      <p className="muted">
-        Đang dùng {responses.length} phản hồi. Mọi số liệu dưới {MIN_REPORTING_SIZE} phản hồi đều bị ẩn. Thay đổi so với
-        baseline được tính trên cùng nhóm và nơi làm việc.
+      <p className="muted small">
+        "Answers saved on this device" shows only the surveys completed in this browser. They are stored locally and never
+        sent anywhere.
       </p>
 
-      <form className="filters" onSubmit={(e) => e.preventDefault()} aria-label="Bộ lọc">
+      <p className="muted">
+        Using {responses.length} responses. Any figure based on fewer than {MIN_REPORTING_SIZE} responses is hidden. Change vs
+        baseline compares the same group and region.
+      </p>
+
+      <form className="filters" onSubmit={(e) => e.preventDefault()} aria-label="Filters">
         <div className="field">
-          <label htmlFor="f-round">Đợt đo</label>
+          <label htmlFor="f-round">Measurement round</label>
           <select id="f-round" value={String(filter.round)} onChange={(e) => setFilter({ ...filter, round: Number(e.target.value) as Round })}>
             {ROUNDS.map((r) => (
               <option key={r.id} value={r.id}>{r.label}</option>
@@ -69,26 +75,26 @@ export default function Results() {
           </select>
         </div>
         <div className="field">
-          <label htmlFor="f-group">Nhóm người dùng</label>
+          <label htmlFor="f-group">User group</label>
           <select id="f-group" value={filter.group} onChange={(e) => setFilter({ ...filter, group: e.target.value as Filter['group'] })}>
-            <option value="all">Tất cả nhóm</option>
+            <option value="all">All groups</option>
             {USER_GROUPS.map((g) => (
               <option key={g.id} value={g.id}>{g.label}</option>
             ))}
           </select>
         </div>
         <div className="field">
-          <label htmlFor="f-loc">Nơi làm việc</label>
+          <label htmlFor="f-loc">Region</label>
           <select id="f-loc" value={filter.location} onChange={(e) => setFilter({ ...filter, location: e.target.value as Filter['location'] })}>
-            <option value="all">Tất cả nơi làm việc</option>
+            <option value="all">All regions</option>
             {LOCATIONS.map((l) => (
               <option key={l.id} value={l.id}>{l.label}</option>
             ))}
           </select>
         </div>
         <div className="field export">
-          <button type="button" className="btn btn-secondary" onClick={() => downloadAggregatedCsv(responses, `ket-qua-tong-hop-${mode}.csv`)}>
-            Tải CSV tổng hợp
+          <button type="button" className="btn btn-secondary" onClick={() => downloadAggregatedCsv(responses, `aggregated-results-${mode}.csv`)}>
+            Download aggregated CSV
           </button>
         </div>
       </form>
@@ -96,13 +102,13 @@ export default function Results() {
       <section aria-labelledby="diag-title" className="panel">
         <h2 id="diag-title">Diagnostic rules</h2>
         <p className="muted">
-          Đọc kết quả của bộ lọc hiện tại ({ROUND_SHORT[round]} so với baseline) và gợi ý hành động. Ngưỡng là giả định của
-          bản mẫu: self-efficacy tăng từ {THRESHOLDS.seRisePoints} điểm, hành vi đổi từ {THRESHOLDS.behaviourChangePct} điểm
-          %, thriving giảm từ {Math.abs(THRESHOLDS.thrivingFall)} điểm.
+          Reads the results for the current filter ({ROUND_SHORT[round]} vs baseline) and suggests an action. Thresholds:
+          self-efficacy rises by {THRESHOLDS.seRisePoints}+ points, behaviour changes by {THRESHOLDS.behaviourChangePct}+
+          percentage points, thriving falls by {Math.abs(THRESHOLDS.thrivingFall)}+ points.
         </p>
         <RuleList results={diagnostics} />
         <details className="group-scan">
-          <summary>Xem quy tắc 1 và 2 theo từng nhóm người dùng</summary>
+          <summary>Show rules 1 and 2 for each user group</summary>
           {groupScan.map(({ group, results }) => (
             <div key={group.id} className="scan-block">
               <h3>{group.label}</h3>
@@ -115,12 +121,12 @@ export default function Results() {
       <section aria-labelledby="gap-title" className="panel">
         <h2 id="gap-title">Confidence vs verification gap</h2>
         <p className="muted">
-          Mức tự tin kiểm tra kết quả AI (0–100) đặt cạnh tỷ lệ làm đúng bài kiểm tra (%), {ROUND_SHORT[round]}, nơi làm
-          việc: {filter.location === 'all' ? 'tất cả' : LOCATIONS.find((l) => l.id === filter.location)?.label}. Chênh lệch từ{' '}
-          {GAP_ATTENTION} điểm được đánh dấu là rủi ro tự tin quá mức (ngưỡng giả định).
+          Self-efficacy in verifying AI output (0–100) next to the verification exercise pass rate (%), {ROUND_SHORT[round]},
+          region: {filter.location === 'all' ? 'all' : LOCATIONS.find((l) => l.id === filter.location)?.label}. A gap of{' '}
+          {GAP_ATTENTION}+ points is flagged as an overconfidence risk.
         </p>
         <PairedBars
-          rows={[{ id: 'all' as const, label: 'Tất cả nhóm' }, ...USER_GROUPS.map((g) => ({ id: g.id, label: g.label }))].map((g) => {
+          rows={[{ id: 'all' as const, label: 'All groups' }, ...USER_GROUPS.map((g) => ({ id: g.id, label: g.label }))].map((g) => {
             const f: Filter = { ...cell, group: g.id };
             const se = surveyMetric(responses, f, 'seVerify');
             const pass = surveyMetric(responses, f, 'exercisePass');
@@ -132,12 +138,12 @@ export default function Results() {
       </section>
 
       <section aria-labelledby="part-title" className="panel">
-        <h2 id="part-title">Tỷ lệ tham gia theo nơi làm việc, {ROUND_SHORT[round]}</h2>
-        <p className="muted">Số phản hồi chia cho số kỹ sư thuộc diện khảo sát (số kỹ sư là số giả định, sửa trong src/data/config.ts). Thứ tự cố định, không xếp hạng.</p>
+        <h2 id="part-title">Participation by region, {ROUND_SHORT[round]}</h2>
+        <p className="muted">Responses divided by the number of eligible engineers in each region. Fixed order, not a ranking.</p>
         <Participation responses={responses} round={round} />
       </section>
 
-      <h2 className="section-title">Chỉ số</h2>
+      <h2 className="section-title">Indicators</h2>
       <div className="cards">
         {INDICATORS.map((ind) =>
           ind.source === 'survey' ? (
@@ -156,13 +162,13 @@ export default function Results() {
             type="button"
             className="btn btn-secondary"
             onClick={() => {
-              if (window.confirm('Xóa toàn bộ phản hồi đã lưu trên trình duyệt này?')) {
+              if (window.confirm('Delete all answers saved in this browser?')) {
                 clearLocalResponses();
                 setLocalVersion((v) => v + 1);
               }
             }}
           >
-            Xóa dữ liệu thu trên máy này
+            Delete answers saved on this device
           </button>
         </p>
       )}
@@ -177,18 +183,17 @@ function RuleList({ results, compact }: { results: RuleResult[]; compact?: boole
         <li key={r.rule.id} className={`rule rule-${r.state}`}>
           <div className="rule-head">
             <span className="rule-badge">
-              {r.state === 'triggered' ? '⚠ Cần hành động' : r.state === 'not_triggered' ? '✓ Chưa khớp' : '… Chưa đủ dữ liệu'}
+              {r.state === 'triggered' ? '⚠ Action needed' : r.state === 'not_triggered' ? '✓ Not matched' : '… Not enough data'}
             </span>
             <strong>
-              Quy tắc {r.rule.id.slice(1)}: Nếu {r.rule.condition.toLowerCase()}
+              Rule {r.rule.id.slice(1)}: If {r.rule.condition}
             </strong>
-            {r.rule.status === 'draft' && <span className="tag">Draft, chưa có trong Week 8</span>}
           </div>
           <p className="rule-evidence">{r.evidence}</p>
           {r.state === 'triggered' && (
             <p className="rule-action">
               {!compact && <>{r.rule.meaning} </>}
-              <strong>Hành động: {r.rule.action}</strong>
+              <strong>Action: {r.rule.action}</strong>
             </p>
           )}
         </li>
@@ -199,39 +204,43 @@ function RuleList({ results, compact }: { results: RuleResult[]; compact?: boole
 
 function Participation({ responses, round }: { responses: SurveyResponse[]; round: Round }) {
   const rows = participationByLocation(responses, round, LOCATIONS.map((l) => l.id));
-  const office = rows.find((r) => r.location === 'office');
+  const others = rows.filter((r) => !LOCATIONS.find((l) => l.id === r.location)!.remote);
+  const othersN = others.reduce((a, r) => a + r.n, 0);
+  const othersRate = othersN >= MIN_REPORTING_SIZE ? (100 * othersN) / others.reduce((a, r) => a + r.headcount, 0) : null;
   return (
-    <table className="data-table">
-      <thead>
-        <tr>
-          <th scope="col">Nơi làm việc</th>
-          <th scope="col">Tỷ lệ tham gia</th>
-          <th scope="col">Ghi chú</th>
-        </tr>
-      </thead>
-      <tbody>
-        {rows.map((r) => {
-          const label = LOCATIONS.find((l) => l.id === r.location)!.label;
-          const low = r.location === 'site_far' && office?.rate != null && (r.rate === null || r.rate < office.rate);
-          return (
-            <tr key={r.location}>
-              <th scope="row">{label}</th>
-              <td>
-                {r.rate === null ? (
-                  <span className="muted">{HIDDEN_TEXT}</span>
-                ) : (
-                  <span className="bar-cell">
-                    <span className={`hbar ${low ? 'red' : 'navy'}`} style={{ width: `${Math.min(100, r.rate)}%` }} />
-                    <span>{formatValue(r.rate, 0, '%')}</span>
-                  </span>
-                )}
-              </td>
-              <td>{low ? <span className="attention-text">⚠ Thấp hơn văn phòng (xem quy tắc 3)</span> : ''}</td>
-            </tr>
-          );
-        })}
-      </tbody>
-    </table>
+    <div className="table-wrap">
+      <table className="data-table">
+        <thead>
+          <tr>
+            <th scope="col">Region</th>
+            <th scope="col">Participation</th>
+            <th scope="col">Note</th>
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map((r) => {
+            const loc = LOCATIONS.find((l) => l.id === r.location)!;
+            const low = loc.remote && r.rate !== null && othersRate !== null && r.rate < othersRate;
+            return (
+              <tr key={r.location}>
+                <th scope="row">{loc.label}</th>
+                <td>
+                  {r.rate === null ? (
+                    <span className="muted">{HIDDEN_TEXT}</span>
+                  ) : (
+                    <span className="bar-cell">
+                      <span className={`hbar ${low ? 'red' : 'navy'}`} style={{ width: `${Math.min(100, r.rate) * 2}px` }} />
+                      <span>{formatValue(r.rate, 0, '%')}</span>
+                    </span>
+                  )}
+                </td>
+                <td>{low ? <span className="attention-text">⚠ Lower than the other regions ({formatValue(othersRate, 0, '%')}), see rule 3</span> : ''}</td>
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
+    </div>
   );
 }
 
@@ -244,23 +253,23 @@ function maxFor(m: MetricDef): number {
 function changeText(delta: number, digits: number, unit: string, direction: Indicator['direction']) {
   const sign = delta > 0 ? '+' : '';
   const word =
-    direction === 'neutral' || delta === 0 ? '' : (delta > 0) === (direction === 'up') ? ' (theo hướng tốt)' : ' (ngược hướng mong muốn)';
-  return `${sign}${formatValue(delta, digits, unit === '%' ? ' điểm %' : unit === '/100' ? ' điểm' : unit === '/5' ? '' : unit)} so với baseline${word}`;
+    direction === 'neutral' || delta === 0 ? '' : (delta > 0) === (direction === 'up') ? ' (improving)' : ' (worsening)';
+  return `${sign}${formatValue(delta, digits, unit === '%' ? ' pp' : unit === '/100' ? ' pts' : unit === '/5' ? '' : unit)} vs baseline${word}`;
 }
 
 function CardHead({ ind }: { ind: Indicator }) {
   return (
     <header className="card-head">
       <p className="card-kicker">
-        {ind.supplementary ? 'Bổ sung' : `Chỉ số ${ind.id}`} · {ind.construct}
+        {ind.supplementary ? 'Supplementary' : `Indicator ${ind.id}`} · {ind.construct}
       </p>
-      <h3>{ind.nameVi}</h3>
+      <h3>{ind.nameEn}</h3>
       <p className="tags">
         {ind.pillars.map((p) => (
           <span key={p} className="tag" title={PILLARS[p]}>{p}</span>
         ))}
         <span className="tag">AMO: {ind.amo}</span>
-        <span className="tag">Đo: {ind.whenMeasured}</span>
+        <span className="tag">Measured: {ind.whenMeasured}</span>
       </p>
     </header>
   );
@@ -268,7 +277,6 @@ function CardHead({ ind }: { ind: Indicator }) {
 
 function SurveyCard({ ind, responses, filter }: { ind: Indicator; responses: SurveyResponse[]; filter: Filter }) {
   const round = filter.round as Round;
-  const offSchedule = ind.scheduledRounds && !ind.scheduledRounds.includes(round);
   return (
     <article className="card">
       <CardHead ind={ind} />
@@ -294,7 +302,7 @@ function SurveyCard({ ind, responses, filter }: { ind: Indicator; responses: Sur
                 <p className="metric-value">{formatValue(now.value, m.digits, m.unit)}</p>
                 <p className="metric-change">
                   {round === 0
-                    ? 'Đây là đợt baseline'
+                    ? 'This is the baseline round'
                     : base.visible && now.value !== null && base.value !== null
                       ? changeText(now.value - base.value, m.digits, m.unit, ind.direction)
                       : `Baseline: ${hiddenLabel(base.reason)}`}
@@ -303,13 +311,12 @@ function SurveyCard({ ind, responses, filter }: { ind: Indicator; responses: Sur
             ) : (
               <p className="metric-hidden">{hiddenLabel(now.reason)}</p>
             )}
-            <MiniBars data={series} max={max} digits={m.digits} title={`${m.label} qua các đợt đo`} />
+            <MiniBars data={series} max={max} digits={m.digits} title={`${m.label} by measurement round`} />
           </div>
         );
       })}
-      {offSchedule && <p className="note">Theo kế hoạch, chỉ số này đo vào: {ind.whenMeasured}. Bản mẫu hỏi ở mọi đợt.</p>}
-      {ind.id === '10' || ind.id === 'S2' ? <p className="note">Số tự báo cáo, không dùng để đánh giá cá nhân.</p> : null}
-      {ind.prototypeNote && <p className="note">{ind.prototypeNote}</p>}
+      {ind.id === '10' || ind.id === 'S2' ? <p className="note">Self-reported; never used to evaluate individuals.</p> : null}
+      {ind.note && <p className="note">{ind.note}</p>}
     </article>
   );
 }
@@ -319,7 +326,7 @@ function RecordCard({ ind, records }: { ind: Indicator; records: OrgRecords | nu
     <article className="card">
       <CardHead ind={ind} />
       {!records ? (
-        <p className="metric-hidden">Chưa có dữ liệu hồ sơ. Chỉ số này lấy từ {ind.howMeasured}, chỉ có trong dữ liệu minh họa.</p>
+        <p className="metric-hidden">No record data. This indicator comes from {ind.howMeasured} and exists only in the illustrative data.</p>
       ) : (
         ind.metrics.map((m) => {
           const s = recordSeries(records, m.key);
@@ -336,15 +343,15 @@ function RecordCard({ ind, records }: { ind: Indicator; records: OrgRecords | nu
                 data={s.labels.map((l, i) => ({ label: l, value: s.values[i], kind: i === 0 ? 'baseline' : 'main', highlight: i === s.values.length - 1 }))}
                 max={max}
                 digits={m.digits}
-                title={`${m.label} theo thời gian`}
+                title={`${m.label} over time`}
               />
             </div>
           );
         })
       )}
-      {records && ind.id === '11' && <p className="note">JD đã cập nhật: {records.jdUpdated[records.jdUpdated.length - 1] ? 'Có' : 'Chưa'}</p>}
-      <p className="note">Dữ liệu cấp tổ chức ({ind.howMeasured}), không chia theo bộ lọc nhóm hay nơi làm việc.</p>
-      {ind.prototypeNote && <p className="note">{ind.prototypeNote}</p>}
+      {records && ind.id === '11' && <p className="note">JD updated: {records.jdUpdated[records.jdUpdated.length - 1] ? 'Yes' : 'Not yet'}</p>}
+      <p className="note">Organisation-level data ({ind.howMeasured}); not split by user group or region.</p>
+      {ind.note && <p className="note">{ind.note}</p>}
     </article>
   );
 }
@@ -352,14 +359,14 @@ function RecordCard({ ind, records }: { ind: Indicator; records: OrgRecords | nu
 function DataRules() {
   return (
     <section aria-labelledby="rules-title" className="panel">
-      <h2 id="rules-title">Quy tắc dữ liệu</h2>
+      <h2 id="rules-title">Data rules</h2>
       <ul>
-        <li><strong>Ẩn danh:</strong> không thu tên, email, mã nhân viên, IP, dấu vết thiết bị hay thời điểm trả lời. Chỉ dùng localStorage để lưu câu trả lời trên máy, không dùng cookie.</li>
-        <li><strong>Cỡ nhóm tối thiểu:</strong> không hiển thị số liệu nào cho tổ hợp bộ lọc dưới {MIN_REPORTING_SIZE} phản hồi. Một ô cũng bị ẩn nếu hiển thị nó sẽ cho phép trừ ra một nhóm dưới {MIN_REPORTING_SIZE} người.</li>
-        <li><strong>Chỉ số liệu tổng hợp:</strong> không có trang hay file xuất nào liệt kê từng câu trả lời. File CSV chỉ gồm các ô tổng hợp đã qua quy tắc cỡ nhóm.</li>
-        <li><strong>Không dùng làm KPI cá nhân:</strong> không xếp hạng người, đội dưới {MIN_REPORTING_SIZE} người hay công trường; không có bảng xếp hạng.</li>
-        <li><strong>Thời gian tự báo cáo:</strong> số giờ và % thời gian là số tự báo cáo, luôn được ghi rõ và không bao giờ dùng để đánh giá cá nhân.</li>
-        <li><strong>Thang đo:</strong> adapted from Bandura (2006), Porath et al. (2012) và bảng hỏi do nhóm tự viết. Các thang đo chưa được kiểm định cho bối cảnh này.</li>
+        <li><strong>Anonymous:</strong> no name, email, employee ID, IP address, device fingerprint or time of answering. Work location is a broad region, not a project. Answers are kept only in the browser's localStorage; no cookies.</li>
+        <li><strong>Minimum group size:</strong> no figure is shown for a filter combination with fewer than {MIN_REPORTING_SIZE} responses. A cell is also hidden if showing it would let someone work out a group of fewer than {MIN_REPORTING_SIZE} by subtraction.</li>
+        <li><strong>Aggregates only:</strong> no page or export lists individual answers. The CSV contains only aggregated cells that pass the size rule.</li>
+        <li><strong>No individual KPI:</strong> people, teams under {MIN_REPORTING_SIZE} people and sites are never ranked; there are no leaderboards.</li>
+        <li><strong>Self-reported time:</strong> hours and % of time are self-reported, always labelled as such, and never used to evaluate individuals.</li>
+        <li><strong>Scales:</strong> adapted from Bandura (2006), Porath et al. (2012) and a group-written questionnaire. They have not been tested for reliability or validity in this setting.</li>
       </ul>
     </section>
   );

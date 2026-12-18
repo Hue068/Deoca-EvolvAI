@@ -1,7 +1,7 @@
 import { useRef, useState, type FormEvent } from 'react';
 import Logo from '../components/Logo';
 import { EXERCISES, LIKERT_ITEMS, LIKERT_LABELS } from '../data/survey';
-import { SURVEY_TASKS, TASK_LABELS_VI } from '../data/tasks';
+import { SURVEY_TASKS } from '../data/tasks';
 import { LOCATIONS, ROUNDS, USER_GROUPS, type Location, type Round, type UserGroup } from '../data/types';
 import { saveResponse } from '../lib/store';
 
@@ -9,12 +9,14 @@ type Step = 'start' | 'se' | 'ex' | 'likert' | 'hours' | 'thanks';
 const SECTIONS: Step[] = ['se', 'ex', 'likert', 'hours'];
 const SECTION_NAMES: Record<string, string> = {
   se: 'AI self-efficacy',
-  ex: 'Bài kiểm tra kết quả AI',
-  likert: 'Thriving, vai trò và công bằng',
-  hours: 'Thời gian (tự báo cáo)',
+  ex: 'Verifying AI output',
+  likert: 'Thriving, role and fairness',
+  hours: 'Time (self-reported)',
 };
+/** Start screen (3) + 2 per task + exercises + statements + time section (4). */
+const QUESTION_COUNT = 3 + 2 * SURVEY_TASKS.length + EXERCISES.length + LIKERT_ITEMS.length + 4;
 const SE_LEVELS = [0, 10, 20, 30, 40, 50, 60, 70, 80, 90, 100];
-const SE_ANCHORS: [string, string] = ['0 = Hoàn toàn không thể làm', '100 = Chắc chắn có thể làm'];
+const SE_ANCHORS: [string, string] = ['0 = Cannot do at all', '100 = Highly certain can do'];
 
 export default function Survey() {
   const [step, setStep] = useState<Step>('start');
@@ -29,7 +31,7 @@ export default function Survey() {
   const [hoursSaved, setHoursSaved] = useState('');
   const [hoursVerifying, setHoursVerifying] = useState('');
   const [timeShift, setTimeShift] = useState('');
-  const [peer, setPeer] = useState<'' | 'yes' | 'no'>('');
+  const [peer, setPeer] = useState<'' | 'colleague' | 'trainer'>('');
   const [error, setError] = useState('');
   const headingRef = useRef<HTMLHeadingElement>(null);
 
@@ -44,14 +46,14 @@ export default function Survey() {
 
   const submitStart = (e: FormEvent) => {
     e.preventDefault();
-    if (!group || !location || round === '') return setError('Vui lòng chọn đủ nhóm người dùng, nơi làm việc và đợt đo.');
+    if (!group || !location || round === '') return setError('Please choose a user group, a region and a measurement round.');
     go('se');
   };
 
   const submitSe = (e: FormEvent) => {
     e.preventDefault();
     const missing = SURVEY_TASKS.filter((t) => seUse[t.id] === undefined || seVerify[t.id] === undefined).length;
-    if (missing) return setError(`Còn ${missing} việc chưa trả lời đủ hai câu.`);
+    if (missing) return setError(`${missing} task(s) still need both answers.`);
     go('ex');
   };
 
@@ -59,7 +61,7 @@ export default function Survey() {
     e.preventDefault();
     if (!exSubmitted) {
       const missing = EXERCISES.filter((x) => choices[x.id] === undefined).length;
-      if (missing) return setError(`Còn ${missing} bài chưa chọn đáp án.`);
+      if (missing) return setError(`${missing} exercise(s) still need an answer.`);
       setError('');
       setExSubmitted(true);
       return;
@@ -70,7 +72,7 @@ export default function Survey() {
   const submitLikert = (e: FormEvent) => {
     e.preventDefault();
     const missing = LIKERT_ITEMS.filter((i) => likert[i.id] === undefined).length;
-    if (missing) return setError(`Còn ${missing} câu chưa trả lời.`);
+    if (missing) return setError(`${missing} statement(s) still need an answer.`);
     go('hours');
   };
 
@@ -80,9 +82,9 @@ export default function Survey() {
     const hv = Number(hoursVerifying);
     const ts = Number(timeShift);
     if (hoursSaved === '' || hoursVerifying === '' || timeShift === '' || !peer)
-      return setError('Vui lòng trả lời đủ 4 câu.');
-    if ([hs, hv].some((v) => Number.isNaN(v) || v < 0 || v > 60)) return setError('Số giờ phải từ 0 đến 60.');
-    if (Number.isNaN(ts) || ts < 0 || ts > 100) return setError('Tỷ lệ thời gian phải từ 0 đến 100.');
+      return setError('Please answer all 4 questions.');
+    if ([hs, hv].some((v) => Number.isNaN(v) || v < 0 || v > 60)) return setError('Hours must be between 0 and 60.');
+    if (Number.isNaN(ts) || ts < 0 || ts > 100) return setError('The share of time must be between 0 and 100.');
     saveResponse({
       group: group as UserGroup,
       location: location as Location,
@@ -94,7 +96,7 @@ export default function Survey() {
       hoursSaved: hs,
       hoursVerifying: hv,
       timeShiftPct: ts,
-      learnedFromPeer: peer === 'yes',
+      learnedFrom: peer as 'colleague' | 'trainer',
     });
     go('thanks');
   };
@@ -108,12 +110,12 @@ export default function Survey() {
   const progress = sectionIndex >= 0 && (
     <div className="progress">
       <p className="progress-label">
-        Phần {sectionIndex + 1}/{SECTIONS.length}: {SECTION_NAMES[step]}
+        Section {sectionIndex + 1} of {SECTIONS.length}: {SECTION_NAMES[step]}
       </p>
       <div
         className="progress-track"
         role="progressbar"
-        aria-label="Tiến độ khảo sát"
+        aria-label="Survey progress"
         aria-valuemin={0}
         aria-valuemax={SECTIONS.length}
         aria-valuenow={sectionIndex + 1}
@@ -130,21 +132,28 @@ export default function Survey() {
           <Logo className="stage-logo" />
         </div>
         <h1 ref={headingRef} tabIndex={-1}>
-          Khảo sát ẩn danh
+          Anonymous survey
         </h1>
         <p>
-          Khoảng 10 phút. Không hỏi tên, email hay mã nhân viên. Bạn sẽ không thấy điểm cá nhân và kết quả chỉ được xem
-          theo nhóm từ 5 người trở lên.
+          {QUESTION_COUNT} questions in 4 short sections. We do not ask for your name, email or employee ID. You will not
+          see a personal score, and results are only shown for groups of 5 or more people.
         </p>
         <form onSubmit={submitStart} noValidate>
-          <ChoiceGroup legend="Bạn thuộc nhóm người dùng AI nào?" name="group" value={group} onChange={(v) => setGroup(v as UserGroup)}
+          <ChoiceGroup legend="Which user group are you in?" name="group" value={group} onChange={(v) => setGroup(v as UserGroup)}
             options={USER_GROUPS.map((g) => ({ value: g.id, label: g.label }))} />
-          <ChoiceGroup legend="Nơi làm việc chính của bạn" name="location" value={location} onChange={(v) => setLocation(v as Location)}
-            options={LOCATIONS.map((l) => ({ value: l.id, label: l.label }))} />
-          <ChoiceGroup legend="Đợt đo" name="round" value={round === '' ? '' : String(round)} onChange={(v) => setRound(Number(v) as Round)}
+          <div className="field">
+            <label htmlFor="location">Region you work in</label>
+            <select id="location" value={location} onChange={(e) => setLocation(e.target.value as Location)}>
+              <option value="">Choose a region</option>
+              {LOCATIONS.map((l) => (
+                <option key={l.id} value={l.id}>{l.label}</option>
+              ))}
+            </select>
+          </div>
+          <ChoiceGroup legend="Measurement round" name="round" value={round === '' ? '' : String(round)} onChange={(v) => setRound(Number(v) as Round)}
             options={ROUNDS.map((r) => ({ value: String(r.id), label: r.label }))} />
           {errorBox}
-          <button type="submit" className="btn btn-primary">Bắt đầu</button>
+          <button type="submit" className="btn btn-primary">Start</button>
         </form>
       </div>
     );
@@ -156,19 +165,19 @@ export default function Survey() {
         {progress}
         <h1 ref={headingRef} tabIndex={-1}>AI self-efficacy</h1>
         <p>
-          Với mỗi việc dưới đây: <strong>Bạn tự tin đến mức nào khi làm việc này?</strong> Hãy đánh giá mức bạn{' '}
-          <em>có thể làm được</em> ở thời điểm hiện tại, từ 0 (hoàn toàn không thể làm) đến 100 (chắc chắn có thể làm).
-          50 nghĩa là khá chắc có thể làm.
+          For each task below: <strong>How confident are you that you can do this?</strong> Rate how well you{' '}
+          <em>can do</em> it as of now, from 0 (cannot do at all) to 100 (highly certain can do). 50 means moderately
+          certain can do.
         </p>
         <form onSubmit={submitSe} noValidate>
           {SURVEY_TASKS.map((t) => (
             <div className="task-block" key={t.id}>
               <h2 className="task-title">
-                {TASK_LABELS_VI[t.id] ?? t.task} <span className="tag">Category {t.category}</span>
+                {t.task} <span className="tag">Category {t.category}</span>
               </h2>
-              <ScaleGroup legend="Tôi có thể dùng AI để làm việc này" name={`use-${t.id}`} levels={SE_LEVELS} anchors={SE_ANCHORS}
+              <ScaleGroup legend="I can use AI to do this task" name={`use-${t.id}`} levels={SE_LEVELS} anchors={SE_ANCHORS}
                 value={seUse[t.id]} onChange={(v) => setSeUse({ ...seUse, [t.id]: v })} />
-              <ScaleGroup legend="Tôi có thể kiểm tra và phát hiện lỗi trong kết quả AI cho việc này" name={`ver-${t.id}`} levels={SE_LEVELS} anchors={SE_ANCHORS}
+              <ScaleGroup legend="I can check AI output for this task and find its errors" name={`ver-${t.id}`} levels={SE_LEVELS} anchors={SE_ANCHORS}
                 value={seVerify[t.id]} onChange={(v) => setSeVerify({ ...seVerify, [t.id]: v })} />
             </div>
           ))}
@@ -183,13 +192,34 @@ export default function Survey() {
     return (
       <div className="page narrow">
         {progress}
-        <h1 ref={headingRef} tabIndex={-1}>Bài kiểm tra kết quả AI</h1>
-        <p>Mỗi đoạn dưới đây do AI soạn và có đúng một lỗi. Chọn dòng có lỗi. Đáp án hiện ra sau khi bạn nộp bài.</p>
+        <h1 ref={headingRef} tabIndex={-1}>Verifying AI output</h1>
+        <p>Each exercise shows the <strong>original data</strong> (measurements, test results) and an <strong>AI draft</strong> written from it. The AI draft has exactly one line that does not match the original data. Compare them and pick that line. The answers appear after you submit. All figures are illustrative.</p>
         <form onSubmit={submitEx} noValidate>
           {EXERCISES.map((x) => (
             <fieldset className="exercise" key={x.id} disabled={exSubmitted}>
               <legend>{x.title}</legend>
-              <p>{x.intro}</p>
+              <div className="source-doc">
+                <p className="doc-label">Original data: {x.source.title}</p>
+                <table className="source-table">
+                  <caption className="sr-only">{x.source.title}</caption>
+                  <thead>
+                    <tr>
+                      {x.source.columns.map((c) => (
+                        <th key={c} scope="col">{c}</th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {x.source.rows.map((row, ri) => (
+                      <tr key={ri}>
+                        {row.map((cellText, ci) => (ci === 0 ? <th key={ci} scope="row">{cellText}</th> : <td key={ci}>{cellText}</td>))}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+                {x.source.note && <p className="doc-note">{x.source.note}</p>}
+              </div>
+              <p className="doc-label">AI draft. {x.intro}</p>
               <div className="doc-snippet">
                 {x.lines.map((line, i) => {
                   const isAnswer = exSubmitted && i === x.answer;
@@ -198,17 +228,17 @@ export default function Survey() {
                     <label key={i} className={`snippet-line${choices[x.id] === i ? ' selected' : ''}${isAnswer ? ' correct' : ''}${isWrongPick ? ' wrong' : ''}`}>
                       <input type="radio" name={x.id} checked={choices[x.id] === i} onChange={() => setChoices({ ...choices, [x.id]: i })} />
                       <span className="line-no">({i + 1})</span> {line}
-                      {isAnswer && <span className="mark"> ✓ Dòng có lỗi</span>}
-                      {isWrongPick && <span className="mark"> Bạn đã chọn dòng này</span>}
+                      {isAnswer && <span className="mark"> ✓ This line has the error</span>}
+                      {isWrongPick && <span className="mark"> Your choice</span>}
                     </label>
                   );
                 })}
               </div>
-              {exSubmitted && <p className="explanation"><strong>Giải thích:</strong> {x.explanation}</p>}
+              {exSubmitted && <p className="explanation"><strong>Explanation:</strong> {x.explanation}</p>}
             </fieldset>
           ))}
           {errorBox}
-          <NavButtons onBack={exSubmitted ? undefined : () => go('se')} nextLabel={exSubmitted ? 'Tiếp tục' : 'Nộp bài'} />
+          <NavButtons onBack={exSubmitted ? undefined : () => go('se')} nextLabel={exSubmitted ? 'Continue' : 'Submit answers'} />
         </form>
       </div>
     );
@@ -218,8 +248,8 @@ export default function Survey() {
     return (
       <div className="page narrow">
         {progress}
-        <h1 ref={headingRef} tabIndex={-1}>Thriving, vai trò tương lai và công bằng</h1>
-        <p>Bạn đồng ý với mỗi câu sau ở mức nào? (1 = rất không đồng ý, 5 = rất đồng ý)</p>
+        <h1 ref={headingRef} tabIndex={-1}>Thriving, future role and fairness</h1>
+        <p>How much do you agree with each statement? (1 = strongly disagree, 5 = strongly agree)</p>
         <form onSubmit={submitLikert} noValidate>
           {LIKERT_ITEMS.map((item) => (
             <ScaleGroup key={item.id} legend={item.text} name={item.id} levels={[1, 2, 3, 4, 5]}
@@ -236,30 +266,31 @@ export default function Survey() {
     return (
       <div className="page narrow">
         {progress}
-        <h1 ref={headingRef} tabIndex={-1}>Thời gian làm việc (tự báo cáo)</h1>
+        <h1 ref={headingRef} tabIndex={-1}>Working time (self-reported)</h1>
         <p className="muted">
-          Đây là số bạn tự ước lượng. Số liệu chỉ được xem ở dạng tổng hợp và không bao giờ dùng để đánh giá cá nhân.
+          These are your own estimates. They are only shown in aggregate and are never used to evaluate individuals.
         </p>
         <form onSubmit={submitHours} noValidate>
           <div className="field">
-            <label htmlFor="hs">Trung bình mỗi tuần, AI giúp bạn tiết kiệm bao nhiêu giờ? (Time Dividend, tự báo cáo)</label>
+            <label htmlFor="hs">On average, how many hours per week does AI save you? (Time Dividend, self-reported)</label>
             <input id="hs" type="number" inputMode="decimal" min={0} max={60} step={0.5} value={hoursSaved} onChange={(e) => setHoursSaved(e.target.value)} />
           </div>
           <div className="field">
-            <label htmlFor="hv">Mỗi tuần bạn dành bao nhiêu giờ để kiểm tra kết quả AI? (tự báo cáo)</label>
+            <label htmlFor="hv">How many hours per week do you spend checking AI output? (self-reported)</label>
             <input id="hv" type="number" inputMode="decimal" min={0} max={60} step={0.5} value={hoursVerifying} onChange={(e) => setHoursVerifying(e.target.value)} />
           </div>
           <div className="field">
             <label htmlFor="ts">
-              So với trước chương trình, khoảng bao nhiêu % thời gian làm việc của bạn đã chuyển từ việc Category A (giấy tờ,
-              tổng hợp) sang việc Category C (hiện trường, phối hợp, chịu trách nhiệm)? (0–100, tự báo cáo)
+              Compared with before the programme, roughly what % of your working time has moved from Category A work
+              (paperwork, compiling) to Category C work (on site, coordination, accountability)? (0–100, self-reported)
             </label>
             <input id="ts" type="number" inputMode="numeric" min={0} max={100} step={1} value={timeShift} onChange={(e) => setTimeShift(e.target.value)} />
           </div>
-          <ChoiceGroup legend="Bạn học cách dùng AI chủ yếu từ đồng nghiệp hoặc champion?" name="peer" value={peer}
-            onChange={(v) => setPeer(v as 'yes' | 'no')} options={[{ value: 'yes', label: 'Có' }, { value: 'no', label: 'Không' }]} />
+          <ChoiceGroup legend="Did you learn to use AI mainly from a colleague or from a trainer?" name="peer" value={peer}
+            onChange={(v) => setPeer(v as 'colleague' | 'trainer')}
+            options={[{ value: 'colleague', label: 'Colleague' }, { value: 'trainer', label: 'Trainer' }]} />
           {errorBox}
-          <NavButtons onBack={() => go('likert')} nextLabel="Gửi khảo sát" />
+          <NavButtons onBack={() => go('likert')} nextLabel="Submit survey" />
         </form>
       </div>
     );
@@ -270,12 +301,12 @@ export default function Survey() {
       <div className="logo-stage">
         <Logo className="stage-logo" />
       </div>
-      <h1 ref={headingRef} tabIndex={-1}>Cảm ơn bạn đã tham gia</h1>
+      <h1 ref={headingRef} tabIndex={-1}>Thank you for taking part</h1>
       <p>
-        Câu trả lời đã được lưu ẩn danh trên trình duyệt này. Kết quả chỉ được xem theo nhóm từ 5 phản hồi trở lên và không
-        dùng để đánh giá cá nhân.
+        Your answers were saved anonymously in this browser. Results are only shown for groups of 5 or more responses and
+        are never used to evaluate individuals.
       </p>
-      <a className="btn btn-secondary" href="#/">Về trang chủ</a>
+      <a className="btn btn-secondary" href="#/">Back to home</a>
     </div>
   );
 }
@@ -331,12 +362,12 @@ function ScaleGroup(props: {
   );
 }
 
-function NavButtons({ onBack, nextLabel = 'Tiếp tục' }: { onBack?: () => void; nextLabel?: string }) {
+function NavButtons({ onBack, nextLabel = 'Continue' }: { onBack?: () => void; nextLabel?: string }) {
   return (
     <div className="button-row">
       {onBack && (
         <button type="button" className="btn btn-secondary" onClick={onBack}>
-          Quay lại
+          Back
         </button>
       )}
       <button type="submit" className="btn btn-primary">

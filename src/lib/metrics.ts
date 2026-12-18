@@ -34,8 +34,10 @@ function computeSurvey(rs: SurveyResponse[], key: MetricKey): number | null {
       const all = rs.flatMap((r) => Object.values(r.exercises));
       return all.length ? (100 * all.filter(Boolean).length) / all.length : null;
     }
-    case 'learnedFromPeer':
-      return rs.length ? (100 * rs.filter((r) => r.learnedFromPeer).length) / rs.length : null;
+    case 'learnedFromColleague':
+      return rs.length ? (100 * rs.filter((r) => r.learnedFrom === 'colleague').length) / rs.length : null;
+    case 'learnedFromTrainer':
+      return rs.length ? (100 * rs.filter((r) => r.learnedFrom === 'trainer').length) / rs.length : null;
     case 'vitality':
     case 'learning':
     case 'clarity':
@@ -86,9 +88,9 @@ export function recordSeries(records: OrgRecords, key: MetricKey): { labels: str
     case 'paymentDays':
       return { labels: q, values: records.paymentDossierDays };
     case 'attrition':
-      return { labels: ['Baseline', 'Tháng 12'], values: [records.attritionPct.baseline, records.attritionPct.month12] };
+      return { labels: ['Baseline', 'Month 12'], values: [records.attritionPct.baseline, records.attritionPct.month12] };
     case 'transfers':
-      return { labels: ['Baseline', 'Tháng 12'], values: [records.internalTransfers.baseline, records.internalTransfers.month12] };
+      return { labels: ['Baseline', 'Month 12'], values: [records.internalTransfers.baseline, records.internalTransfers.month12] };
     default:
       return null;
   }
@@ -114,5 +116,5 @@ export function participationByLocation(responses: SurveyResponse[], round: Roun
 
 export function formatValue(v: number | null, digits: number, unit = ''): string {
   if (v === null || Number.isNaN(v)) return '–';
-  return `${v.toLocaleString('vi-VN', { minimumFractionDigits: digits, maximumFractionDigits: digits })}${unit}`;
+  return `${v.toLocaleString('en-US', { minimumFractionDigits: digits, maximumFractionDigits: digits })}${unit}`;
 }

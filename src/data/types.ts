@@ -1,25 +1,38 @@
 // Shared types for the prototype.
 
-export type UserGroup = 'non_user' | 'basic' | 'self_taught';
-export type Location = 'office' | 'site_near' | 'site_far';
+export type UserGroup = 'non_user' | 'user';
+/**
+ * Work location = an illustrative REGION, not a single project.
+ * Listing real projects would make small groups easier to identify, so the survey
+ * only asks for a broad region. The grouping below is an assumption of the
+ * prototype and uses no internal Deo Ca data. `remote` is used by diagnostic rule 3.
+ *
+ * Example projects behind each region (for the team only, never shown in the survey):
+ *  - mountain: Dong Dang – Tra Linh, Huu Nghi – Chi Lang, Hoang Lien tunnel,
+ *              Vinh – Thanh Thuy, Quy Nhon – Pleiku
+ *  - central:  Thanh Hoa coastal road (component 1), Hoa Xuan interchange (Da Nang)
+ *  - south:    HCMC – Trung Luong – My Thuan, HCMC – Long Thanh, Dai Ngai 1 bridge,
+ *              HCMC – Thu Dau Mot – Chon Thanh, My Thuan – Can Tho
+ */
+export type Location = 'mountain' | 'central' | 'south';
+
+export const LOCATIONS: { id: Location; label: string; remote: boolean }[] = [
+  { id: 'mountain', label: 'Mountain and border region (remote sites)', remote: true },
+  { id: 'central', label: 'Central region', remote: false },
+  { id: 'south', label: 'Southern region', remote: false },
+];
+
 export type Round = 0 | 6 | 12;
 
 export const USER_GROUPS: { id: UserGroup; label: string }[] = [
-  { id: 'non_user', label: 'Non-user (chưa dùng AI)' },
-  { id: 'basic', label: 'Basic user (dùng cơ bản)' },
-  { id: 'self_taught', label: 'Self-taught user (tự học, dùng thường xuyên)' },
-];
-
-export const LOCATIONS: { id: Location; label: string }[] = [
-  { id: 'office', label: 'Văn phòng' },
-  { id: 'site_near', label: 'Công trường gần' },
-  { id: 'site_far', label: 'Công trường xa' },
+  { id: 'non_user', label: 'Non-user (has not used AI yet)' },
+  { id: 'user', label: 'User (already uses AI)' },
 ];
 
 export const ROUNDS: { id: Round; label: string }[] = [
-  { id: 0, label: 'Baseline tháng 0' },
-  { id: 6, label: 'Tháng 6' },
-  { id: 12, label: 'Tháng 12' },
+  { id: 0, label: 'Baseline (month 0)' },
+  { id: 6, label: 'Month 6' },
+  { id: 12, label: 'Month 12' },
 ];
 
 /**
@@ -44,8 +57,8 @@ export interface SurveyResponse {
   hoursVerifying: number;
   /** Self-reported % of working time shifted from Category A to Category C work. */
   timeShiftPct: number;
-  /** Learned AI use mainly from a colleague or champion. */
-  learnedFromPeer: boolean;
+  /** Learned AI use mainly from a colleague or from a trainer. */
+  learnedFrom: 'colleague' | 'trainer';
 }
 
 /** Organisation-level records (not survey). Demo values only. */

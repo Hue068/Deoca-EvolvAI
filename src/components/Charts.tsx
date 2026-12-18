@@ -32,7 +32,7 @@ export function MiniBars({
   const slot = w / data.length;
   const barW = Math.min(44, slot * 0.6);
   const desc = data
-    .map((d) => `${d.label}: ${d.value === null ? d.hiddenText ?? 'không có' : d.value.toFixed(digits)}`)
+    .map((d) => `${d.label}: ${d.value === null ? d.hiddenText ?? 'none' : d.value.toFixed(digits)}`)
     .join('; ');
   return (
     <svg viewBox={`0 0 ${w} ${h}`} className="mini-chart" role="img" aria-label={`${title}. ${desc}`}>
@@ -63,7 +63,7 @@ export function MiniBars({
           <g key={d.label}>
             <rect x={x} y={top + plotH - bh} width={barW} height={bh} fill={fill} stroke={d.highlight ? 'var(--ink)' : 'none'} strokeWidth={d.highlight ? 2 : 0} />
             <text x={cx} y={top + plotH - bh - 5} textAnchor="middle" className={`chart-val${d.highlight ? ' strong' : ''}`}>
-              {d.value.toLocaleString('vi-VN', { maximumFractionDigits: digits, minimumFractionDigits: digits })}
+              {d.value.toLocaleString('en-US', { maximumFractionDigits: digits, minimumFractionDigits: digits })}
             </text>
             <text x={cx} y={h - 6} textAnchor="middle" className={`chart-lbl${d.highlight ? ' strong' : ''}`}>{d.label}</text>
           </g>
@@ -82,15 +82,15 @@ export function PairedBars({
   return (
     <div className="paired">
       <div className="legend" aria-hidden="true">
-        <span><i className="swatch navy" /> Self-efficacy kiểm tra AI (0–100)</span>
-        <span><i className="swatch hatch" /> Tỷ lệ làm đúng bài kiểm tra (%)</span>
+        <span><i className="swatch navy" /> Self-efficacy in verifying AI (0–100)</span>
+        <span><i className="swatch hatch" /> Verification exercises passed (%)</span>
       </div>
       <table className="paired-table">
-        <caption className="sr-only">Mức tự tin kiểm tra AI so với tỷ lệ làm đúng bài kiểm tra</caption>
+        <caption className="sr-only">Confidence in verifying AI compared with the verification pass rate</caption>
         <thead className="sr-only">
           <tr>
-            <th scope="col">Nhóm</th>
-            <th scope="col">Self-efficacy và tỷ lệ làm đúng</th>
+            <th scope="col">Group</th>
+            <th scope="col">Self-efficacy and pass rate</th>
           </tr>
         </thead>
         <tbody>
@@ -104,15 +104,15 @@ export function PairedBars({
                   <div className="pair">
                     <div className="hbar-row">
                       <div className="hbar navy" style={{ width: `${r.a}%` }} />
-                      <span className="hbar-val">Tự tin {Math.round(r.a)}</span>
+                      <span className="hbar-val">Confidence {Math.round(r.a)}</span>
                     </div>
                     <div className="hbar-row">
                       <div className="hbar hatch" style={{ width: `${r.b}%` }} />
-                      <span className="hbar-val">Làm đúng {Math.round(r.b)}%</span>
+                      <span className="hbar-val">Passed {Math.round(r.b)}%</span>
                     </div>
                     <p className={`gap-text${r.attention ? ' attention' : ''}`}>
-                      Chênh lệch {r.a - r.b >= 0 ? '+' : ''}
-                      {Math.round(r.a - r.b)} điểm{r.attention ? ' ⚠ Rủi ro tự tin quá mức' : ''}
+                      Gap {r.a - r.b >= 0 ? '+' : ''}
+                      {Math.round(r.a - r.b)} pts{r.attention ? ' ⚠ Overconfidence risk' : ''}
                     </p>
                   </div>
                 )}
