@@ -27,7 +27,8 @@ Routing uses `#/…` hashes, so no rewrite rules are needed.
 | `src/data/rules.ts` | The 3 diagnostic rules and their numeric thresholds. |
 | `src/data/tasks.ts` | All 61 tasks with Category A/B/C/Mixed, and `SURVEY_TASK_IDS` (which tasks the survey asks about). |
 | `src/data/survey.ts` | Likert items and the 3 verification exercises (answer key). |
-| `src/data/config.ts` | Minimum reporting size (5) and headcount per location (placeholder). |
+| `src/data/config.ts` | Minimum reporting size (5) and headcount per project (placeholder). |
+| `src/data/types.ts` | User groups, the 12 projects (work locations) and which ones count as remote for rule 3. |
 | `public/logo-deoca.png` | Company logo (also the favicon). |
 
 ## Privacy rules enforced in code
@@ -41,9 +42,9 @@ Routing uses `#/…` hashes, so no rewrite rules are needed.
 ## Limitations
 
 - **Prototype, no backend.** Responses are stored in one browser's `localStorage`; results from different devices are not combined.
-- **Demo data is fictional** (`src/data/demo.json`, ~120 generated responses) and organisation-level records
+- **Demo data is fictional** (`src/data/demo.json`, ~200 generated responses across 12 projects) and organisation-level records
   (indicators 4, 9, 11, 12, 13) exist only in demo mode.
 - **Scales are not validated.** Items are adapted from Bandura (2006), Porath et al. (2012) and a group-written questionnaire.
-- Diagnostic-rule thresholds, the AMO mapping, headcounts and the choice of 10 survey tasks are assumptions of the prototype.
+- Diagnostic-rule thresholds, the AMO mapping, headcounts, which projects are "remote", the verification-exercise source documents and the choice of 10 survey tasks are assumptions of the prototype.
 - Complementary suppression checks one filter dimension at a time; it does not cover every multi-dimension differencing attack.
 - The survey asks every indicator at every round for simplicity; the cards note the planned schedule.

@@ -16,30 +16,30 @@ function resp(group: UserGroup, location: Location, round: 0 | 6 | 12 = 6): Surv
     hoursSaved: 3,
     hoursVerifying: 1,
     timeShiftPct: 5,
-    learnedFromPeer: true,
+    learnedFrom: 'colleague',
   };
 }
 const many = (n: number, g: UserGroup, l: Location) => Array.from({ length: n }, () => resp(g, l));
 
 describe('minimum reporting size', () => {
   it('hides a cell with fewer than 5 responses', () => {
-    const data = [...many(4, 'basic', 'office'), ...many(20, 'non_user', 'office')];
-    const v = cellVisibility(data, { round: 6, group: 'basic', location: 'office' });
+    const data = [...many(4, 'basic', 'hcm_lt'), ...many(20, 'non_user', 'hcm_lt')];
+    const v = cellVisibility(data, { round: 6, group: 'basic', location: 'hcm_lt' });
     expect(v.visible).toBe(false);
     expect(v.reason).toBe('too_few');
-    expect(surveyMetric(data, { round: 6, group: 'basic', location: 'office' }, 'seUse').value).toBeNull();
+    expect(surveyMetric(data, { round: 6, group: 'basic', location: 'hcm_lt' }, 'seUse').value).toBeNull();
   });
 
   it('shows a cell with exactly 5 responses when no small group can be worked out', () => {
-    const data = [...many(5, 'basic', 'office'), ...many(6, 'non_user', 'office')];
-    const v = cellVisibility(data, { round: 6, group: 'basic', location: 'office' });
+    const data = [...many(5, 'basic', 'hcm_lt'), ...many(6, 'non_user', 'hcm_lt')];
+    const v = cellVisibility(data, { round: 6, group: 'basic', location: 'hcm_lt' });
     expect(v.visible).toBe(true);
-    expect(surveyMetric(data, { round: 6, group: 'basic', location: 'office' }, 'seUse').value).toBe(50);
+    expect(surveyMetric(data, { round: 6, group: 'basic', location: 'hcm_lt' }, 'seUse').value).toBe(50);
   });
 
   it('hides a large cell when total minus that cell would reveal a group under 5', () => {
     // all = 13; non_user = 10 shown would let someone compute self_taught (3) by subtraction.
-    const data = [...many(10, 'non_user', 'office'), ...many(3, 'self_taught', 'office')];
+    const data = [...many(10, 'non_user', 'hcm_lt'), ...many(3, 'self_taught', 'hcm_lt')];
     const v = cellVisibility(data, { round: 6, group: 'non_user', location: 'all' });
     expect(v.visible).toBe(false);
     expect(v.reason).toBe('subtraction');
@@ -57,11 +57,11 @@ describe('minimum reporting size', () => {
   });
 
   it('CSV export contains only cells that pass the size rule', () => {
-    const data = [...many(4, 'basic', 'site_far'), ...many(30, 'non_user', 'office')];
+    const data = [...many(4, 'basic', 'hoang_lien'), ...many(30, 'non_user', 'hcm_lt')];
     const rows = aggregatedRows(data).slice(1);
     expect(rows.length).toBeGreaterThan(0);
     for (const r of rows) expect(Number(r[3])).toBeGreaterThanOrEqual(5);
     expect(rows.some((r) => r[1] === 'basic')).toBe(false);
-    expect(rows.some((r) => r[2] === 'site_far')).toBe(false);
+    expect(rows.some((r) => r[2] === 'hoang_lien')).toBe(false);
   });
 });

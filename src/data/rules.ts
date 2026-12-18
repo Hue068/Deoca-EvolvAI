@@ -48,8 +48,9 @@ export const RULES: DiagnosticRule[] = [
   },
   {
     id: 'R3',
-    condition: 'Sau 3 tháng, tỷ lệ tham gia ở công trường xa thấp hơn văn phòng',
-    meaning: 'Chương trình chưa tới được kỹ sư ở công trường xa.',
+    condition: 'Sau 3 tháng, tỷ lệ tham gia ở các dự án vùng xa thấp hơn các dự án còn lại',
+    meaning:
+      'Chương trình chưa tới được kỹ sư ở công trường xa. (Bản gốc so với văn phòng; bản mẫu không còn lựa chọn văn phòng nên so nhóm dự án vùng xa với các dự án còn lại.)',
     action: 'Bổ sung champion tại công trường và rút ngắn các học phần.',
     status: 'draft',
   },

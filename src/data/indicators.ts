@@ -17,7 +17,8 @@ export type MetricKey =
   | 'seUse'
   | 'seVerify'
   | 'exercisePass'
-  | 'learnedFromPeer'
+  | 'learnedFromColleague'
+  | 'learnedFromTrainer'
   | 'vitality'
   | 'learning'
   | 'clarity'
@@ -113,7 +114,7 @@ export const INDICATORS: Indicator[] = [
   {
     id: '3',
     construct: 'Observational learning',
-    nameVi: '% kỹ sư cho biết đã học cách dùng AI từ đồng nghiệp hoặc champion',
+    nameVi: '% kỹ sư cho biết học cách dùng AI chủ yếu từ đồng nghiệp, so với từ trainer',
     nameEn: '% of engineers who say they learned AI use from a colleague or champion',
     pillars: ['P3'],
     amo: 'Ability',
@@ -123,8 +124,12 @@ export const INDICATORS: Indicator[] = [
     unit: '%',
     direction: 'up',
     source: 'survey',
-    metrics: [{ key: 'learnedFromPeer', label: 'Học từ đồng nghiệp/champion', unit: '%', digits: 0 }],
+    metrics: [
+      { key: 'learnedFromColleague', label: 'Học chủ yếu từ đồng nghiệp', unit: '%', digits: 0 },
+      { key: 'learnedFromTrainer', label: 'Học chủ yếu từ trainer', unit: '%', digits: 0 },
+    ],
     adaptedFrom: 'Group-written questionnaire (Bandura, observational learning).',
+    prototypeNote: 'Câu hỏi có 2 lựa chọn: đồng nghiệp hoặc trainer. Bảng Week 8 ghi "colleague or champion"; khảo sát dùng từ "trainer".',
   },
   {
     id: '4',
@@ -192,8 +197,8 @@ export const INDICATORS: Indicator[] = [
   {
     id: '8',
     construct: 'Equity (Equity Theory)',
-    nameVi: 'Cảm nhận công bằng về cơ hội học và sự ghi nhận, theo nhóm người dùng và văn phòng/công trường',
-    nameEn: 'Perceived fairness of learning opportunity and recognition, split by user group and by office vs site',
+    nameVi: 'Cảm nhận công bằng về cơ hội học và sự ghi nhận, theo nhóm người dùng và theo dự án',
+    nameEn: 'Perceived fairness of learning opportunity and recognition, split by user group and by project',
     pillars: ['P1', 'P3'],
     amo: 'Motivation',
     howMeasured: 'Survey, split by group',

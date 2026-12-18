@@ -3,7 +3,7 @@
  "responses": [
   {
    "group": "non_user",
-   "location": "office",
+   "location": "hcm_tl_mt",
    "round": 0,
    "seUse": {
     "4.13": 30,
@@ -50,11 +50,11 @@
    "hoursSaved": 1.5,
    "hoursVerifying": 0.5,
    "timeShiftPct": 3,
-   "learnedFromPeer": false
+   "learnedFrom": "trainer"
   },
   {
    "group": "basic",
-   "location": "office",
+   "location": "hcm_tl_mt",
    "round": 0,
    "seUse": {
     "4.13": 40,
@@ -101,11 +101,11 @@
    "hoursSaved": 0.5,
    "hoursVerifying": 0,
    "timeShiftPct": 1,
-   "learnedFromPeer": false
+   "learnedFrom": "trainer"
   },
   {
    "group": "self_taught",
-   "location": "office",
+   "location": "hcm_tl_mt",
    "round": 0,
    "seUse": {
     "4.13": 50,
@@ -152,11 +152,11 @@
    "hoursSaved": 4,
    "hoursVerifying": 1.5,
    "timeShiftPct": 1,
-   "learnedFromPeer": false
+   "learnedFrom": "trainer"
   },
   {
    "group": "non_user",
-   "location": "office",
+   "location": "hcm_tl_mt",
    "round": 0,
    "seUse": {
     "4.13": 20,
@@ -203,11 +203,11 @@
    "hoursSaved": 1,
    "hoursVerifying": 0.5,
    "timeShiftPct": 1,
-   "learnedFromPeer": false
+   "learnedFrom": "trainer"
   },
   {
    "group": "basic",
-   "location": "office",
+   "location": "hcm_tl_mt",
    "round": 0,
    "seUse": {
     "4.13": 40,
@@ -254,11 +254,11 @@
    "hoursSaved": 1,
    "hoursVerifying": 0.5,
    "timeShiftPct": 2,
-   "learnedFromPeer": false
+   "learnedFrom": "colleague"
   },
   {
    "group": "non_user",
-   "location": "office",
+   "location": "hcm_tl_mt",
    "round": 0,
    "seUse": {
     "4.13": 30,
@@ -305,11 +305,11 @@
    "hoursSaved": 1.5,
    "hoursVerifying": 0.5,
    "timeShiftPct": 0,
-   "learnedFromPeer": false
+   "learnedFrom": "trainer"
   },
   {
    "group": "basic",
-   "location": "office",
+   "location": "hcm_tl_mt",
    "round": 0,
    "seUse": {
     "4.13": 50,
@@ -356,11 +356,11 @@
    "hoursSaved": 0.5,
    "hoursVerifying": 0,
    "timeShiftPct": 1,
-   "learnedFromPeer": false
+   "learnedFrom": "colleague"
   },
   {
    "group": "self_taught",
-   "location": "office",
+   "location": "hcm_tl_mt",
    "round": 0,
    "seUse": {
     "4.13": 70,
@@ -407,11 +407,11 @@
    "hoursSaved": 2.5,
    "hoursVerifying": 1,
    "timeShiftPct": 0,
-   "learnedFromPeer": false
+   "learnedFrom": "colleague"
   },
   {
    "group": "non_user",
-   "location": "office",
+   "location": "hcm_lt",
    "round": 0,
    "seUse": {
     "4.13": 20,
@@ -458,11 +458,11 @@
    "hoursSaved": 1.5,
    "hoursVerifying": 0.5,
    "timeShiftPct": 0,
-   "learnedFromPeer": false
+   "learnedFrom": "colleague"
   },
   {
    "group": "basic",
-   "location": "office",
+   "location": "hcm_lt",
    "round": 0,
    "seUse": {
     "4.13": 30,
@@ -509,11 +509,11 @@
    "hoursSaved": 1.5,
    "hoursVerifying": 0.5,
    "timeShiftPct": 0,
-   "learnedFromPeer": false
+   "learnedFrom": "trainer"
   },
   {
    "group": "self_taught",
-   "location": "office",
+   "location": "hcm_lt",
    "round": 0,
    "seUse": {
     "4.13": 50,
@@ -560,11 +560,11 @@
    "hoursSaved": 3,
    "hoursVerifying": 1.5,
    "timeShiftPct": 0,
-   "learnedFromPeer": false
+   "learnedFrom": "trainer"
   },
   {
    "group": "non_user",
-   "location": "office",
+   "location": "hcm_lt",
    "round": 0,
    "seUse": {
     "4.13": 20,
@@ -611,11 +611,11 @@
    "hoursSaved": 1.5,
    "hoursVerifying": 0.5,
    "timeShiftPct": 1,
-   "learnedFromPeer": false
+   "learnedFrom": "trainer"
   },
   {
    "group": "basic",
-   "location": "office",
+   "location": "hcm_lt",
    "round": 0,
    "seUse": {
     "4.13": 50,
@@ -662,11 +662,11 @@
    "hoursSaved": 2.5,
    "hoursVerifying": 1,
    "timeShiftPct": 0,
-   "learnedFromPeer": true
+   "learnedFrom": "colleague"
   },
   {
    "group": "non_user",
-   "location": "office",
+   "location": "hcm_lt",
    "round": 0,
    "seUse": {
     "4.13": 30,
@@ -713,11 +713,11 @@
    "hoursSaved": 1,
    "hoursVerifying": 0.5,
    "timeShiftPct": 2,
-   "learnedFromPeer": false
+   "learnedFrom": "trainer"
   },
   {
    "group": "basic",
-   "location": "office",
+   "location": "hcm_lt",
    "round": 0,
    "seUse": {
     "4.13": 30,
@@ -764,11 +764,11 @@
    "hoursSaved": 2,
    "hoursVerifying": 0.5,
    "timeShiftPct": 1,
-   "learnedFromPeer": false
+   "learnedFrom": "trainer"
   },
   {
    "group": "self_taught",
-   "location": "office",
+   "location": "hcm_lt",
    "round": 0,
    "seUse": {
     "4.13": 70,
@@ -815,11 +815,11 @@
    "hoursSaved": 4,
    "hoursVerifying": 1,
    "timeShiftPct": 2,
-   "learnedFromPeer": false
+   "learnedFrom": "trainer"
   },
   {
    "group": "non_user",
-   "location": "office",
+   "location": "dd_tl",
    "round": 0,
    "seUse": {
     "4.13": 10,
@@ -866,11 +866,11 @@
    "hoursSaved": 2,
    "hoursVerifying": 1,
    "timeShiftPct": 0,
-   "learnedFromPeer": false
+   "learnedFrom": "trainer"
   },
   {
    "group": "basic",
-   "location": "office",
+   "location": "dd_tl",
    "round": 0,
    "seUse": {
     "4.13": 50,
@@ -897,7 +897,7 @@
     "12.3": 40
    },
    "exercises": {
-    "ex1": true,
+    "ex1": false,
     "ex2": false,
     "ex3": true
    },
@@ -908,20 +908,20 @@
     "lrn1": 4,
     "lrn2": 3,
     "lrn3": 3,
-    "clr1": 3,
+    "clr1": 2,
     "clr2": 3,
     "fair1": 2,
-    "fair2": 4,
+    "fair2": 3,
     "fair3": 3
    },
    "hoursSaved": 1.5,
    "hoursVerifying": 0.5,
    "timeShiftPct": 0,
-   "learnedFromPeer": false
+   "learnedFrom": "trainer"
   },
   {
    "group": "self_taught",
-   "location": "office",
+   "location": "dd_tl",
    "round": 0,
    "seUse": {
     "4.13": 60,
@@ -960,19 +960,19 @@
     "lrn2": 4,
     "lrn3": 4,
     "clr1": 2,
-    "clr2": 3,
-    "fair1": 3,
-    "fair2": 4,
-    "fair3": 3
+    "clr2": 2,
+    "fair1": 2,
+    "fair2": 3,
+    "fair3": 2
    },
    "hoursSaved": 5,
    "hoursVerifying": 1.5,
    "timeShiftPct": 1,
-   "learnedFromPeer": true
+   "learnedFrom": "colleague"
   },
   {
    "group": "non_user",
-   "location": "office",
+   "location": "hn_cl",
    "round": 0,
    "seUse": {
     "4.13": 30,
@@ -1010,20 +1010,20 @@
     "lrn1": 3,
     "lrn2": 4,
     "lrn3": 2,
-    "clr1": 3,
+    "clr1": 2,
     "clr2": 2,
-    "fair1": 3,
+    "fair1": 2,
     "fair2": 3,
     "fair3": 2
    },
    "hoursSaved": 0.5,
    "hoursVerifying": 0,
    "timeShiftPct": 0,
-   "learnedFromPeer": false
+   "learnedFrom": "colleague"
   },
   {
    "group": "basic",
-   "location": "site_near",
+   "location": "hn_cl",
    "round": 0,
    "seUse": {
     "4.13": 40,
@@ -1062,19 +1062,19 @@
     "lrn2": 4,
     "lrn3": 4,
     "clr1": 3,
-    "clr2": 2,
-    "fair1": 3,
-    "fair2": 4,
+    "clr2": 1,
+    "fair1": 2,
+    "fair2": 3,
     "fair3": 2
    },
    "hoursSaved": 1.5,
    "hoursVerifying": 0.5,
    "timeShiftPct": 1,
-   "learnedFromPeer": false
+   "learnedFrom": "colleague"
   },
   {
    "group": "non_user",
-   "location": "site_near",
+   "location": "qn_pk",
    "round": 0,
    "seUse": {
     "4.13": 30,
@@ -1103,7 +1103,7 @@
    "exercises": {
     "ex1": false,
     "ex2": true,
-    "ex3": true
+    "ex3": false
    },
    "likert": {
     "vit1": 3,
@@ -1116,16 +1116,16 @@
     "clr2": 2,
     "fair1": 3,
     "fair2": 2,
-    "fair3": 3
+    "fair3": 2
    },
    "hoursSaved": 0,
    "hoursVerifying": 0,
    "timeShiftPct": 2,
-   "learnedFromPeer": false
+   "learnedFrom": "colleague"
   },
   {
    "group": "basic",
-   "location": "site_near",
+   "location": "qn_pk",
    "round": 0,
    "seUse": {
     "4.13": 50,
@@ -1165,18 +1165,18 @@
     "lrn3": 4,
     "clr1": 2,
     "clr2": 2,
-    "fair1": 4,
+    "fair1": 3,
     "fair2": 2,
     "fair3": 2
    },
    "hoursSaved": 1,
    "hoursVerifying": 0.5,
    "timeShiftPct": 3,
-   "learnedFromPeer": true
+   "learnedFrom": "colleague"
   },
   {
    "group": "self_taught",
-   "location": "site_near",
+   "location": "qn_pk",
    "round": 0,
    "seUse": {
     "4.13": 70,
@@ -1214,20 +1214,20 @@
     "lrn1": 4,
     "lrn2": 4,
     "lrn3": 4,
-    "clr1": 4,
-    "clr2": 3,
+    "clr1": 3,
+    "clr2": 2,
     "fair1": 2,
-    "fair2": 4,
+    "fair2": 3,
     "fair3": 3
    },
    "hoursSaved": 3,
    "hoursVerifying": 1,
    "timeShiftPct": 2,
-   "learnedFromPeer": false
+   "learnedFrom": "trainer"
   },
   {
    "group": "non_user",
-   "location": "site_near",
+   "location": "dai_ngai",
    "round": 0,
    "seUse": {
     "4.13": 20,
@@ -1274,11 +1274,11 @@
    "hoursSaved": 0,
    "hoursVerifying": 0,
    "timeShiftPct": 0,
-   "learnedFromPeer": false
+   "learnedFrom": "trainer"
   },
   {
    "group": "basic",
-   "location": "site_near",
+   "location": "dai_ngai",
    "round": 0,
    "seUse": {
     "4.13": 30,
@@ -1325,11 +1325,11 @@
    "hoursSaved": 3,
    "hoursVerifying": 1,
    "timeShiftPct": 3,
-   "learnedFromPeer": false
+   "learnedFrom": "trainer"
   },
   {
    "group": "self_taught",
-   "location": "site_near",
+   "location": "dai_ngai",
    "round": 0,
    "seUse": {
     "4.13": 70,
@@ -1376,11 +1376,11 @@
    "hoursSaved": 4.5,
    "hoursVerifying": 1.5,
    "timeShiftPct": 0,
-   "learnedFromPeer": false
+   "learnedFrom": "trainer"
   },
   {
    "group": "non_user",
-   "location": "site_near",
+   "location": "dai_ngai",
    "round": 0,
    "seUse": {
     "4.13": 10,
@@ -1427,11 +1427,11 @@
    "hoursSaved": 0.5,
    "hoursVerifying": 0,
    "timeShiftPct": 0,
-   "learnedFromPeer": false
+   "learnedFrom": "colleague"
   },
   {
    "group": "basic",
-   "location": "site_near",
+   "location": "dai_ngai",
    "round": 0,
    "seUse": {
     "4.13": 60,
@@ -1478,11 +1478,11 @@
    "hoursSaved": 2,
    "hoursVerifying": 1,
    "timeShiftPct": 3,
-   "learnedFromPeer": false
+   "learnedFrom": "trainer"
   },
   {
    "group": "non_user",
-   "location": "site_near",
+   "location": "dai_ngai",
    "round": 0,
    "seUse": {
     "4.13": 20,
@@ -1529,11 +1529,11 @@
    "hoursSaved": 0.5,
    "hoursVerifying": 0,
    "timeShiftPct": 0,
-   "learnedFromPeer": false
+   "learnedFrom": "colleague"
   },
   {
    "group": "basic",
-   "location": "site_near",
+   "location": "dai_ngai",
    "round": 0,
    "seUse": {
     "4.13": 40,
@@ -1580,11 +1580,11 @@
    "hoursSaved": 2,
    "hoursVerifying": 0.5,
    "timeShiftPct": 1,
-   "learnedFromPeer": false
+   "learnedFrom": "trainer"
   },
   {
    "group": "self_taught",
-   "location": "site_near",
+   "location": "hoang_lien",
    "round": 0,
    "seUse": {
     "4.13": 50,
@@ -1624,18 +1624,18 @@
     "lrn3": 3,
     "clr1": 3,
     "clr2": 2,
-    "fair1": 4,
+    "fair1": 3,
     "fair2": 4,
-    "fair3": 3
+    "fair3": 2
    },
    "hoursSaved": 4.5,
    "hoursVerifying": 2,
    "timeShiftPct": 0,
-   "learnedFromPeer": false
+   "learnedFrom": "trainer"
   },
   {
    "group": "non_user",
-   "location": "site_far",
+   "location": "hoang_lien",
    "round": 0,
    "seUse": {
     "4.13": 40,
@@ -1682,11 +1682,11 @@
    "hoursSaved": 0,
    "hoursVerifying": 0,
    "timeShiftPct": 0,
-   "learnedFromPeer": false
+   "learnedFrom": "colleague"
   },
   {
    "group": "basic",
-   "location": "site_far",
+   "location": "vinh_tt",
    "round": 0,
    "seUse": {
     "4.13": 50,
@@ -1733,11 +1733,11 @@
    "hoursSaved": 3.5,
    "hoursVerifying": 1.5,
    "timeShiftPct": 0,
-   "learnedFromPeer": false
+   "learnedFrom": "trainer"
   },
   {
    "group": "self_taught",
-   "location": "site_far",
+   "location": "vinh_tt",
    "round": 0,
    "seUse": {
     "4.13": 60,
@@ -1784,11 +1784,11 @@
    "hoursSaved": 3.5,
    "hoursVerifying": 1,
    "timeShiftPct": 0,
-   "learnedFromPeer": false
+   "learnedFrom": "trainer"
   },
   {
    "group": "non_user",
-   "location": "site_far",
+   "location": "vinh_tt",
    "round": 0,
    "seUse": {
     "4.13": 20,
@@ -1835,11 +1835,11 @@
    "hoursSaved": 0,
    "hoursVerifying": 0,
    "timeShiftPct": 0,
-   "learnedFromPeer": false
+   "learnedFrom": "colleague"
   },
   {
    "group": "basic",
-   "location": "site_far",
+   "location": "thanh_hoa",
    "round": 0,
    "seUse": {
     "4.13": 40,
@@ -1879,18 +1879,18 @@
     "lrn3": 3,
     "clr1": 2,
     "clr2": 3,
-    "fair1": 3,
+    "fair1": 4,
     "fair2": 2,
-    "fair3": 3
+    "fair3": 4
    },
    "hoursSaved": 3,
    "hoursVerifying": 1.5,
    "timeShiftPct": 1,
-   "learnedFromPeer": false
+   "learnedFrom": "trainer"
   },
   {
    "group": "non_user",
-   "location": "site_far",
+   "location": "thanh_hoa",
    "round": 0,
    "seUse": {
     "4.13": 10,
@@ -1919,7 +1919,7 @@
    "exercises": {
     "ex1": false,
     "ex2": false,
-    "ex3": false
+    "ex3": true
    },
    "likert": {
     "vit1": 3,
@@ -1928,48 +1928,48 @@
     "lrn1": 4,
     "lrn2": 2,
     "lrn3": 3,
-    "clr1": 2,
+    "clr1": 3,
     "clr2": 2,
-    "fair1": 2,
-    "fair2": 2,
-    "fair3": 2
+    "fair1": 3,
+    "fair2": 3,
+    "fair3": 3
    },
    "hoursSaved": 1,
    "hoursVerifying": 0.5,
    "timeShiftPct": 0,
-   "learnedFromPeer": false
+   "learnedFrom": "trainer"
   },
   {
    "group": "basic",
-   "location": "office",
-   "round": 6,
+   "location": "thanh_hoa",
+   "round": 0,
    "seUse": {
-    "4.13": 60,
-    "5.1": 60,
-    "6.4": 40,
-    "8.1": 70,
-    "7.1": 60,
-    "4.11": 70,
-    "9.2": 70,
-    "1.1": 70,
-    "6.1": 60,
-    "12.3": 60
-   },
-   "seVerify": {
-    "4.13": 40,
-    "5.1": 30,
-    "6.4": 50,
-    "8.1": 50,
-    "7.1": 60,
-    "4.11": 40,
-    "9.2": 50,
-    "1.1": 40,
-    "6.1": 30,
+    "4.13": 50,
+    "5.1": 50,
+    "6.4": 30,
+    "8.1": 60,
+    "7.1": 50,
+    "4.11": 60,
+    "9.2": 60,
+    "1.1": 60,
+    "6.1": 50,
     "12.3": 50
    },
+   "seVerify": {
+    "4.13": 30,
+    "5.1": 20,
+    "6.4": 40,
+    "8.1": 40,
+    "7.1": 50,
+    "4.11": 30,
+    "9.2": 40,
+    "1.1": 30,
+    "6.1": 20,
+    "12.3": 40
+   },
    "exercises": {
-    "ex1": true,
-    "ex2": true,
+    "ex1": false,
+    "ex2": false,
     "ex3": false
    },
    "likert": {
@@ -1977,46 +1977,46 @@
     "vit2": 4,
     "vit3": 2,
     "lrn1": 3,
-    "lrn2": 4,
+    "lrn2": 3,
     "lrn3": 3,
-    "clr1": 4,
+    "clr1": 3,
     "clr2": 3,
     "fair1": 4,
     "fair2": 3,
     "fair3": 3
    },
-   "hoursSaved": 6.5,
-   "hoursVerifying": 2.5,
-   "timeShiftPct": 8,
-   "learnedFromPeer": true
+   "hoursSaved": 2.5,
+   "hoursVerifying": 1,
+   "timeShiftPct": 2,
+   "learnedFrom": "trainer"
   },
   {
    "group": "self_taught",
-   "location": "office",
-   "round": 6,
+   "location": "thanh_hoa",
+   "round": 0,
    "seUse": {
-    "4.13": 60,
+    "4.13": 50,
     "5.1": 50,
     "6.4": 80,
     "8.1": 60,
     "7.1": 80,
     "4.11": 60,
     "9.2": 50,
-    "1.1": 70,
+    "1.1": 60,
     "6.1": 50,
-    "12.3": 70
+    "12.3": 60
    },
    "seVerify": {
     "4.13": 70,
-    "5.1": 80,
-    "6.4": 70,
+    "5.1": 70,
+    "6.4": 60,
     "8.1": 70,
     "7.1": 70,
-    "4.11": 70,
-    "9.2": 60,
+    "4.11": 60,
+    "9.2": 50,
     "1.1": 50,
     "6.1": 60,
-    "12.3": 80
+    "12.3": 70
    },
    "exercises": {
     "ex1": false,
@@ -2030,44 +2030,44 @@
     "lrn1": 4,
     "lrn2": 4,
     "lrn3": 3,
-    "clr1": 3,
-    "clr2": 3,
+    "clr1": 2,
+    "clr2": 2,
     "fair1": 3,
     "fair2": 4,
     "fair3": 3
    },
-   "hoursSaved": 9,
-   "hoursVerifying": 3.5,
-   "timeShiftPct": 7,
-   "learnedFromPeer": true
+   "hoursSaved": 3,
+   "hoursVerifying": 1,
+   "timeShiftPct": 0,
+   "learnedFrom": "colleague"
   },
   {
    "group": "non_user",
-   "location": "office",
-   "round": 6,
+   "location": "thanh_hoa",
+   "round": 0,
    "seUse": {
-    "4.13": 40,
-    "5.1": 40,
-    "6.4": 30,
-    "8.1": 40,
-    "7.1": 30,
-    "4.11": 30,
-    "9.2": 40,
-    "1.1": 30,
-    "6.1": 40,
-    "12.3": 40
+    "4.13": 30,
+    "5.1": 30,
+    "6.4": 10,
+    "8.1": 20,
+    "7.1": 20,
+    "4.11": 20,
+    "9.2": 30,
+    "1.1": 10,
+    "6.1": 30,
+    "12.3": 20
    },
    "seVerify": {
-    "4.13": 50,
-    "5.1": 30,
-    "6.4": 40,
-    "8.1": 50,
-    "7.1": 30,
-    "4.11": 40,
-    "9.2": 50,
-    "1.1": 30,
-    "6.1": 30,
-    "12.3": 30
+    "4.13": 30,
+    "5.1": 10,
+    "6.4": 20,
+    "8.1": 30,
+    "7.1": 10,
+    "4.11": 20,
+    "9.2": 30,
+    "1.1": 10,
+    "6.1": 10,
+    "12.3": 20
    },
    "exercises": {
     "ex1": false,
@@ -2082,48 +2082,48 @@
     "lrn2": 3,
     "lrn3": 4,
     "clr1": 3,
-    "clr2": 2,
+    "clr2": 1,
     "fair1": 3,
     "fair2": 2,
     "fair3": 3
    },
-   "hoursSaved": 0.5,
+   "hoursSaved": 0,
    "hoursVerifying": 0,
-   "timeShiftPct": 3,
-   "learnedFromPeer": true
+   "timeShiftPct": 2,
+   "learnedFrom": "colleague"
   },
   {
    "group": "basic",
-   "location": "office",
-   "round": 6,
+   "location": "thanh_hoa",
+   "round": 0,
    "seUse": {
-    "4.13": 60,
-    "5.1": 70,
-    "6.4": 60,
-    "8.1": 40,
-    "7.1": 60,
-    "4.11": 50,
-    "9.2": 50,
-    "1.1": 40,
-    "6.1": 60,
-    "12.3": 50
-   },
-   "seVerify": {
     "4.13": 50,
     "5.1": 60,
-    "6.4": 40,
-    "8.1": 50,
+    "6.4": 50,
+    "8.1": 30,
     "7.1": 50,
     "4.11": 40,
-    "9.2": 30,
-    "1.1": 60,
+    "9.2": 40,
+    "1.1": 30,
     "6.1": 50,
-    "12.3": 30
+    "12.3": 40
+   },
+   "seVerify": {
+    "4.13": 40,
+    "5.1": 50,
+    "6.4": 30,
+    "8.1": 40,
+    "7.1": 40,
+    "4.11": 30,
+    "9.2": 20,
+    "1.1": 50,
+    "6.1": 40,
+    "12.3": 20
    },
    "exercises": {
     "ex1": false,
     "ex2": false,
-    "ex3": true
+    "ex3": false
    },
    "likert": {
     "vit1": 3,
@@ -2132,44 +2132,44 @@
     "lrn1": 4,
     "lrn2": 4,
     "lrn3": 3,
-    "clr1": 3,
+    "clr1": 2,
     "clr2": 2,
     "fair1": 2,
     "fair2": 3,
     "fair3": 3
    },
-   "hoursSaved": 6.5,
-   "hoursVerifying": 3,
-   "timeShiftPct": 7,
-   "learnedFromPeer": true
+   "hoursSaved": 2.5,
+   "hoursVerifying": 1,
+   "timeShiftPct": 1,
+   "learnedFrom": "colleague"
   },
   {
    "group": "self_taught",
-   "location": "office",
-   "round": 6,
+   "location": "thanh_hoa",
+   "round": 0,
    "seUse": {
-    "4.13": 80,
+    "4.13": 70,
     "5.1": 80,
     "6.4": 70,
     "8.1": 60,
-    "7.1": 80,
-    "4.11": 80,
-    "9.2": 70,
+    "7.1": 70,
+    "4.11": 70,
+    "9.2": 60,
     "1.1": 50,
-    "6.1": 70,
-    "12.3": 80
+    "6.1": 60,
+    "12.3": 70
    },
    "seVerify": {
     "4.13": 60,
-    "5.1": 50,
-    "6.4": 70,
+    "5.1": 40,
+    "6.4": 60,
     "8.1": 60,
-    "7.1": 80,
+    "7.1": 70,
     "4.11": 50,
     "9.2": 70,
-    "1.1": 60,
-    "6.1": 60,
-    "12.3": 70
+    "1.1": 50,
+    "6.1": 50,
+    "12.3": 60
    },
    "exercises": {
     "ex1": false,
@@ -2186,41 +2186,41 @@
     "clr1": 2,
     "clr2": 3,
     "fair1": 3,
-    "fair2": 4,
+    "fair2": 3,
     "fair3": 3
    },
-   "hoursSaved": 10,
-   "hoursVerifying": 4.5,
-   "timeShiftPct": 10,
-   "learnedFromPeer": false
+   "hoursSaved": 4,
+   "hoursVerifying": 2,
+   "timeShiftPct": 1,
+   "learnedFrom": "trainer"
   },
   {
    "group": "non_user",
-   "location": "office",
-   "round": 6,
+   "location": "hcm_tdm_ct",
+   "round": 0,
    "seUse": {
-    "4.13": 40,
-    "5.1": 50,
-    "6.4": 30,
-    "8.1": 30,
-    "7.1": 30,
-    "4.11": 50,
-    "9.2": 50,
-    "1.1": 40,
-    "6.1": 40,
-    "12.3": 40
+    "4.13": 20,
+    "5.1": 40,
+    "6.4": 10,
+    "8.1": 20,
+    "7.1": 10,
+    "4.11": 40,
+    "9.2": 30,
+    "1.1": 30,
+    "6.1": 20,
+    "12.3": 30
    },
    "seVerify": {
-    "4.13": 30,
-    "5.1": 20,
-    "6.4": 20,
-    "8.1": 40,
-    "7.1": 40,
-    "4.11": 30,
-    "9.2": 30,
-    "1.1": 40,
-    "6.1": 30,
-    "12.3": 40
+    "4.13": 10,
+    "5.1": 10,
+    "6.4": 10,
+    "8.1": 30,
+    "7.1": 30,
+    "4.11": 20,
+    "9.2": 10,
+    "1.1": 20,
+    "6.1": 10,
+    "12.3": 30
    },
    "exercises": {
     "ex1": false,
@@ -2240,38 +2240,38 @@
     "fair2": 2,
     "fair3": 3
    },
-   "hoursSaved": 2,
-   "hoursVerifying": 1,
+   "hoursSaved": 0.5,
+   "hoursVerifying": 0,
    "timeShiftPct": 0,
-   "learnedFromPeer": true
+   "learnedFrom": "colleague"
   },
   {
    "group": "basic",
-   "location": "office",
-   "round": 6,
+   "location": "hcm_tdm_ct",
+   "round": 0,
    "seUse": {
-    "4.13": 60,
-    "5.1": 50,
-    "6.4": 70,
-    "8.1": 50,
-    "7.1": 50,
-    "4.11": 60,
-    "9.2": 40,
-    "1.1": 50,
-    "6.1": 50,
-    "12.3": 40
+    "4.13": 50,
+    "5.1": 40,
+    "6.4": 60,
+    "8.1": 40,
+    "7.1": 40,
+    "4.11": 50,
+    "9.2": 30,
+    "1.1": 40,
+    "6.1": 40,
+    "12.3": 30
    },
    "seVerify": {
-    "4.13": 50,
-    "5.1": 50,
-    "6.4": 50,
-    "8.1": 40,
-    "7.1": 50,
-    "4.11": 50,
-    "9.2": 50,
-    "1.1": 50,
-    "6.1": 50,
-    "12.3": 30
+    "4.13": 40,
+    "5.1": 40,
+    "6.4": 40,
+    "8.1": 30,
+    "7.1": 40,
+    "4.11": 40,
+    "9.2": 40,
+    "1.1": 40,
+    "6.1": 40,
+    "12.3": 20
    },
    "exercises": {
     "ex1": true,
@@ -2280,49 +2280,49 @@
    },
    "likert": {
     "vit1": 4,
-    "vit2": 4,
+    "vit2": 3,
     "vit3": 3,
-    "lrn1": 4,
+    "lrn1": 3,
     "lrn2": 3,
     "lrn3": 3,
-    "clr1": 3,
-    "clr2": 3,
-    "fair1": 3,
+    "clr1": 2,
+    "clr2": 2,
+    "fair1": 2,
     "fair2": 3,
     "fair3": 2
    },
-   "hoursSaved": 5.5,
-   "hoursVerifying": 2,
-   "timeShiftPct": 8,
-   "learnedFromPeer": false
+   "hoursSaved": 1.5,
+   "hoursVerifying": 0.5,
+   "timeShiftPct": 2,
+   "learnedFrom": "trainer"
   },
   {
    "group": "non_user",
-   "location": "office",
-   "round": 6,
+   "location": "hcm_tdm_ct",
+   "round": 0,
    "seUse": {
-    "4.13": 50,
-    "5.1": 40,
-    "6.4": 30,
-    "8.1": 30,
-    "7.1": 40,
-    "4.11": 30,
-    "9.2": 50,
-    "1.1": 30,
-    "6.1": 30,
-    "12.3": 30
-   },
-   "seVerify": {
     "4.13": 40,
-    "5.1": 40,
-    "6.4": 40,
-    "8.1": 30,
-    "7.1": 30,
-    "4.11": 40,
+    "5.1": 20,
+    "6.4": 10,
+    "8.1": 10,
+    "7.1": 20,
+    "4.11": 10,
     "9.2": 30,
     "1.1": 20,
-    "6.1": 20,
-    "12.3": 50
+    "6.1": 10,
+    "12.3": 10
+   },
+   "seVerify": {
+    "4.13": 30,
+    "5.1": 30,
+    "6.4": 30,
+    "8.1": 20,
+    "7.1": 20,
+    "4.11": 20,
+    "9.2": 20,
+    "1.1": 10,
+    "6.1": 10,
+    "12.3": 30
    },
    "exercises": {
     "ex1": false,
@@ -2342,38 +2342,38 @@
     "fair2": 3,
     "fair3": 3
    },
-   "hoursSaved": 2,
-   "hoursVerifying": 1,
+   "hoursSaved": 0.5,
+   "hoursVerifying": 0,
    "timeShiftPct": 0,
-   "learnedFromPeer": true
+   "learnedFrom": "colleague"
   },
   {
    "group": "basic",
-   "location": "office",
-   "round": 6,
+   "location": "hcm_tdm_ct",
+   "round": 0,
    "seUse": {
-    "4.13": 50,
-    "5.1": 50,
-    "6.4": 60,
-    "8.1": 70,
-    "7.1": 60,
-    "4.11": 60,
-    "9.2": 50,
-    "1.1": 40,
-    "6.1": 70,
-    "12.3": 60
+    "4.13": 40,
+    "5.1": 40,
+    "6.4": 50,
+    "8.1": 60,
+    "7.1": 50,
+    "4.11": 50,
+    "9.2": 40,
+    "1.1": 30,
+    "6.1": 60,
+    "12.3": 50
    },
    "seVerify": {
-    "4.13": 30,
-    "5.1": 40,
-    "6.4": 30,
-    "8.1": 40,
-    "7.1": 40,
-    "4.11": 40,
-    "9.2": 50,
-    "1.1": 50,
-    "6.1": 50,
-    "12.3": 40
+    "4.13": 20,
+    "5.1": 30,
+    "6.4": 20,
+    "8.1": 30,
+    "7.1": 30,
+    "4.11": 30,
+    "9.2": 40,
+    "1.1": 40,
+    "6.1": 40,
+    "12.3": 30
    },
    "exercises": {
     "ex1": false,
@@ -2384,47 +2384,47 @@
     "vit1": 3,
     "vit2": 4,
     "vit3": 2,
-    "lrn1": 4,
+    "lrn1": 3,
     "lrn2": 3,
-    "lrn3": 3,
+    "lrn3": 2,
     "clr1": 2,
     "clr2": 3,
     "fair1": 3,
     "fair2": 2,
     "fair3": 4
    },
-   "hoursSaved": 6.5,
-   "hoursVerifying": 2.5,
-   "timeShiftPct": 4,
-   "learnedFromPeer": true
+   "hoursSaved": 2.5,
+   "hoursVerifying": 1,
+   "timeShiftPct": 0,
+   "learnedFrom": "colleague"
   },
   {
    "group": "self_taught",
-   "location": "office",
-   "round": 6,
+   "location": "hcm_tdm_ct",
+   "round": 0,
    "seUse": {
     "4.13": 70,
     "5.1": 60,
-    "6.4": 80,
-    "8.1": 60,
+    "6.4": 70,
+    "8.1": 50,
     "7.1": 50,
-    "4.11": 70,
-    "9.2": 70,
+    "4.11": 60,
+    "9.2": 60,
     "1.1": 70,
-    "6.1": 80,
+    "6.1": 70,
     "12.3": 70
    },
    "seVerify": {
-    "4.13": 80,
+    "4.13": 70,
     "5.1": 50,
-    "6.4": 70,
-    "8.1": 70,
+    "6.4": 60,
+    "8.1": 60,
     "7.1": 60,
-    "4.11": 60,
-    "9.2": 70,
-    "1.1": 70,
-    "6.1": 80,
-    "12.3": 70
+    "4.11": 50,
+    "9.2": 60,
+    "1.1": 60,
+    "6.1": 70,
+    "12.3": 60
    },
    "exercises": {
     "ex1": true,
@@ -2441,45 +2441,45 @@
     "clr1": 3,
     "clr2": 3,
     "fair1": 4,
-    "fair2": 3,
+    "fair2": 2,
     "fair3": 3
    },
-   "hoursSaved": 10.5,
-   "hoursVerifying": 5,
-   "timeShiftPct": 10,
-   "learnedFromPeer": false
+   "hoursSaved": 4.5,
+   "hoursVerifying": 2,
+   "timeShiftPct": 1,
+   "learnedFrom": "colleague"
   },
   {
    "group": "non_user",
-   "location": "office",
-   "round": 6,
+   "location": "hcm_tdm_ct",
+   "round": 0,
    "seUse": {
-    "4.13": 50,
-    "5.1": 40,
-    "6.4": 40,
-    "8.1": 50,
-    "7.1": 30,
-    "4.11": 30,
-    "9.2": 30,
-    "1.1": 40,
-    "6.1": 50,
-    "12.3": 30
+    "4.13": 30,
+    "5.1": 30,
+    "6.4": 20,
+    "8.1": 30,
+    "7.1": 20,
+    "4.11": 20,
+    "9.2": 20,
+    "1.1": 20,
+    "6.1": 40,
+    "12.3": 10
    },
    "seVerify": {
-    "4.13": 30,
-    "5.1": 40,
-    "6.4": 40,
-    "8.1": 40,
-    "7.1": 20,
-    "4.11": 40,
-    "9.2": 40,
-    "1.1": 30,
-    "6.1": 30,
-    "12.3": 50
+    "4.13": 10,
+    "5.1": 30,
+    "6.4": 30,
+    "8.1": 30,
+    "7.1": 10,
+    "4.11": 20,
+    "9.2": 30,
+    "1.1": 20,
+    "6.1": 20,
+    "12.3": 30
    },
    "exercises": {
     "ex1": true,
-    "ex2": true,
+    "ex2": false,
     "ex3": true
    },
    "likert": {
@@ -2488,45 +2488,45 @@
     "vit3": 3,
     "lrn1": 4,
     "lrn2": 2,
-    "lrn3": 4,
+    "lrn3": 3,
     "clr1": 2,
     "clr2": 3,
     "fair1": 3,
     "fair2": 3,
     "fair3": 4
    },
-   "hoursSaved": 1,
-   "hoursVerifying": 0.5,
+   "hoursSaved": 0,
+   "hoursVerifying": 0,
    "timeShiftPct": 0,
-   "learnedFromPeer": false
+   "learnedFrom": "trainer"
   },
   {
    "group": "basic",
-   "location": "office",
-   "round": 6,
+   "location": "hcm_tdm_ct",
+   "round": 0,
    "seUse": {
-    "4.13": 50,
-    "5.1": 70,
-    "6.4": 60,
-    "8.1": 70,
-    "7.1": 70,
-    "4.11": 70,
-    "9.2": 60,
-    "1.1": 50,
-    "6.1": 60,
-    "12.3": 60
-   },
-   "seVerify": {
-    "4.13": 30,
-    "5.1": 40,
-    "6.4": 60,
-    "8.1": 40,
-    "7.1": 50,
-    "4.11": 40,
+    "4.13": 40,
+    "5.1": 60,
+    "6.4": 50,
+    "8.1": 60,
+    "7.1": 60,
+    "4.11": 60,
     "9.2": 50,
     "1.1": 40,
-    "6.1": 30,
-    "12.3": 30
+    "6.1": 50,
+    "12.3": 50
+   },
+   "seVerify": {
+    "4.13": 20,
+    "5.1": 30,
+    "6.4": 50,
+    "8.1": 30,
+    "7.1": 40,
+    "4.11": 30,
+    "9.2": 40,
+    "1.1": 30,
+    "6.1": 20,
+    "12.3": 20
    },
    "exercises": {
     "ex1": true,
@@ -2536,48 +2536,48 @@
    "likert": {
     "vit1": 4,
     "vit2": 3,
-    "vit3": 3,
+    "vit3": 4,
     "lrn1": 3,
     "lrn2": 3,
     "lrn3": 3,
     "clr1": 3,
-    "clr2": 3,
-    "fair1": 4,
+    "clr2": 2,
+    "fair1": 3,
     "fair2": 3,
     "fair3": 3
    },
-   "hoursSaved": 7,
-   "hoursVerifying": 3.5,
-   "timeShiftPct": 3,
-   "learnedFromPeer": false
+   "hoursSaved": 3,
+   "hoursVerifying": 1.5,
+   "timeShiftPct": 0,
+   "learnedFrom": "trainer"
   },
   {
    "group": "self_taught",
-   "location": "office",
-   "round": 6,
+   "location": "hcm_tdm_ct",
+   "round": 0,
    "seUse": {
     "4.13": 80,
-    "5.1": 60,
-    "6.4": 70,
+    "5.1": 50,
+    "6.4": 60,
     "8.1": 70,
     "7.1": 60,
     "4.11": 70,
-    "9.2": 80,
-    "1.1": 70,
+    "9.2": 70,
+    "1.1": 60,
     "6.1": 70,
     "12.3": 70
    },
    "seVerify": {
-    "4.13": 70,
-    "5.1": 70,
-    "6.4": 60,
-    "8.1": 70,
+    "4.13": 60,
+    "5.1": 60,
+    "6.4": 50,
+    "8.1": 60,
     "7.1": 60,
     "4.11": 50,
-    "9.2": 60,
-    "1.1": 60,
-    "6.1": 80,
-    "12.3": 70
+    "9.2": 50,
+    "1.1": 50,
+    "6.1": 70,
+    "12.3": 60
    },
    "exercises": {
     "ex1": true,
@@ -2594,44 +2594,44 @@
     "clr1": 3,
     "clr2": 3,
     "fair1": 3,
-    "fair2": 4,
+    "fair2": 3,
     "fair3": 4
    },
-   "hoursSaved": 10,
-   "hoursVerifying": 3,
-   "timeShiftPct": 7,
-   "learnedFromPeer": true
+   "hoursSaved": 4,
+   "hoursVerifying": 1,
+   "timeShiftPct": 0,
+   "learnedFrom": "colleague"
   },
   {
    "group": "non_user",
-   "location": "office",
-   "round": 6,
+   "location": "mt_ct",
+   "round": 0,
    "seUse": {
-    "4.13": 30,
-    "5.1": 50,
-    "6.4": 40,
-    "8.1": 30,
-    "7.1": 40,
-    "4.11": 30,
-    "9.2": 40,
-    "1.1": 50,
-    "6.1": 40,
-    "12.3": 40
+    "4.13": 20,
+    "5.1": 30,
+    "6.4": 20,
+    "8.1": 20,
+    "7.1": 20,
+    "4.11": 10,
+    "9.2": 30,
+    "1.1": 40,
+    "6.1": 20,
+    "12.3": 20
    },
    "seVerify": {
-    "4.13": 30,
-    "5.1": 40,
-    "6.4": 40,
-    "8.1": 30,
-    "7.1": 40,
-    "4.11": 20,
-    "9.2": 30,
-    "1.1": 30,
-    "6.1": 20,
-    "12.3": 40
+    "4.13": 20,
+    "5.1": 30,
+    "6.4": 30,
+    "8.1": 20,
+    "7.1": 30,
+    "4.11": 10,
+    "9.2": 10,
+    "1.1": 20,
+    "6.1": 10,
+    "12.3": 30
    },
    "exercises": {
-    "ex1": true,
+    "ex1": false,
     "ex2": false,
     "ex3": true
    },
@@ -2640,46 +2640,46 @@
     "vit2": 4,
     "vit3": 4,
     "lrn1": 3,
-    "lrn2": 3,
+    "lrn2": 2,
     "lrn3": 4,
     "clr1": 2,
-    "clr2": 3,
+    "clr2": 2,
     "fair1": 3,
     "fair2": 4,
     "fair3": 4
    },
-   "hoursSaved": 3,
-   "hoursVerifying": 1,
+   "hoursSaved": 1.5,
+   "hoursVerifying": 0.5,
    "timeShiftPct": 0,
-   "learnedFromPeer": true
+   "learnedFrom": "colleague"
   },
   {
    "group": "basic",
-   "location": "office",
-   "round": 6,
+   "location": "mt_ct",
+   "round": 0,
    "seUse": {
-    "4.13": 50,
-    "5.1": 70,
-    "6.4": 60,
-    "8.1": 60,
-    "7.1": 50,
-    "4.11": 50,
-    "9.2": 70,
-    "1.1": 40,
-    "6.1": 60,
-    "12.3": 50
+    "4.13": 40,
+    "5.1": 60,
+    "6.4": 50,
+    "8.1": 50,
+    "7.1": 40,
+    "4.11": 40,
+    "9.2": 60,
+    "1.1": 30,
+    "6.1": 50,
+    "12.3": 40
    },
    "seVerify": {
-    "4.13": 60,
-    "5.1": 40,
-    "6.4": 30,
-    "8.1": 60,
-    "7.1": 50,
-    "4.11": 50,
-    "9.2": 50,
-    "1.1": 60,
-    "6.1": 50,
-    "12.3": 60
+    "4.13": 50,
+    "5.1": 30,
+    "6.4": 20,
+    "8.1": 50,
+    "7.1": 40,
+    "4.11": 40,
+    "9.2": 40,
+    "1.1": 50,
+    "6.1": 40,
+    "12.3": 50
    },
    "exercises": {
     "ex1": true,
@@ -2689,48 +2689,48 @@
    "likert": {
     "vit1": 3,
     "vit2": 4,
-    "vit3": 3,
+    "vit3": 4,
     "lrn1": 4,
     "lrn2": 4,
     "lrn3": 3,
     "clr1": 2,
-    "clr2": 3,
+    "clr2": 2,
     "fair1": 3,
     "fair2": 2,
     "fair3": 2
    },
-   "hoursSaved": 6.5,
-   "hoursVerifying": 3,
-   "timeShiftPct": 5,
-   "learnedFromPeer": true
+   "hoursSaved": 2.5,
+   "hoursVerifying": 1,
+   "timeShiftPct": 0,
+   "learnedFrom": "colleague"
   },
   {
    "group": "non_user",
-   "location": "office",
-   "round": 6,
+   "location": "mt_ct",
+   "round": 0,
    "seUse": {
-    "4.13": 50,
-    "5.1": 40,
-    "6.4": 30,
-    "8.1": 40,
-    "7.1": 30,
-    "4.11": 50,
-    "9.2": 30,
-    "1.1": 40,
-    "6.1": 50,
-    "12.3": 30
+    "4.13": 30,
+    "5.1": 30,
+    "6.4": 10,
+    "8.1": 20,
+    "7.1": 20,
+    "4.11": 40,
+    "9.2": 20,
+    "1.1": 30,
+    "6.1": 40,
+    "12.3": 10
    },
    "seVerify": {
-    "4.13": 20,
-    "5.1": 40,
-    "6.4": 40,
-    "8.1": 40,
-    "7.1": 40,
-    "4.11": 20,
-    "9.2": 30,
-    "1.1": 50,
-    "6.1": 20,
-    "12.3": 30
+    "4.13": 10,
+    "5.1": 20,
+    "6.4": 30,
+    "8.1": 20,
+    "7.1": 20,
+    "4.11": 10,
+    "9.2": 20,
+    "1.1": 30,
+    "6.1": 10,
+    "12.3": 20
    },
    "exercises": {
     "ex1": true,
@@ -2743,254 +2743,254 @@
     "vit3": 2,
     "lrn1": 4,
     "lrn2": 3,
+    "lrn3": 2,
+    "clr1": 3,
+    "clr2": 2,
+    "fair1": 4,
+    "fair2": 3,
+    "fair3": 4
+   },
+   "hoursSaved": 1,
+   "hoursVerifying": 0.5,
+   "timeShiftPct": 2,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "basic",
+   "location": "mt_ct",
+   "round": 0,
+   "seUse": {
+    "4.13": 60,
+    "5.1": 50,
+    "6.4": 50,
+    "8.1": 50,
+    "7.1": 50,
+    "4.11": 50,
+    "9.2": 40,
+    "1.1": 50,
+    "6.1": 30,
+    "12.3": 40
+   },
+   "seVerify": {
+    "4.13": 40,
+    "5.1": 40,
+    "6.4": 30,
+    "8.1": 30,
+    "7.1": 30,
+    "4.11": 40,
+    "9.2": 30,
+    "1.1": 40,
+    "6.1": 20,
+    "12.3": 50
+   },
+   "exercises": {
+    "ex1": false,
+    "ex2": true,
+    "ex3": false
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 3,
+    "vit3": 4,
+    "lrn1": 2,
+    "lrn2": 3,
+    "lrn3": 4,
+    "clr1": 3,
+    "clr2": 3,
+    "fair1": 3,
+    "fair2": 3,
+    "fair3": 2
+   },
+   "hoursSaved": 2,
+   "hoursVerifying": 1,
+   "timeShiftPct": 2,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "self_taught",
+   "location": "mt_ct",
+   "round": 0,
+   "seUse": {
+    "4.13": 60,
+    "5.1": 50,
+    "6.4": 70,
+    "8.1": 50,
+    "7.1": 50,
+    "4.11": 60,
+    "9.2": 50,
+    "1.1": 50,
+    "6.1": 80,
+    "12.3": 50
+   },
+   "seVerify": {
+    "4.13": 60,
+    "5.1": 70,
+    "6.4": 70,
+    "8.1": 60,
+    "7.1": 50,
+    "4.11": 70,
+    "9.2": 50,
+    "1.1": 50,
+    "6.1": 50,
+    "12.3": 60
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": true,
+    "ex3": false
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 4,
+    "vit3": 2,
+    "lrn1": 3,
+    "lrn2": 3,
     "lrn3": 3,
     "clr1": 3,
     "clr2": 3,
     "fair1": 4,
+    "fair2": 4,
+    "fair3": 3
+   },
+   "hoursSaved": 5,
+   "hoursVerifying": 1.5,
+   "timeShiftPct": 0,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "non_user",
+   "location": "mt_ct",
+   "round": 0,
+   "seUse": {
+    "4.13": 30,
+    "5.1": 20,
+    "6.4": 20,
+    "8.1": 30,
+    "7.1": 30,
+    "4.11": 30,
+    "9.2": 20,
+    "1.1": 30,
+    "6.1": 30,
+    "12.3": 20
+   },
+   "seVerify": {
+    "4.13": 30,
+    "5.1": 20,
+    "6.4": 10,
+    "8.1": 30,
+    "7.1": 30,
+    "4.11": 20,
+    "9.2": 10,
+    "1.1": 30,
+    "6.1": 30,
+    "12.3": 10
+   },
+   "exercises": {
+    "ex1": false,
+    "ex2": true,
+    "ex3": false
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 3,
+    "vit3": 3,
+    "lrn1": 2,
+    "lrn2": 2,
+    "lrn3": 3,
+    "clr1": 2,
+    "clr2": 2,
+    "fair1": 3,
+    "fair2": 2,
+    "fair3": 3
+   },
+   "hoursSaved": 0,
+   "hoursVerifying": 0,
+   "timeShiftPct": 0,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "basic",
+   "location": "mt_ct",
+   "round": 0,
+   "seUse": {
+    "4.13": 40,
+    "5.1": 40,
+    "6.4": 50,
+    "8.1": 30,
+    "7.1": 40,
+    "4.11": 60,
+    "9.2": 30,
+    "1.1": 30,
+    "6.1": 60,
+    "12.3": 50
+   },
+   "seVerify": {
+    "4.13": 40,
+    "5.1": 40,
+    "6.4": 40,
+    "8.1": 40,
+    "7.1": 30,
+    "4.11": 50,
+    "9.2": 30,
+    "1.1": 50,
+    "6.1": 50,
+    "12.3": 40
+   },
+   "exercises": {
+    "ex1": false,
+    "ex2": true,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 4,
+    "vit3": 2,
+    "lrn1": 2,
+    "lrn2": 2,
+    "lrn3": 3,
+    "clr1": 2,
+    "clr2": 2,
+    "fair1": 3,
     "fair2": 3,
     "fair3": 4
    },
    "hoursSaved": 2.5,
    "hoursVerifying": 1,
-   "timeShiftPct": 3,
-   "learnedFromPeer": true
-  },
-  {
-   "group": "basic",
-   "location": "office",
-   "round": 6,
-   "seUse": {
-    "4.13": 70,
-    "5.1": 60,
-    "6.4": 60,
-    "8.1": 60,
-    "7.1": 60,
-    "4.11": 60,
-    "9.2": 50,
-    "1.1": 60,
-    "6.1": 40,
-    "12.3": 50
-   },
-   "seVerify": {
-    "4.13": 50,
-    "5.1": 50,
-    "6.4": 40,
-    "8.1": 40,
-    "7.1": 40,
-    "4.11": 50,
-    "9.2": 40,
-    "1.1": 50,
-    "6.1": 30,
-    "12.3": 60
-   },
-   "exercises": {
-    "ex1": true,
-    "ex2": true,
-    "ex3": false
-   },
-   "likert": {
-    "vit1": 4,
-    "vit2": 3,
-    "vit3": 3,
-    "lrn1": 3,
-    "lrn2": 4,
-    "lrn3": 4,
-    "clr1": 4,
-    "clr2": 3,
-    "fair1": 3,
-    "fair2": 4,
-    "fair3": 3
-   },
-   "hoursSaved": 6,
-   "hoursVerifying": 2.5,
-   "timeShiftPct": 8,
-   "learnedFromPeer": true
+   "timeShiftPct": 1,
+   "learnedFrom": "colleague"
   },
   {
    "group": "self_taught",
-   "location": "office",
-   "round": 6,
+   "location": "hoa_xuan",
+   "round": 0,
    "seUse": {
-    "4.13": 60,
-    "5.1": 60,
-    "6.4": 80,
-    "8.1": 50,
-    "7.1": 60,
-    "4.11": 60,
-    "9.2": 50,
-    "1.1": 60,
-    "6.1": 80,
-    "12.3": 60
-   },
-   "seVerify": {
     "4.13": 70,
-    "5.1": 80,
-    "6.4": 70,
-    "8.1": 60,
-    "7.1": 50,
-    "4.11": 80,
-    "9.2": 60,
-    "1.1": 60,
-    "6.1": 60,
-    "12.3": 70
-   },
-   "exercises": {
-    "ex1": true,
-    "ex2": true,
-    "ex3": false
-   },
-   "likert": {
-    "vit1": 3,
-    "vit2": 4,
-    "vit3": 2,
-    "lrn1": 3,
-    "lrn2": 3,
-    "lrn3": 3,
-    "clr1": 4,
-    "clr2": 4,
-    "fair1": 4,
-    "fair2": 4,
-    "fair3": 3
-   },
-   "hoursSaved": 11,
-   "hoursVerifying": 4,
-   "timeShiftPct": 6,
-   "learnedFromPeer": false
-  },
-  {
-   "group": "non_user",
-   "location": "office",
-   "round": 6,
-   "seUse": {
-    "4.13": 40,
-    "5.1": 30,
-    "6.4": 40,
-    "8.1": 40,
-    "7.1": 40,
-    "4.11": 40,
-    "9.2": 40,
-    "1.1": 40,
-    "6.1": 50,
-    "12.3": 40
-   },
-   "seVerify": {
-    "4.13": 40,
-    "5.1": 40,
-    "6.4": 20,
-    "8.1": 40,
-    "7.1": 40,
-    "4.11": 30,
-    "9.2": 30,
-    "1.1": 40,
-    "6.1": 40,
-    "12.3": 30
-   },
-   "exercises": {
-    "ex1": false,
-    "ex2": true,
-    "ex3": false
-   },
-   "likert": {
-    "vit1": 3,
-    "vit2": 3,
-    "vit3": 3,
-    "lrn1": 3,
-    "lrn2": 3,
-    "lrn3": 3,
-    "clr1": 3,
-    "clr2": 2,
-    "fair1": 3,
-    "fair2": 2,
-    "fair3": 3
-   },
-   "hoursSaved": 1,
-   "hoursVerifying": 0.5,
-   "timeShiftPct": 0,
-   "learnedFromPeer": false
-  },
-  {
-   "group": "basic",
-   "location": "office",
-   "round": 6,
-   "seUse": {
-    "4.13": 50,
     "5.1": 50,
     "6.4": 60,
-    "8.1": 40,
-    "7.1": 50,
-    "4.11": 70,
-    "9.2": 40,
-    "1.1": 40,
-    "6.1": 70,
-    "12.3": 60
-   },
-   "seVerify": {
-    "4.13": 50,
-    "5.1": 50,
-    "6.4": 50,
-    "8.1": 50,
-    "7.1": 40,
-    "4.11": 60,
-    "9.2": 40,
-    "1.1": 60,
-    "6.1": 60,
-    "12.3": 50
-   },
-   "exercises": {
-    "ex1": false,
-    "ex2": true,
-    "ex3": true
-   },
-   "likert": {
-    "vit1": 3,
-    "vit2": 4,
-    "vit3": 2,
-    "lrn1": 3,
-    "lrn2": 3,
-    "lrn3": 3,
-    "clr1": 2,
-    "clr2": 2,
-    "fair1": 3,
-    "fair2": 3,
-    "fair3": 4
-   },
-   "hoursSaved": 6.5,
-   "hoursVerifying": 2.5,
-   "timeShiftPct": 7,
-   "learnedFromPeer": true
-  },
-  {
-   "group": "self_taught",
-   "location": "office",
-   "round": 6,
-   "seUse": {
-    "4.13": 80,
-    "5.1": 60,
-    "6.4": 60,
-    "8.1": 80,
+    "8.1": 70,
     "7.1": 80,
-    "4.11": 60,
+    "4.11": 50,
     "9.2": 70,
-    "1.1": 60,
-    "6.1": 60,
-    "12.3": 80
+    "1.1": 50,
+    "6.1": 50,
+    "12.3": 70
    },
    "seVerify": {
     "4.13": 50,
-    "5.1": 60,
+    "5.1": 50,
     "6.4": 70,
-    "8.1": 80,
-    "7.1": 70,
-    "4.11": 80,
-    "9.2": 70,
+    "8.1": 70,
+    "7.1": 60,
+    "4.11": 70,
+    "9.2": 60,
     "1.1": 50,
-    "6.1": 60,
-    "12.3": 70
+    "6.1": 50,
+    "12.3": 60
    },
    "exercises": {
     "ex1": true,
     "ex2": true,
-    "ex3": true
+    "ex3": false
    },
    "likert": {
     "vit1": 4,
@@ -3003,40 +3003,40 @@
     "clr2": 3,
     "fair1": 4,
     "fair2": 3,
-    "fair3": 3
+    "fair3": 2
    },
-   "hoursSaved": 9.5,
-   "hoursVerifying": 3,
-   "timeShiftPct": 8,
-   "learnedFromPeer": true
+   "hoursSaved": 3.5,
+   "hoursVerifying": 1,
+   "timeShiftPct": 0,
+   "learnedFrom": "colleague"
   },
   {
    "group": "non_user",
-   "location": "site_near",
-   "round": 6,
+   "location": "hoa_xuan",
+   "round": 0,
    "seUse": {
-    "4.13": 40,
-    "5.1": 50,
-    "6.4": 50,
-    "8.1": 30,
-    "7.1": 40,
-    "4.11": 40,
-    "9.2": 50,
-    "1.1": 40,
-    "6.1": 40,
-    "12.3": 40
+    "4.13": 30,
+    "5.1": 40,
+    "6.4": 30,
+    "8.1": 20,
+    "7.1": 20,
+    "4.11": 20,
+    "9.2": 40,
+    "1.1": 30,
+    "6.1": 20,
+    "12.3": 30
    },
    "seVerify": {
-    "4.13": 30,
-    "5.1": 20,
-    "6.4": 20,
-    "8.1": 20,
-    "7.1": 30,
-    "4.11": 30,
-    "9.2": 20,
-    "1.1": 40,
-    "6.1": 40,
-    "12.3": 30
+    "4.13": 20,
+    "5.1": 10,
+    "6.4": 10,
+    "8.1": 10,
+    "7.1": 10,
+    "4.11": 20,
+    "9.2": 10,
+    "1.1": 20,
+    "6.1": 30,
+    "12.3": 10
    },
    "exercises": {
     "ex1": true,
@@ -3049,49 +3049,49 @@
     "vit3": 2,
     "lrn1": 3,
     "lrn2": 3,
-    "lrn3": 3,
-    "clr1": 2,
+    "lrn3": 2,
+    "clr1": 1,
     "clr2": 2,
     "fair1": 4,
     "fair2": 3,
     "fair3": 3
    },
-   "hoursSaved": 2,
-   "hoursVerifying": 1,
+   "hoursSaved": 0.5,
+   "hoursVerifying": 0,
    "timeShiftPct": 0,
-   "learnedFromPeer": false
+   "learnedFrom": "trainer"
   },
   {
    "group": "basic",
-   "location": "site_near",
-   "round": 6,
+   "location": "hoa_xuan",
+   "round": 0,
    "seUse": {
-    "4.13": 70,
-    "5.1": 40,
-    "6.4": 60,
-    "8.1": 50,
-    "7.1": 70,
-    "4.11": 70,
-    "9.2": 50,
-    "1.1": 60,
-    "6.1": 70,
-    "12.3": 60
+    "4.13": 60,
+    "5.1": 30,
+    "6.4": 50,
+    "8.1": 40,
+    "7.1": 60,
+    "4.11": 60,
+    "9.2": 40,
+    "1.1": 50,
+    "6.1": 60,
+    "12.3": 50
    },
    "seVerify": {
-    "4.13": 40,
-    "5.1": 60,
-    "6.4": 50,
-    "8.1": 50,
-    "7.1": 50,
-    "4.11": 40,
-    "9.2": 30,
-    "1.1": 60,
-    "6.1": 60,
-    "12.3": 60
+    "4.13": 30,
+    "5.1": 50,
+    "6.4": 40,
+    "8.1": 40,
+    "7.1": 40,
+    "4.11": 30,
+    "9.2": 20,
+    "1.1": 50,
+    "6.1": 50,
+    "12.3": 50
    },
    "exercises": {
-    "ex1": true,
-    "ex2": true,
+    "ex1": false,
+    "ex2": false,
     "ex3": false
    },
    "likert": {
@@ -3099,51 +3099,51 @@
     "vit2": 3,
     "vit3": 3,
     "lrn1": 3,
-    "lrn2": 4,
+    "lrn2": 3,
     "lrn3": 4,
-    "clr1": 3,
-    "clr2": 3,
+    "clr1": 2,
+    "clr2": 2,
     "fair1": 3,
-    "fair2": 4,
+    "fair2": 3,
     "fair3": 2
    },
-   "hoursSaved": 7.5,
-   "hoursVerifying": 3,
-   "timeShiftPct": 4,
-   "learnedFromPeer": true
+   "hoursSaved": 3.5,
+   "hoursVerifying": 1.5,
+   "timeShiftPct": 0,
+   "learnedFrom": "colleague"
   },
   {
    "group": "non_user",
-   "location": "site_near",
-   "round": 6,
+   "location": "hoa_xuan",
+   "round": 0,
    "seUse": {
-    "4.13": 50,
-    "5.1": 30,
-    "6.4": 40,
-    "8.1": 40,
-    "7.1": 50,
-    "4.11": 50,
-    "9.2": 40,
-    "1.1": 40,
-    "6.1": 50,
-    "12.3": 30
+    "4.13": 30,
+    "5.1": 20,
+    "6.4": 20,
+    "8.1": 30,
+    "7.1": 30,
+    "4.11": 30,
+    "9.2": 20,
+    "1.1": 30,
+    "6.1": 40,
+    "12.3": 20
    },
    "seVerify": {
-    "4.13": 50,
-    "5.1": 20,
-    "6.4": 30,
-    "8.1": 20,
-    "7.1": 30,
-    "4.11": 40,
-    "9.2": 40,
-    "1.1": 20,
-    "6.1": 40,
-    "12.3": 30
+    "4.13": 30,
+    "5.1": 10,
+    "6.4": 10,
+    "8.1": 10,
+    "7.1": 20,
+    "4.11": 20,
+    "9.2": 30,
+    "1.1": 10,
+    "6.1": 30,
+    "12.3": 10
    },
    "exercises": {
     "ex1": false,
     "ex2": false,
-    "ex3": true
+    "ex3": false
    },
    "likert": {
     "vit1": 3,
@@ -3155,41 +3155,41 @@
     "clr1": 3,
     "clr2": 3,
     "fair1": 2,
-    "fair2": 3,
+    "fair2": 2,
     "fair3": 3
    },
-   "hoursSaved": 2.5,
-   "hoursVerifying": 1,
+   "hoursSaved": 1,
+   "hoursVerifying": 0.5,
    "timeShiftPct": 0,
-   "learnedFromPeer": true
+   "learnedFrom": "trainer"
   },
   {
    "group": "basic",
-   "location": "site_near",
-   "round": 6,
+   "location": "hoa_xuan",
+   "round": 0,
    "seUse": {
-    "4.13": 50,
-    "5.1": 50,
-    "6.4": 60,
-    "8.1": 70,
-    "7.1": 70,
-    "4.11": 60,
-    "9.2": 50,
-    "1.1": 60,
-    "6.1": 70,
-    "12.3": 50
+    "4.13": 40,
+    "5.1": 40,
+    "6.4": 50,
+    "8.1": 60,
+    "7.1": 60,
+    "4.11": 50,
+    "9.2": 40,
+    "1.1": 50,
+    "6.1": 60,
+    "12.3": 40
    },
    "seVerify": {
-    "4.13": 50,
-    "5.1": 60,
-    "6.4": 50,
-    "8.1": 50,
-    "7.1": 60,
-    "4.11": 30,
-    "9.2": 40,
-    "1.1": 40,
-    "6.1": 30,
-    "12.3": 40
+    "4.13": 40,
+    "5.1": 50,
+    "6.4": 40,
+    "8.1": 40,
+    "7.1": 50,
+    "4.11": 20,
+    "9.2": 30,
+    "1.1": 30,
+    "6.1": 20,
+    "12.3": 30
    },
    "exercises": {
     "ex1": true,
@@ -3198,49 +3198,49 @@
    },
    "likert": {
     "vit1": 3,
-    "vit2": 4,
+    "vit2": 3,
     "vit3": 2,
     "lrn1": 3,
-    "lrn2": 4,
+    "lrn2": 3,
     "lrn3": 3,
-    "clr1": 4,
+    "clr1": 3,
     "clr2": 2,
     "fair1": 3,
-    "fair2": 4,
+    "fair2": 3,
     "fair3": 4
    },
-   "hoursSaved": 5.5,
-   "hoursVerifying": 2,
-   "timeShiftPct": 6,
-   "learnedFromPeer": true
+   "hoursSaved": 1.5,
+   "hoursVerifying": 0.5,
+   "timeShiftPct": 0,
+   "learnedFrom": "colleague"
   },
   {
    "group": "self_taught",
-   "location": "site_near",
-   "round": 6,
+   "location": "hoa_xuan",
+   "round": 0,
    "seUse": {
-    "4.13": 80,
-    "5.1": 60,
-    "6.4": 60,
-    "8.1": 80,
-    "7.1": 80,
+    "4.13": 70,
+    "5.1": 50,
+    "6.4": 50,
+    "8.1": 70,
+    "7.1": 70,
     "4.11": 60,
     "9.2": 60,
     "1.1": 50,
     "6.1": 70,
-    "12.3": 70
+    "12.3": 60
    },
    "seVerify": {
     "4.13": 60,
-    "5.1": 70,
-    "6.4": 80,
-    "8.1": 60,
-    "7.1": 60,
+    "5.1": 60,
+    "6.4": 70,
+    "8.1": 50,
+    "7.1": 50,
     "4.11": 60,
-    "9.2": 70,
+    "9.2": 60,
     "1.1": 70,
-    "6.1": 70,
-    "12.3": 60
+    "6.1": 60,
+    "12.3": 50
    },
    "exercises": {
     "ex1": false,
@@ -3254,20 +3254,20 @@
     "lrn1": 4,
     "lrn2": 4,
     "lrn3": 3,
-    "clr1": 3,
-    "clr2": 3,
+    "clr1": 2,
+    "clr2": 2,
     "fair1": 3,
     "fair2": 3,
     "fair3": 3
    },
-   "hoursSaved": 9,
-   "hoursVerifying": 3.5,
-   "timeShiftPct": 10,
-   "learnedFromPeer": true
+   "hoursSaved": 3,
+   "hoursVerifying": 1,
+   "timeShiftPct": 1,
+   "learnedFrom": "colleague"
   },
   {
    "group": "non_user",
-   "location": "site_near",
+   "location": "hcm_tl_mt",
    "round": 6,
    "seUse": {
     "4.13": 40,
@@ -3314,11 +3314,11 @@
    "hoursSaved": 2.5,
    "hoursVerifying": 1,
    "timeShiftPct": 2,
-   "learnedFromPeer": false
+   "learnedFrom": "trainer"
   },
   {
    "group": "basic",
-   "location": "site_near",
+   "location": "hcm_tl_mt",
    "round": 6,
    "seUse": {
     "4.13": 60,
@@ -3365,11 +3365,11 @@
    "hoursSaved": 5.5,
    "hoursVerifying": 1.5,
    "timeShiftPct": 5,
-   "learnedFromPeer": true
+   "learnedFrom": "colleague"
   },
   {
    "group": "self_taught",
-   "location": "site_near",
+   "location": "hcm_tl_mt",
    "round": 6,
    "seUse": {
     "4.13": 60,
@@ -3416,11 +3416,11 @@
    "hoursSaved": 10.5,
    "hoursVerifying": 3.5,
    "timeShiftPct": 8,
-   "learnedFromPeer": false
+   "learnedFrom": "trainer"
   },
   {
    "group": "non_user",
-   "location": "site_near",
+   "location": "hcm_tl_mt",
    "round": 6,
    "seUse": {
     "4.13": 50,
@@ -3467,11 +3467,11 @@
    "hoursSaved": 3,
    "hoursVerifying": 1,
    "timeShiftPct": 1,
-   "learnedFromPeer": false
+   "learnedFrom": "trainer"
   },
   {
    "group": "basic",
-   "location": "site_near",
+   "location": "hcm_tl_mt",
    "round": 6,
    "seUse": {
     "4.13": 50,
@@ -3518,11 +3518,11 @@
    "hoursSaved": 7,
    "hoursVerifying": 2.5,
    "timeShiftPct": 6,
-   "learnedFromPeer": false
+   "learnedFrom": "trainer"
   },
   {
    "group": "non_user",
-   "location": "site_near",
+   "location": "hcm_tl_mt",
    "round": 6,
    "seUse": {
     "4.13": 30,
@@ -3569,11 +3569,11 @@
    "hoursSaved": 2,
    "hoursVerifying": 0.5,
    "timeShiftPct": 2,
-   "learnedFromPeer": true
+   "learnedFrom": "colleague"
   },
   {
    "group": "basic",
-   "location": "site_near",
+   "location": "hcm_tl_mt",
    "round": 6,
    "seUse": {
     "4.13": 60,
@@ -3620,11 +3620,11 @@
    "hoursSaved": 5,
    "hoursVerifying": 2.5,
    "timeShiftPct": 3,
-   "learnedFromPeer": false
+   "learnedFrom": "trainer"
   },
   {
    "group": "self_taught",
-   "location": "site_near",
+   "location": "hcm_tl_mt",
    "round": 6,
    "seUse": {
     "4.13": 70,
@@ -3671,11 +3671,11 @@
    "hoursSaved": 11,
    "hoursVerifying": 5,
    "timeShiftPct": 11,
-   "learnedFromPeer": true
+   "learnedFrom": "colleague"
   },
   {
    "group": "non_user",
-   "location": "site_far",
+   "location": "hcm_lt",
    "round": 6,
    "seUse": {
     "4.13": 40,
@@ -3715,18 +3715,18 @@
     "lrn3": 3,
     "clr1": 3,
     "clr2": 2,
-    "fair1": 3,
-    "fair2": 2,
+    "fair1": 4,
+    "fair2": 3,
     "fair3": 2
    },
    "hoursSaved": 1.5,
    "hoursVerifying": 0.5,
    "timeShiftPct": 3,
-   "learnedFromPeer": true
+   "learnedFrom": "colleague"
   },
   {
    "group": "basic",
-   "location": "site_far",
+   "location": "hcm_lt",
    "round": 6,
    "seUse": {
     "4.13": 50,
@@ -3766,18 +3766,18 @@
     "lrn3": 3,
     "clr1": 2,
     "clr2": 3,
-    "fair1": 2,
+    "fair1": 3,
     "fair2": 3,
-    "fair3": 2
+    "fair3": 3
    },
    "hoursSaved": 7,
    "hoursVerifying": 3.5,
    "timeShiftPct": 6,
-   "learnedFromPeer": true
+   "learnedFrom": "colleague"
   },
   {
    "group": "self_taught",
-   "location": "site_far",
+   "location": "hcm_lt",
    "round": 6,
    "seUse": {
     "4.13": 70,
@@ -3818,17 +3818,17 @@
     "clr1": 3,
     "clr2": 2,
     "fair1": 3,
-    "fair2": 2,
+    "fair2": 3,
     "fair3": 3
    },
    "hoursSaved": 11,
    "hoursVerifying": 4.5,
    "timeShiftPct": 7,
-   "learnedFromPeer": false
+   "learnedFrom": "trainer"
   },
   {
    "group": "non_user",
-   "location": "site_far",
+   "location": "hcm_lt",
    "round": 6,
    "seUse": {
     "4.13": 50,
@@ -3866,20 +3866,20 @@
     "lrn1": 3,
     "lrn2": 3,
     "lrn3": 4,
-    "clr1": 2,
-    "clr2": 2,
-    "fair1": 3,
-    "fair2": 3,
+    "clr1": 3,
+    "clr2": 3,
+    "fair1": 4,
+    "fair2": 4,
     "fair3": 3
    },
    "hoursSaved": 2,
    "hoursVerifying": 1,
    "timeShiftPct": 0,
-   "learnedFromPeer": true
+   "learnedFrom": "colleague"
   },
   {
    "group": "basic",
-   "location": "site_far",
+   "location": "hcm_lt",
    "round": 6,
    "seUse": {
     "4.13": 60,
@@ -3906,7 +3906,7 @@
     "12.3": 40
    },
    "exercises": {
-    "ex1": false,
+    "ex1": true,
     "ex2": true,
     "ex3": false
    },
@@ -3917,20 +3917,20 @@
     "lrn1": 4,
     "lrn2": 3,
     "lrn3": 4,
-    "clr1": 3,
-    "clr2": 2,
-    "fair1": 2,
-    "fair2": 3,
+    "clr1": 4,
+    "clr2": 3,
+    "fair1": 3,
+    "fair2": 4,
     "fair3": 3
    },
    "hoursSaved": 7,
    "hoursVerifying": 2,
    "timeShiftPct": 9,
-   "learnedFromPeer": true
+   "learnedFrom": "colleague"
   },
   {
    "group": "non_user",
-   "location": "site_far",
+   "location": "hcm_lt",
    "round": 6,
    "seUse": {
     "4.13": 50,
@@ -3971,41 +3971,41 @@
     "clr1": 2,
     "clr2": 2,
     "fair1": 3,
-    "fair2": 3,
-    "fair3": 2
+    "fair2": 4,
+    "fair3": 3
    },
    "hoursSaved": 1,
    "hoursVerifying": 0.5,
    "timeShiftPct": 4,
-   "learnedFromPeer": true
+   "learnedFrom": "colleague"
   },
   {
    "group": "basic",
-   "location": "office",
-   "round": 12,
+   "location": "hcm_lt",
+   "round": 6,
    "seUse": {
-    "4.13": 70,
-    "5.1": 60,
-    "6.4": 60,
-    "8.1": 50,
+    "4.13": 60,
+    "5.1": 50,
+    "6.4": 50,
+    "8.1": 40,
     "7.1": 60,
-    "4.11": 70,
+    "4.11": 60,
+    "9.2": 60,
+    "1.1": 50,
+    "6.1": 40,
+    "12.3": 70
+   },
+   "seVerify": {
+    "4.13": 40,
+    "5.1": 60,
+    "6.4": 50,
+    "8.1": 60,
+    "7.1": 40,
+    "4.11": 50,
     "9.2": 60,
     "1.1": 60,
     "6.1": 50,
-    "12.3": 80
-   },
-   "seVerify": {
-    "4.13": 50,
-    "5.1": 70,
-    "6.4": 60,
-    "8.1": 70,
-    "7.1": 50,
-    "4.11": 60,
-    "9.2": 70,
-    "1.1": 70,
-    "6.1": 50,
-    "12.3": 50
+    "12.3": 40
    },
    "exercises": {
     "ex1": true,
@@ -4025,36 +4025,36 @@
     "fair2": 3,
     "fair3": 4
    },
-   "hoursSaved": 8.5,
-   "hoursVerifying": 4,
-   "timeShiftPct": 12,
-   "learnedFromPeer": true
+   "hoursSaved": 7,
+   "hoursVerifying": 3.5,
+   "timeShiftPct": 6,
+   "learnedFrom": "trainer"
   },
   {
    "group": "self_taught",
-   "location": "office",
-   "round": 12,
+   "location": "hcm_lt",
+   "round": 6,
    "seUse": {
-    "4.13": 70,
+    "4.13": 60,
     "5.1": 80,
-    "6.4": 80,
+    "6.4": 70,
     "8.1": 60,
+    "7.1": 50,
+    "4.11": 80,
+    "9.2": 50,
+    "1.1": 60,
+    "6.1": 70,
+    "12.3": 70
+   },
+   "seVerify": {
+    "4.13": 60,
+    "5.1": 80,
+    "6.4": 60,
+    "8.1": 70,
     "7.1": 60,
     "4.11": 80,
     "9.2": 60,
-    "1.1": 70,
-    "6.1": 70,
-    "12.3": 80
-   },
-   "seVerify": {
-    "4.13": 70,
-    "5.1": 80,
-    "6.4": 70,
-    "8.1": 80,
-    "7.1": 70,
-    "4.11": 80,
-    "9.2": 60,
-    "1.1": 60,
+    "1.1": 50,
     "6.1": 70,
     "12.3": 60
    },
@@ -4064,50 +4064,50 @@
     "ex3": false
    },
    "likert": {
-    "vit1": 3,
+    "vit1": 4,
     "vit2": 4,
-    "vit3": 4,
+    "vit3": 3,
     "lrn1": 4,
     "lrn2": 3,
     "lrn3": 3,
-    "clr1": 4,
-    "clr2": 3,
+    "clr1": 3,
+    "clr2": 2,
     "fair1": 3,
     "fair2": 3,
     "fair3": 4
    },
-   "hoursSaved": 9.5,
-   "hoursVerifying": 4,
-   "timeShiftPct": 14,
-   "learnedFromPeer": false
+   "hoursSaved": 8.5,
+   "hoursVerifying": 3.5,
+   "timeShiftPct": 8,
+   "learnedFrom": "trainer"
   },
   {
    "group": "non_user",
-   "location": "office",
-   "round": 12,
+   "location": "dd_tl",
+   "round": 6,
    "seUse": {
-    "4.13": 50,
-    "5.1": 60,
-    "6.4": 40,
-    "8.1": 60,
-    "7.1": 60,
-    "4.11": 50,
-    "9.2": 60,
-    "1.1": 60,
-    "6.1": 60,
-    "12.3": 50
+    "4.13": 40,
+    "5.1": 50,
+    "6.4": 30,
+    "8.1": 50,
+    "7.1": 50,
+    "4.11": 40,
+    "9.2": 50,
+    "1.1": 50,
+    "6.1": 50,
+    "12.3": 40
    },
    "seVerify": {
-    "4.13": 30,
-    "5.1": 60,
-    "6.4": 40,
-    "8.1": 40,
-    "7.1": 60,
-    "4.11": 40,
-    "9.2": 30,
-    "1.1": 60,
-    "6.1": 40,
-    "12.3": 40
+    "4.13": 20,
+    "5.1": 50,
+    "6.4": 30,
+    "8.1": 30,
+    "7.1": 50,
+    "4.11": 30,
+    "9.2": 20,
+    "1.1": 50,
+    "6.1": 30,
+    "12.3": 30
    },
    "exercises": {
     "ex1": false,
@@ -4123,42 +4123,42 @@
     "lrn3": 4,
     "clr1": 3,
     "clr2": 2,
-    "fair1": 3,
-    "fair2": 4,
-    "fair3": 4
+    "fair1": 2,
+    "fair2": 3,
+    "fair3": 3
    },
-   "hoursSaved": 4,
-   "hoursVerifying": 1.5,
-   "timeShiftPct": 4,
-   "learnedFromPeer": false
+   "hoursSaved": 3,
+   "hoursVerifying": 1,
+   "timeShiftPct": 3,
+   "learnedFrom": "trainer"
   },
   {
    "group": "basic",
-   "location": "office",
-   "round": 12,
+   "location": "dd_tl",
+   "round": 6,
    "seUse": {
-    "4.13": 60,
-    "5.1": 50,
-    "6.4": 50,
-    "8.1": 50,
-    "7.1": 50,
+    "4.13": 50,
+    "5.1": 40,
+    "6.4": 40,
+    "8.1": 40,
+    "7.1": 40,
     "4.11": 70,
-    "9.2": 50,
-    "1.1": 50,
-    "6.1": 70,
-    "12.3": 70
+    "9.2": 40,
+    "1.1": 40,
+    "6.1": 60,
+    "12.3": 60
    },
    "seVerify": {
-    "4.13": 40,
-    "5.1": 40,
-    "6.4": 50,
-    "8.1": 60,
-    "7.1": 70,
+    "4.13": 30,
+    "5.1": 30,
+    "6.4": 40,
+    "8.1": 50,
+    "7.1": 60,
     "4.11": 40,
-    "9.2": 60,
-    "1.1": 60,
-    "6.1": 50,
-    "12.3": 70
+    "9.2": 50,
+    "1.1": 50,
+    "6.1": 40,
+    "12.3": 60
    },
    "exercises": {
     "ex1": true,
@@ -4172,44 +4172,44 @@
     "lrn1": 4,
     "lrn2": 4,
     "lrn3": 3,
-    "clr1": 3,
-    "clr2": 4,
-    "fair1": 4,
-    "fair2": 4,
-    "fair3": 4
+    "clr1": 2,
+    "clr2": 3,
+    "fair1": 3,
+    "fair2": 3,
+    "fair3": 3
    },
-   "hoursSaved": 7.5,
-   "hoursVerifying": 2.5,
-   "timeShiftPct": 14,
-   "learnedFromPeer": true
+   "hoursSaved": 6,
+   "hoursVerifying": 2,
+   "timeShiftPct": 8,
+   "learnedFrom": "colleague"
   },
   {
    "group": "self_taught",
-   "location": "office",
-   "round": 12,
+   "location": "dd_tl",
+   "round": 6,
    "seUse": {
     "4.13": 80,
-    "5.1": 70,
+    "5.1": 60,
     "6.4": 80,
     "8.1": 80,
     "7.1": 80,
-    "4.11": 80,
-    "9.2": 80,
+    "4.11": 70,
+    "9.2": 70,
     "1.1": 80,
-    "6.1": 70,
+    "6.1": 60,
     "12.3": 60
    },
    "seVerify": {
     "4.13": 70,
     "5.1": 80,
-    "6.4": 60,
+    "6.4": 50,
     "8.1": 80,
-    "7.1": 80,
-    "4.11": 80,
-    "9.2": 70,
+    "7.1": 70,
+    "4.11": 70,
+    "9.2": 60,
     "1.1": 60,
     "6.1": 70,
-    "12.3": 80
+    "12.3": 70
    },
    "exercises": {
     "ex1": false,
@@ -4217,50 +4217,101 @@
     "ex3": true
    },
    "likert": {
-    "vit1": 2,
+    "vit1": 3,
     "vit2": 3,
-    "vit3": 3,
+    "vit3": 2,
     "lrn1": 3,
     "lrn2": 3,
     "lrn3": 3,
-    "clr1": 4,
-    "clr2": 4,
-    "fair1": 4,
-    "fair2": 4,
-    "fair3": 4
+    "clr1": 3,
+    "clr2": 3,
+    "fair1": 3,
+    "fair2": 3,
+    "fair3": 3
    },
-   "hoursSaved": 10.5,
+   "hoursSaved": 9.5,
    "hoursVerifying": 3.5,
-   "timeShiftPct": 14,
-   "learnedFromPeer": false
+   "timeShiftPct": 8,
+   "learnedFrom": "colleague"
   },
   {
    "group": "non_user",
-   "location": "office",
-   "round": 12,
+   "location": "hn_cl",
+   "round": 6,
+   "seUse": {
+    "4.13": 40,
+    "5.1": 50,
+    "6.4": 30,
+    "8.1": 50,
+    "7.1": 40,
+    "4.11": 40,
+    "9.2": 30,
+    "1.1": 40,
+    "6.1": 40,
+    "12.3": 40
+   },
+   "seVerify": {
+    "4.13": 30,
+    "5.1": 30,
+    "6.4": 50,
+    "8.1": 50,
+    "7.1": 50,
+    "4.11": 40,
+    "9.2": 50,
+    "1.1": 20,
+    "6.1": 30,
+    "12.3": 20
+   },
+   "exercises": {
+    "ex1": false,
+    "ex2": false,
+    "ex3": false
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 4,
+    "vit3": 2,
+    "lrn1": 4,
+    "lrn2": 4,
+    "lrn3": 3,
+    "clr1": 1,
+    "clr2": 2,
+    "fair1": 3,
+    "fair2": 3,
+    "fair3": 3
+   },
+   "hoursSaved": 1.5,
+   "hoursVerifying": 0.5,
+   "timeShiftPct": 0,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "basic",
+   "location": "hn_cl",
+   "round": 6,
    "seUse": {
     "4.13": 50,
-    "5.1": 60,
+    "5.1": 50,
     "6.4": 40,
-    "8.1": 60,
-    "7.1": 50,
-    "4.11": 50,
+    "8.1": 40,
+    "7.1": 60,
+    "4.11": 60,
     "9.2": 40,
-    "1.1": 50,
-    "6.1": 50,
+    "1.1": 60,
+    "6.1": 60,
     "12.3": 50
    },
    "seVerify": {
-    "4.13": 40,
-    "5.1": 40,
-    "6.4": 60,
-    "8.1": 60,
-    "7.1": 60,
-    "4.11": 50,
-    "9.2": 60,
-    "1.1": 30,
-    "6.1": 40,
-    "12.3": 30
+    "4.13": 50,
+    "5.1": 30,
+    "6.4": 50,
+    "8.1": 50,
+    "7.1": 30,
+    "4.11": 30,
+    "9.2": 50,
+    "1.1": 60,
+    "6.1": 50,
+    "12.3": 60
    },
    "exercises": {
     "ex1": false,
@@ -4276,96 +4327,45 @@
     "lrn3": 4,
     "clr1": 2,
     "clr2": 3,
-    "fair1": 4,
-    "fair2": 4,
-    "fair3": 4
-   },
-   "hoursSaved": 2.5,
-   "hoursVerifying": 1,
-   "timeShiftPct": 0,
-   "learnedFromPeer": true
-  },
-  {
-   "group": "basic",
-   "location": "office",
-   "round": 12,
-   "seUse": {
-    "4.13": 60,
-    "5.1": 60,
-    "6.4": 50,
-    "8.1": 50,
-    "7.1": 70,
-    "4.11": 70,
-    "9.2": 50,
-    "1.1": 70,
-    "6.1": 70,
-    "12.3": 60
-   },
-   "seVerify": {
-    "4.13": 60,
-    "5.1": 40,
-    "6.4": 60,
-    "8.1": 50,
-    "7.1": 40,
-    "4.11": 40,
-    "9.2": 60,
-    "1.1": 60,
-    "6.1": 60,
-    "12.3": 70
-   },
-   "exercises": {
-    "ex1": false,
-    "ex2": true,
-    "ex3": true
-   },
-   "likert": {
-    "vit1": 3,
-    "vit2": 4,
-    "vit3": 2,
-    "lrn1": 4,
-    "lrn2": 4,
-    "lrn3": 4,
-    "clr1": 3,
-    "clr2": 4,
     "fair1": 3,
-    "fair2": 3,
-    "fair3": 3
+    "fair2": 2,
+    "fair3": 2
    },
-   "hoursSaved": 8.5,
-   "hoursVerifying": 4,
-   "timeShiftPct": 10,
-   "learnedFromPeer": false
+   "hoursSaved": 7,
+   "hoursVerifying": 3.5,
+   "timeShiftPct": 4,
+   "learnedFrom": "trainer"
   },
   {
    "group": "non_user",
-   "location": "office",
-   "round": 12,
+   "location": "qn_pk",
+   "round": 6,
    "seUse": {
-    "4.13": 50,
-    "5.1": 60,
-    "6.4": 50,
-    "8.1": 60,
-    "7.1": 60,
-    "4.11": 40,
-    "9.2": 60,
-    "1.1": 50,
-    "6.1": 50,
-    "12.3": 60
-   },
-   "seVerify": {
     "4.13": 40,
-    "5.1": 30,
+    "5.1": 50,
     "6.4": 40,
-    "8.1": 30,
-    "7.1": 60,
-    "4.11": 50,
-    "9.2": 40,
-    "1.1": 30,
-    "6.1": 60,
+    "8.1": 50,
+    "7.1": 50,
+    "4.11": 30,
+    "9.2": 50,
+    "1.1": 40,
+    "6.1": 40,
     "12.3": 50
    },
+   "seVerify": {
+    "4.13": 30,
+    "5.1": 20,
+    "6.4": 30,
+    "8.1": 20,
+    "7.1": 50,
+    "4.11": 40,
+    "9.2": 30,
+    "1.1": 20,
+    "6.1": 50,
+    "12.3": 40
+   },
    "exercises": {
-    "ex1": true,
+    "ex1": false,
     "ex2": true,
     "ex3": false
    },
@@ -4376,43 +4376,43 @@
     "lrn1": 4,
     "lrn2": 4,
     "lrn3": 3,
-    "clr1": 3,
-    "clr2": 3,
-    "fair1": 3,
-    "fair2": 3,
-    "fair3": 4
+    "clr1": 2,
+    "clr2": 2,
+    "fair1": 2,
+    "fair2": 2,
+    "fair3": 3
    },
-   "hoursSaved": 2.5,
-   "hoursVerifying": 1,
+   "hoursSaved": 1.5,
+   "hoursVerifying": 0.5,
    "timeShiftPct": 0,
-   "learnedFromPeer": false
+   "learnedFrom": "trainer"
   },
   {
    "group": "basic",
-   "location": "office",
-   "round": 12,
+   "location": "qn_pk",
+   "round": 6,
    "seUse": {
-    "4.13": 70,
-    "5.1": 50,
-    "6.4": 60,
-    "8.1": 70,
-    "7.1": 60,
-    "4.11": 60,
-    "9.2": 70,
-    "1.1": 60,
-    "6.1": 60,
-    "12.3": 60
+    "4.13": 60,
+    "5.1": 40,
+    "6.4": 50,
+    "8.1": 60,
+    "7.1": 50,
+    "4.11": 50,
+    "9.2": 60,
+    "1.1": 50,
+    "6.1": 50,
+    "12.3": 50
    },
    "seVerify": {
-    "4.13": 40,
-    "5.1": 50,
+    "4.13": 30,
+    "5.1": 40,
     "6.4": 60,
     "8.1": 60,
     "7.1": 40,
-    "4.11": 50,
+    "4.11": 40,
     "9.2": 50,
-    "1.1": 60,
-    "6.1": 70,
+    "1.1": 50,
+    "6.1": 60,
     "12.3": 40
    },
    "exercises": {
@@ -4428,40 +4428,4273 @@
     "lrn2": 3,
     "lrn3": 4,
     "clr1": 3,
+    "clr2": 2,
+    "fair1": 2,
+    "fair2": 2,
+    "fair3": 3
+   },
+   "hoursSaved": 7,
+   "hoursVerifying": 2,
+   "timeShiftPct": 6,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "self_taught",
+   "location": "qn_pk",
+   "round": 6,
+   "seUse": {
+    "4.13": 60,
+    "5.1": 60,
+    "6.4": 70,
+    "8.1": 60,
+    "7.1": 70,
+    "4.11": 60,
+    "9.2": 70,
+    "1.1": 60,
+    "6.1": 70,
+    "12.3": 80
+   },
+   "seVerify": {
+    "4.13": 70,
+    "5.1": 60,
+    "6.4": 80,
+    "8.1": 80,
+    "7.1": 50,
+    "4.11": 60,
+    "9.2": 70,
+    "1.1": 50,
+    "6.1": 70,
+    "12.3": 60
+   },
+   "exercises": {
+    "ex1": false,
+    "ex2": false,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 3,
+    "vit3": 3,
+    "lrn1": 3,
+    "lrn2": 4,
+    "lrn3": 4,
+    "clr1": 3,
+    "clr2": 2,
+    "fair1": 3,
+    "fair2": 4,
+    "fair3": 3
+   },
+   "hoursSaved": 10.5,
+   "hoursVerifying": 4,
+   "timeShiftPct": 12,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "non_user",
+   "location": "dai_ngai",
+   "round": 6,
+   "seUse": {
+    "4.13": 40,
+    "5.1": 50,
+    "6.4": 40,
+    "8.1": 40,
+    "7.1": 40,
+    "4.11": 40,
+    "9.2": 50,
+    "1.1": 30,
+    "6.1": 30,
+    "12.3": 30
+   },
+   "seVerify": {
+    "4.13": 40,
+    "5.1": 50,
+    "6.4": 20,
+    "8.1": 50,
+    "7.1": 30,
+    "4.11": 20,
+    "9.2": 30,
+    "1.1": 30,
+    "6.1": 40,
+    "12.3": 50
+   },
+   "exercises": {
+    "ex1": false,
+    "ex2": false,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 3,
+    "vit3": 3,
+    "lrn1": 3,
+    "lrn2": 3,
+    "lrn3": 3,
+    "clr1": 2,
+    "clr2": 2,
+    "fair1": 3,
+    "fair2": 3,
+    "fair3": 4
+   },
+   "hoursSaved": 2.5,
+   "hoursVerifying": 1,
+   "timeShiftPct": 2,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "basic",
+   "location": "dai_ngai",
+   "round": 6,
+   "seUse": {
+    "4.13": 50,
+    "5.1": 70,
+    "6.4": 40,
+    "8.1": 70,
+    "7.1": 60,
+    "4.11": 60,
+    "9.2": 50,
+    "1.1": 40,
+    "6.1": 60,
+    "12.3": 70
+   },
+   "seVerify": {
+    "4.13": 60,
+    "5.1": 40,
+    "6.4": 60,
+    "8.1": 40,
+    "7.1": 50,
+    "4.11": 40,
+    "9.2": 60,
+    "1.1": 50,
+    "6.1": 40,
+    "12.3": 60
+   },
+   "exercises": {
+    "ex1": false,
+    "ex2": true,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 3,
+    "vit3": 2,
+    "lrn1": 3,
+    "lrn2": 3,
+    "lrn3": 3,
+    "clr1": 3,
     "clr2": 3,
     "fair1": 3,
     "fair2": 3,
     "fair3": 3
    },
-   "hoursSaved": 8.5,
-   "hoursVerifying": 2.5,
-   "timeShiftPct": 12,
-   "learnedFromPeer": false
+   "hoursSaved": 4.5,
+   "hoursVerifying": 2,
+   "timeShiftPct": 7,
+   "learnedFrom": "colleague"
   },
   {
    "group": "self_taught",
-   "location": "office",
-   "round": 12,
+   "location": "dai_ngai",
+   "round": 6,
    "seUse": {
-    "4.13": 60,
-    "5.1": 70,
-    "6.4": 80,
+    "4.13": 70,
+    "5.1": 50,
+    "6.4": 60,
+    "8.1": 70,
+    "7.1": 60,
+    "4.11": 80,
+    "9.2": 60,
+    "1.1": 60,
+    "6.1": 50,
+    "12.3": 70
+   },
+   "seVerify": {
+    "4.13": 70,
+    "5.1": 60,
+    "6.4": 70,
     "8.1": 70,
     "7.1": 70,
     "4.11": 60,
+    "9.2": 70,
+    "1.1": 70,
+    "6.1": 70,
+    "12.3": 70
+   },
+   "exercises": {
+    "ex1": false,
+    "ex2": true,
+    "ex3": false
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 3,
+    "vit3": 2,
+    "lrn1": 3,
+    "lrn2": 3,
+    "lrn3": 4,
+    "clr1": 3,
+    "clr2": 3,
+    "fair1": 4,
+    "fair2": 3,
+    "fair3": 3
+   },
+   "hoursSaved": 11,
+   "hoursVerifying": 5,
+   "timeShiftPct": 6,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "non_user",
+   "location": "dai_ngai",
+   "round": 6,
+   "seUse": {
+    "4.13": 30,
+    "5.1": 50,
+    "6.4": 50,
+    "8.1": 30,
+    "7.1": 30,
+    "4.11": 30,
+    "9.2": 40,
+    "1.1": 50,
+    "6.1": 50,
+    "12.3": 30
+   },
+   "seVerify": {
+    "4.13": 20,
+    "5.1": 30,
+    "6.4": 40,
+    "8.1": 50,
+    "7.1": 30,
+    "4.11": 40,
+    "9.2": 40,
+    "1.1": 20,
+    "6.1": 40,
+    "12.3": 40
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": false,
+    "ex3": false
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 2,
+    "vit3": 3,
+    "lrn1": 3,
+    "lrn2": 4,
+    "lrn3": 4,
+    "clr1": 2,
+    "clr2": 3,
+    "fair1": 2,
+    "fair2": 2,
+    "fair3": 2
+   },
+   "hoursSaved": 3.5,
+   "hoursVerifying": 1.5,
+   "timeShiftPct": 3,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "basic",
+   "location": "dai_ngai",
+   "round": 6,
+   "seUse": {
+    "4.13": 60,
+    "5.1": 50,
+    "6.4": 60,
+    "8.1": 50,
+    "7.1": 50,
+    "4.11": 50,
+    "9.2": 60,
+    "1.1": 60,
+    "6.1": 50,
+    "12.3": 60
+   },
+   "seVerify": {
+    "4.13": 40,
+    "5.1": 30,
+    "6.4": 50,
+    "8.1": 60,
+    "7.1": 50,
+    "4.11": 30,
+    "9.2": 40,
+    "1.1": 60,
+    "6.1": 60,
+    "12.3": 60
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": true,
+    "ex3": false
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 3,
+    "vit3": 3,
+    "lrn1": 4,
+    "lrn2": 3,
+    "lrn3": 3,
+    "clr1": 3,
+    "clr2": 3,
+    "fair1": 4,
+    "fair2": 3,
+    "fair3": 3
+   },
+   "hoursSaved": 5.5,
+   "hoursVerifying": 2.5,
+   "timeShiftPct": 3,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "non_user",
+   "location": "dai_ngai",
+   "round": 6,
+   "seUse": {
+    "4.13": 50,
+    "5.1": 30,
+    "6.4": 50,
+    "8.1": 30,
+    "7.1": 30,
+    "4.11": 40,
+    "9.2": 30,
+    "1.1": 50,
+    "6.1": 30,
+    "12.3": 30
+   },
+   "seVerify": {
+    "4.13": 20,
+    "5.1": 20,
+    "6.4": 30,
+    "8.1": 30,
+    "7.1": 30,
+    "4.11": 30,
+    "9.2": 40,
+    "1.1": 30,
+    "6.1": 40,
+    "12.3": 30
+   },
+   "exercises": {
+    "ex1": false,
+    "ex2": false,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 3,
+    "vit3": 2,
+    "lrn1": 3,
+    "lrn2": 4,
+    "lrn3": 3,
+    "clr1": 2,
+    "clr2": 3,
+    "fair1": 4,
+    "fair2": 4,
+    "fair3": 4
+   },
+   "hoursSaved": 1.5,
+   "hoursVerifying": 0.5,
+   "timeShiftPct": 3,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "basic",
+   "location": "dai_ngai",
+   "round": 6,
+   "seUse": {
+    "4.13": 40,
+    "5.1": 40,
+    "6.4": 70,
+    "8.1": 70,
+    "7.1": 60,
+    "4.11": 60,
+    "9.2": 40,
+    "1.1": 50,
+    "6.1": 40,
+    "12.3": 70
+   },
+   "seVerify": {
+    "4.13": 30,
+    "5.1": 40,
+    "6.4": 40,
+    "8.1": 50,
+    "7.1": 50,
+    "4.11": 40,
+    "9.2": 60,
+    "1.1": 60,
+    "6.1": 60,
+    "12.3": 50
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": true,
+    "ex3": false
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 4,
+    "vit3": 2,
+    "lrn1": 3,
+    "lrn2": 3,
+    "lrn3": 4,
+    "clr1": 3,
+    "clr2": 2,
+    "fair1": 4,
+    "fair2": 4,
+    "fair3": 3
+   },
+   "hoursSaved": 7,
+   "hoursVerifying": 3,
+   "timeShiftPct": 3,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "self_taught",
+   "location": "hoang_lien",
+   "round": 6,
+   "seUse": {
+    "4.13": 60,
+    "5.1": 60,
+    "6.4": 80,
+    "8.1": 70,
+    "7.1": 50,
+    "4.11": 80,
     "9.2": 80,
+    "1.1": 70,
+    "6.1": 80,
+    "12.3": 70
+   },
+   "seVerify": {
+    "4.13": 70,
+    "5.1": 50,
+    "6.4": 60,
+    "8.1": 80,
+    "7.1": 70,
+    "4.11": 70,
+    "9.2": 60,
+    "1.1": 50,
+    "6.1": 60,
+    "12.3": 70
+   },
+   "exercises": {
+    "ex1": false,
+    "ex2": false,
+    "ex3": false
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 4,
+    "vit3": 3,
+    "lrn1": 4,
+    "lrn2": 4,
+    "lrn3": 4,
+    "clr1": 3,
+    "clr2": 3,
+    "fair1": 4,
+    "fair2": 3,
+    "fair3": 2
+   },
+   "hoursSaved": 10,
+   "hoursVerifying": 4,
+   "timeShiftPct": 10,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "non_user",
+   "location": "hoang_lien",
+   "round": 6,
+   "seUse": {
+    "4.13": 30,
+    "5.1": 40,
+    "6.4": 50,
+    "8.1": 30,
+    "7.1": 50,
+    "4.11": 40,
+    "9.2": 40,
+    "1.1": 30,
+    "6.1": 50,
+    "12.3": 30
+   },
+   "seVerify": {
+    "4.13": 30,
+    "5.1": 40,
+    "6.4": 30,
+    "8.1": 50,
+    "7.1": 40,
+    "4.11": 40,
+    "9.2": 20,
+    "1.1": 20,
+    "6.1": 50,
+    "12.3": 20
+   },
+   "exercises": {
+    "ex1": false,
+    "ex2": false,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 3,
+    "vit3": 3,
+    "lrn1": 3,
+    "lrn2": 3,
+    "lrn3": 4,
+    "clr1": 1,
+    "clr2": 2,
+    "fair1": 3,
+    "fair2": 2,
+    "fair3": 3
+   },
+   "hoursSaved": 2,
+   "hoursVerifying": 0.5,
+   "timeShiftPct": 2,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "basic",
+   "location": "vinh_tt",
+   "round": 6,
+   "seUse": {
+    "4.13": 50,
+    "5.1": 40,
+    "6.4": 50,
+    "8.1": 50,
+    "7.1": 40,
+    "4.11": 50,
+    "9.2": 70,
+    "1.1": 50,
+    "6.1": 60,
+    "12.3": 40
+   },
+   "seVerify": {
+    "4.13": 40,
+    "5.1": 30,
+    "6.4": 60,
+    "8.1": 60,
+    "7.1": 50,
+    "4.11": 50,
+    "9.2": 40,
+    "1.1": 60,
+    "6.1": 40,
+    "12.3": 50
+   },
+   "exercises": {
+    "ex1": false,
+    "ex2": false,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 4,
+    "vit3": 3,
+    "lrn1": 4,
+    "lrn2": 3,
+    "lrn3": 3,
+    "clr1": 3,
+    "clr2": 2,
+    "fair1": 2,
+    "fair2": 2,
+    "fair3": 2
+   },
+   "hoursSaved": 6.5,
+   "hoursVerifying": 3,
+   "timeShiftPct": 8,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "self_taught",
+   "location": "vinh_tt",
+   "round": 6,
+   "seUse": {
+    "4.13": 70,
+    "5.1": 50,
+    "6.4": 70,
+    "8.1": 70,
+    "7.1": 60,
+    "4.11": 70,
+    "9.2": 70,
+    "1.1": 70,
+    "6.1": 80,
+    "12.3": 70
+   },
+   "seVerify": {
+    "4.13": 70,
+    "5.1": 70,
+    "6.4": 50,
+    "8.1": 70,
+    "7.1": 80,
+    "4.11": 70,
+    "9.2": 80,
+    "1.1": 70,
+    "6.1": 60,
+    "12.3": 60
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": true,
+    "ex3": false
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 3,
+    "vit3": 3,
+    "lrn1": 4,
+    "lrn2": 3,
+    "lrn3": 4,
+    "clr1": 2,
+    "clr2": 2,
+    "fair1": 3,
+    "fair2": 3,
+    "fair3": 3
+   },
+   "hoursSaved": 10,
+   "hoursVerifying": 4,
+   "timeShiftPct": 9,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "non_user",
+   "location": "vinh_tt",
+   "round": 6,
+   "seUse": {
+    "4.13": 30,
+    "5.1": 30,
+    "6.4": 50,
+    "8.1": 30,
+    "7.1": 50,
+    "4.11": 50,
+    "9.2": 50,
+    "1.1": 30,
+    "6.1": 50,
+    "12.3": 30
+   },
+   "seVerify": {
+    "4.13": 20,
+    "5.1": 20,
+    "6.4": 20,
+    "8.1": 50,
+    "7.1": 40,
+    "4.11": 20,
+    "9.2": 30,
+    "1.1": 30,
+    "6.1": 20,
+    "12.3": 20
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": true,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 3,
+    "vit3": 2,
+    "lrn1": 3,
+    "lrn2": 4,
+    "lrn3": 4,
+    "clr1": 2,
+    "clr2": 2,
+    "fair1": 3,
+    "fair2": 3,
+    "fair3": 3
+   },
+   "hoursSaved": 0.5,
+   "hoursVerifying": 0,
+   "timeShiftPct": 3,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "basic",
+   "location": "thanh_hoa",
+   "round": 6,
+   "seUse": {
+    "4.13": 70,
+    "5.1": 60,
+    "6.4": 60,
+    "8.1": 70,
+    "7.1": 70,
+    "4.11": 70,
+    "9.2": 40,
+    "1.1": 50,
+    "6.1": 40,
+    "12.3": 50
+   },
+   "seVerify": {
+    "4.13": 50,
+    "5.1": 50,
+    "6.4": 40,
+    "8.1": 60,
+    "7.1": 40,
+    "4.11": 60,
+    "9.2": 40,
+    "1.1": 50,
+    "6.1": 50,
+    "12.3": 30
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": true,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 4,
+    "vit3": 3,
+    "lrn1": 3,
+    "lrn2": 4,
+    "lrn3": 3,
+    "clr1": 3,
+    "clr2": 3,
+    "fair1": 4,
+    "fair2": 3,
+    "fair3": 3
+   },
+   "hoursSaved": 6.5,
+   "hoursVerifying": 3,
+   "timeShiftPct": 9,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "non_user",
+   "location": "thanh_hoa",
+   "round": 6,
+   "seUse": {
+    "4.13": 50,
+    "5.1": 50,
+    "6.4": 30,
+    "8.1": 40,
+    "7.1": 40,
+    "4.11": 40,
+    "9.2": 50,
+    "1.1": 50,
+    "6.1": 50,
+    "12.3": 30
+   },
+   "seVerify": {
+    "4.13": 40,
+    "5.1": 20,
+    "6.4": 50,
+    "8.1": 30,
+    "7.1": 20,
+    "4.11": 40,
+    "9.2": 30,
+    "1.1": 40,
+    "6.1": 40,
+    "12.3": 20
+   },
+   "exercises": {
+    "ex1": false,
+    "ex2": false,
+    "ex3": false
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 3,
+    "vit3": 3,
+    "lrn1": 2,
+    "lrn2": 3,
+    "lrn3": 3,
+    "clr1": 2,
+    "clr2": 3,
+    "fair1": 3,
+    "fair2": 2,
+    "fair3": 2
+   },
+   "hoursSaved": 2.5,
+   "hoursVerifying": 1,
+   "timeShiftPct": 1,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "basic",
+   "location": "thanh_hoa",
+   "round": 6,
+   "seUse": {
+    "4.13": 70,
+    "5.1": 60,
+    "6.4": 40,
+    "8.1": 50,
+    "7.1": 40,
+    "4.11": 60,
+    "9.2": 60,
+    "1.1": 60,
+    "6.1": 50,
+    "12.3": 70
+   },
+   "seVerify": {
+    "4.13": 30,
+    "5.1": 60,
+    "6.4": 60,
+    "8.1": 50,
+    "7.1": 50,
+    "4.11": 30,
+    "9.2": 40,
+    "1.1": 40,
+    "6.1": 60,
+    "12.3": 60
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": false,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 4,
+    "vit3": 2,
+    "lrn1": 4,
+    "lrn2": 4,
+    "lrn3": 3,
+    "clr1": 4,
+    "clr2": 4,
+    "fair1": 3,
+    "fair2": 3,
+    "fair3": 3
+   },
+   "hoursSaved": 5,
+   "hoursVerifying": 1.5,
+   "timeShiftPct": 5,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "self_taught",
+   "location": "thanh_hoa",
+   "round": 6,
+   "seUse": {
+    "4.13": 60,
+    "5.1": 60,
+    "6.4": 80,
+    "8.1": 80,
+    "7.1": 60,
+    "4.11": 80,
+    "9.2": 60,
+    "1.1": 80,
+    "6.1": 70,
+    "12.3": 50
+   },
+   "seVerify": {
+    "4.13": 70,
+    "5.1": 70,
+    "6.4": 60,
+    "8.1": 70,
+    "7.1": 60,
+    "4.11": 70,
+    "9.2": 80,
+    "1.1": 60,
+    "6.1": 50,
+    "12.3": 70
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": false,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 4,
+    "vit3": 2,
+    "lrn1": 5,
+    "lrn2": 3,
+    "lrn3": 3,
+    "clr1": 3,
+    "clr2": 3,
+    "fair1": 3,
+    "fair2": 3,
+    "fair3": 3
+   },
+   "hoursSaved": 9,
+   "hoursVerifying": 3,
+   "timeShiftPct": 11,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "non_user",
+   "location": "thanh_hoa",
+   "round": 6,
+   "seUse": {
+    "4.13": 40,
+    "5.1": 30,
+    "6.4": 40,
+    "8.1": 30,
+    "7.1": 30,
+    "4.11": 50,
+    "9.2": 30,
+    "1.1": 50,
+    "6.1": 30,
+    "12.3": 30
+   },
+   "seVerify": {
+    "4.13": 30,
+    "5.1": 50,
+    "6.4": 50,
+    "8.1": 40,
+    "7.1": 20,
+    "4.11": 50,
+    "9.2": 30,
+    "1.1": 30,
+    "6.1": 20,
+    "12.3": 40
+   },
+   "exercises": {
+    "ex1": false,
+    "ex2": false,
+    "ex3": false
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 3,
+    "vit3": 2,
+    "lrn1": 4,
+    "lrn2": 2,
+    "lrn3": 4,
+    "clr1": 2,
+    "clr2": 3,
+    "fair1": 3,
+    "fair2": 4,
+    "fair3": 2
+   },
+   "hoursSaved": 1.5,
+   "hoursVerifying": 0.5,
+   "timeShiftPct": 0,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "basic",
+   "location": "thanh_hoa",
+   "round": 6,
+   "seUse": {
+    "4.13": 50,
+    "5.1": 40,
+    "6.4": 50,
+    "8.1": 70,
+    "7.1": 50,
+    "4.11": 60,
+    "9.2": 50,
+    "1.1": 70,
+    "6.1": 60,
+    "12.3": 70
+   },
+   "seVerify": {
+    "4.13": 30,
+    "5.1": 60,
+    "6.4": 40,
+    "8.1": 60,
+    "7.1": 50,
+    "4.11": 50,
+    "9.2": 40,
+    "1.1": 40,
+    "6.1": 50,
+    "12.3": 50
+   },
+   "exercises": {
+    "ex1": false,
+    "ex2": true,
+    "ex3": false
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 3,
+    "vit3": 3,
+    "lrn1": 4,
+    "lrn2": 4,
+    "lrn3": 3,
+    "clr1": 2,
+    "clr2": 3,
+    "fair1": 3,
+    "fair2": 4,
+    "fair3": 2
+   },
+   "hoursSaved": 6,
+   "hoursVerifying": 3,
+   "timeShiftPct": 7,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "self_taught",
+   "location": "thanh_hoa",
+   "round": 6,
+   "seUse": {
+    "4.13": 60,
+    "5.1": 60,
+    "6.4": 70,
+    "8.1": 70,
+    "7.1": 50,
+    "4.11": 60,
+    "9.2": 60,
+    "1.1": 70,
+    "6.1": 70,
+    "12.3": 80
+   },
+   "seVerify": {
+    "4.13": 70,
+    "5.1": 60,
+    "6.4": 70,
+    "8.1": 60,
+    "7.1": 70,
+    "4.11": 80,
+    "9.2": 60,
+    "1.1": 70,
+    "6.1": 50,
+    "12.3": 80
+   },
+   "exercises": {
+    "ex1": false,
+    "ex2": true,
+    "ex3": false
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 3,
+    "vit3": 2,
+    "lrn1": 4,
+    "lrn2": 3,
+    "lrn3": 5,
+    "clr1": 3,
+    "clr2": 4,
+    "fair1": 4,
+    "fair2": 4,
+    "fair3": 3
+   },
+   "hoursSaved": 11,
+   "hoursVerifying": 5,
+   "timeShiftPct": 7,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "non_user",
+   "location": "hcm_tdm_ct",
+   "round": 6,
+   "seUse": {
+    "4.13": 40,
+    "5.1": 40,
+    "6.4": 50,
+    "8.1": 30,
+    "7.1": 50,
+    "4.11": 50,
+    "9.2": 40,
+    "1.1": 30,
+    "6.1": 40,
+    "12.3": 40
+   },
+   "seVerify": {
+    "4.13": 50,
+    "5.1": 40,
+    "6.4": 20,
+    "8.1": 30,
+    "7.1": 40,
+    "4.11": 30,
+    "9.2": 40,
+    "1.1": 30,
+    "6.1": 30,
+    "12.3": 40
+   },
+   "exercises": {
+    "ex1": false,
+    "ex2": false,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 4,
+    "vit3": 2,
+    "lrn1": 2,
+    "lrn2": 4,
+    "lrn3": 3,
+    "clr1": 3,
+    "clr2": 3,
+    "fair1": 3,
+    "fair2": 2,
+    "fair3": 3
+   },
+   "hoursSaved": 2,
+   "hoursVerifying": 0.5,
+   "timeShiftPct": 2,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "basic",
+   "location": "hcm_tdm_ct",
+   "round": 6,
+   "seUse": {
+    "4.13": 70,
+    "5.1": 60,
+    "6.4": 50,
+    "8.1": 60,
+    "7.1": 60,
+    "4.11": 70,
+    "9.2": 50,
+    "1.1": 70,
+    "6.1": 70,
+    "12.3": 40
+   },
+   "seVerify": {
+    "4.13": 30,
+    "5.1": 30,
+    "6.4": 50,
+    "8.1": 60,
+    "7.1": 40,
+    "4.11": 40,
+    "9.2": 50,
+    "1.1": 40,
+    "6.1": 30,
+    "12.3": 50
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": true,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 4,
+    "vit3": 3,
+    "lrn1": 3,
+    "lrn2": 3,
+    "lrn3": 3,
+    "clr1": 3,
+    "clr2": 3,
+    "fair1": 4,
+    "fair2": 4,
+    "fair3": 4
+   },
+   "hoursSaved": 6.5,
+   "hoursVerifying": 3,
+   "timeShiftPct": 5,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "non_user",
+   "location": "hcm_tdm_ct",
+   "round": 6,
+   "seUse": {
+    "4.13": 30,
+    "5.1": 30,
+    "6.4": 30,
+    "8.1": 40,
+    "7.1": 50,
+    "4.11": 40,
+    "9.2": 30,
+    "1.1": 30,
+    "6.1": 30,
+    "12.3": 30
+   },
+   "seVerify": {
+    "4.13": 30,
+    "5.1": 40,
+    "6.4": 40,
+    "8.1": 30,
+    "7.1": 30,
+    "4.11": 30,
+    "9.2": 30,
+    "1.1": 20,
+    "6.1": 30,
+    "12.3": 20
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": true,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 3,
+    "vit3": 3,
+    "lrn1": 2,
+    "lrn2": 3,
+    "lrn3": 4,
+    "clr1": 2,
+    "clr2": 3,
+    "fair1": 4,
+    "fair2": 4,
+    "fair3": 4
+   },
+   "hoursSaved": 2.5,
+   "hoursVerifying": 1,
+   "timeShiftPct": 0,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "basic",
+   "location": "hcm_tdm_ct",
+   "round": 6,
+   "seUse": {
+    "4.13": 60,
+    "5.1": 60,
+    "6.4": 60,
+    "8.1": 70,
+    "7.1": 50,
+    "4.11": 50,
+    "9.2": 60,
+    "1.1": 40,
+    "6.1": 60,
+    "12.3": 70
+   },
+   "seVerify": {
+    "4.13": 60,
+    "5.1": 50,
+    "6.4": 60,
+    "8.1": 40,
+    "7.1": 40,
+    "4.11": 50,
+    "9.2": 40,
+    "1.1": 50,
+    "6.1": 40,
+    "12.3": 60
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": false,
+    "ex3": false
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 3,
+    "vit3": 3,
+    "lrn1": 3,
+    "lrn2": 3,
+    "lrn3": 4,
+    "clr1": 3,
+    "clr2": 3,
+    "fair1": 3,
+    "fair2": 3,
+    "fair3": 4
+   },
+   "hoursSaved": 5,
+   "hoursVerifying": 1.5,
+   "timeShiftPct": 4,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "self_taught",
+   "location": "hcm_tdm_ct",
+   "round": 6,
+   "seUse": {
+    "4.13": 80,
+    "5.1": 70,
+    "6.4": 70,
+    "8.1": 80,
+    "7.1": 80,
+    "4.11": 60,
+    "9.2": 70,
+    "1.1": 80,
+    "6.1": 70,
+    "12.3": 50
+   },
+   "seVerify": {
+    "4.13": 80,
+    "5.1": 70,
+    "6.4": 70,
+    "8.1": 70,
+    "7.1": 70,
+    "4.11": 80,
+    "9.2": 80,
+    "1.1": 60,
+    "6.1": 70,
+    "12.3": 60
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": true,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 3,
+    "vit3": 3,
+    "lrn1": 3,
+    "lrn2": 3,
+    "lrn3": 4,
+    "clr1": 4,
+    "clr2": 3,
+    "fair1": 4,
+    "fair2": 4,
+    "fair3": 4
+   },
+   "hoursSaved": 9.5,
+   "hoursVerifying": 4.5,
+   "timeShiftPct": 7,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "non_user",
+   "location": "hcm_tdm_ct",
+   "round": 6,
+   "seUse": {
+    "4.13": 40,
+    "5.1": 50,
+    "6.4": 50,
+    "8.1": 50,
+    "7.1": 50,
+    "4.11": 50,
+    "9.2": 30,
+    "1.1": 30,
+    "6.1": 30,
+    "12.3": 30
+   },
+   "seVerify": {
+    "4.13": 40,
+    "5.1": 40,
+    "6.4": 40,
+    "8.1": 40,
+    "7.1": 50,
+    "4.11": 40,
+    "9.2": 40,
+    "1.1": 50,
+    "6.1": 40,
+    "12.3": 30
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": false,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 4,
+    "vit3": 2,
+    "lrn1": 3,
+    "lrn2": 2,
+    "lrn3": 3,
+    "clr1": 3,
+    "clr2": 3,
+    "fair1": 2,
+    "fair2": 4,
+    "fair3": 3
+   },
+   "hoursSaved": 3,
+   "hoursVerifying": 1,
+   "timeShiftPct": 3,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "basic",
+   "location": "hcm_tdm_ct",
+   "round": 6,
+   "seUse": {
+    "4.13": 60,
+    "5.1": 70,
+    "6.4": 50,
+    "8.1": 70,
+    "7.1": 60,
+    "4.11": 60,
+    "9.2": 40,
+    "1.1": 40,
+    "6.1": 60,
+    "12.3": 50
+   },
+   "seVerify": {
+    "4.13": 30,
+    "5.1": 50,
+    "6.4": 40,
+    "8.1": 40,
+    "7.1": 50,
+    "4.11": 50,
+    "9.2": 50,
+    "1.1": 50,
+    "6.1": 60,
+    "12.3": 50
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": true,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 3,
+    "vit3": 2,
+    "lrn1": 4,
+    "lrn2": 4,
+    "lrn3": 3,
+    "clr1": 3,
+    "clr2": 2,
+    "fair1": 3,
+    "fair2": 2,
+    "fair3": 3
+   },
+   "hoursSaved": 6,
+   "hoursVerifying": 2,
+   "timeShiftPct": 5,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "self_taught",
+   "location": "hcm_tdm_ct",
+   "round": 6,
+   "seUse": {
+    "4.13": 70,
+    "5.1": 60,
+    "6.4": 80,
+    "8.1": 50,
+    "7.1": 70,
+    "4.11": 60,
+    "9.2": 60,
+    "1.1": 80,
+    "6.1": 70,
+    "12.3": 80
+   },
+   "seVerify": {
+    "4.13": 70,
+    "5.1": 50,
+    "6.4": 70,
+    "8.1": 60,
+    "7.1": 50,
+    "4.11": 60,
+    "9.2": 50,
+    "1.1": 70,
+    "6.1": 70,
+    "12.3": 60
+   },
+   "exercises": {
+    "ex1": false,
+    "ex2": false,
+    "ex3": false
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 3,
+    "vit3": 3,
+    "lrn1": 3,
+    "lrn2": 4,
+    "lrn3": 3,
+    "clr1": 2,
+    "clr2": 2,
+    "fair1": 3,
+    "fair2": 3,
+    "fair3": 4
+   },
+   "hoursSaved": 9.5,
+   "hoursVerifying": 4,
+   "timeShiftPct": 11,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "non_user",
+   "location": "mt_ct",
+   "round": 6,
+   "seUse": {
+    "4.13": 40,
+    "5.1": 40,
+    "6.4": 50,
+    "8.1": 40,
+    "7.1": 50,
+    "4.11": 30,
+    "9.2": 40,
+    "1.1": 30,
+    "6.1": 50,
+    "12.3": 40
+   },
+   "seVerify": {
+    "4.13": 50,
+    "5.1": 20,
+    "6.4": 40,
+    "8.1": 40,
+    "7.1": 30,
+    "4.11": 40,
+    "9.2": 40,
+    "1.1": 30,
+    "6.1": 30,
+    "12.3": 30
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": false,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 3,
+    "vit3": 3,
+    "lrn1": 4,
+    "lrn2": 4,
+    "lrn3": 4,
+    "clr1": 2,
+    "clr2": 3,
+    "fair1": 4,
+    "fair2": 2,
+    "fair3": 2
+   },
+   "hoursSaved": 3.5,
+   "hoursVerifying": 1.5,
+   "timeShiftPct": 3,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "basic",
+   "location": "mt_ct",
+   "round": 6,
+   "seUse": {
+    "4.13": 60,
+    "5.1": 60,
+    "6.4": 60,
+    "8.1": 40,
+    "7.1": 70,
+    "4.11": 60,
+    "9.2": 40,
+    "1.1": 70,
+    "6.1": 50,
+    "12.3": 50
+   },
+   "seVerify": {
+    "4.13": 60,
+    "5.1": 40,
+    "6.4": 60,
+    "8.1": 40,
+    "7.1": 40,
+    "4.11": 40,
+    "9.2": 50,
+    "1.1": 30,
+    "6.1": 40,
+    "12.3": 40
+   },
+   "exercises": {
+    "ex1": false,
+    "ex2": true,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 4,
+    "vit3": 2,
+    "lrn1": 3,
+    "lrn2": 3,
+    "lrn3": 4,
+    "clr1": 3,
+    "clr2": 2,
+    "fair1": 4,
+    "fair2": 4,
+    "fair3": 4
+   },
+   "hoursSaved": 7,
+   "hoursVerifying": 3,
+   "timeShiftPct": 9,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "non_user",
+   "location": "mt_ct",
+   "round": 6,
+   "seUse": {
+    "4.13": 30,
+    "5.1": 40,
+    "6.4": 30,
+    "8.1": 50,
+    "7.1": 30,
+    "4.11": 50,
+    "9.2": 40,
+    "1.1": 50,
+    "6.1": 30,
+    "12.3": 50
+   },
+   "seVerify": {
+    "4.13": 30,
+    "5.1": 40,
+    "6.4": 20,
+    "8.1": 40,
+    "7.1": 30,
+    "4.11": 30,
+    "9.2": 40,
+    "1.1": 30,
+    "6.1": 40,
+    "12.3": 40
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": false,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 3,
+    "vit3": 3,
+    "lrn1": 3,
+    "lrn2": 3,
+    "lrn3": 3,
+    "clr1": 3,
+    "clr2": 2,
+    "fair1": 3,
+    "fair2": 3,
+    "fair3": 4
+   },
+   "hoursSaved": 3,
+   "hoursVerifying": 1.5,
+   "timeShiftPct": 2,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "basic",
+   "location": "mt_ct",
+   "round": 6,
+   "seUse": {
+    "4.13": 50,
+    "5.1": 40,
+    "6.4": 50,
+    "8.1": 50,
+    "7.1": 50,
+    "4.11": 70,
+    "9.2": 40,
+    "1.1": 40,
+    "6.1": 50,
+    "12.3": 70
+   },
+   "seVerify": {
+    "4.13": 40,
+    "5.1": 40,
+    "6.4": 60,
+    "8.1": 50,
+    "7.1": 50,
+    "4.11": 40,
+    "9.2": 60,
+    "1.1": 40,
+    "6.1": 40,
+    "12.3": 50
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": true,
+    "ex3": false
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 4,
+    "vit3": 3,
+    "lrn1": 4,
+    "lrn2": 3,
+    "lrn3": 3,
+    "clr1": 3,
+    "clr2": 3,
+    "fair1": 3,
+    "fair2": 3,
+    "fair3": 3
+   },
+   "hoursSaved": 5,
+   "hoursVerifying": 2,
+   "timeShiftPct": 8,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "self_taught",
+   "location": "mt_ct",
+   "round": 6,
+   "seUse": {
+    "4.13": 70,
+    "5.1": 60,
+    "6.4": 70,
+    "8.1": 80,
+    "7.1": 70,
+    "4.11": 60,
+    "9.2": 60,
+    "1.1": 60,
+    "6.1": 60,
+    "12.3": 50
+   },
+   "seVerify": {
+    "4.13": 70,
+    "5.1": 60,
+    "6.4": 70,
+    "8.1": 70,
+    "7.1": 50,
+    "4.11": 70,
+    "9.2": 80,
+    "1.1": 60,
+    "6.1": 60,
+    "12.3": 70
+   },
+   "exercises": {
+    "ex1": false,
+    "ex2": true,
+    "ex3": false
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 4,
+    "vit3": 3,
+    "lrn1": 3,
+    "lrn2": 3,
+    "lrn3": 4,
+    "clr1": 4,
+    "clr2": 3,
+    "fair1": 4,
+    "fair2": 3,
+    "fair3": 4
+   },
+   "hoursSaved": 9.5,
+   "hoursVerifying": 3.5,
+   "timeShiftPct": 6,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "non_user",
+   "location": "mt_ct",
+   "round": 6,
+   "seUse": {
+    "4.13": 40,
+    "5.1": 50,
+    "6.4": 40,
+    "8.1": 30,
+    "7.1": 50,
+    "4.11": 40,
+    "9.2": 40,
+    "1.1": 50,
+    "6.1": 50,
+    "12.3": 50
+   },
+   "seVerify": {
+    "4.13": 40,
+    "5.1": 20,
+    "6.4": 30,
+    "8.1": 30,
+    "7.1": 20,
+    "4.11": 20,
+    "9.2": 20,
+    "1.1": 20,
+    "6.1": 40,
+    "12.3": 30
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": false,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 3,
+    "vit3": 3,
+    "lrn1": 3,
+    "lrn2": 4,
+    "lrn3": 4,
+    "clr1": 3,
+    "clr2": 2,
+    "fair1": 3,
+    "fair2": 3,
+    "fair3": 3
+   },
+   "hoursSaved": 0.5,
+   "hoursVerifying": 0,
+   "timeShiftPct": 0,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "basic",
+   "location": "mt_ct",
+   "round": 6,
+   "seUse": {
+    "4.13": 40,
+    "5.1": 60,
+    "6.4": 50,
+    "8.1": 60,
+    "7.1": 40,
+    "4.11": 60,
+    "9.2": 40,
+    "1.1": 70,
+    "6.1": 70,
+    "12.3": 50
+   },
+   "seVerify": {
+    "4.13": 60,
+    "5.1": 50,
+    "6.4": 40,
+    "8.1": 60,
+    "7.1": 50,
+    "4.11": 50,
+    "9.2": 60,
+    "1.1": 50,
+    "6.1": 50,
+    "12.3": 30
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": false,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 3,
+    "vit3": 3,
+    "lrn1": 3,
+    "lrn2": 3,
+    "lrn3": 4,
+    "clr1": 3,
+    "clr2": 4,
+    "fair1": 2,
+    "fair2": 4,
+    "fair3": 4
+   },
+   "hoursSaved": 7,
+   "hoursVerifying": 3,
+   "timeShiftPct": 7,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "self_taught",
+   "location": "hoa_xuan",
+   "round": 6,
+   "seUse": {
+    "4.13": 60,
+    "5.1": 70,
+    "6.4": 70,
+    "8.1": 70,
+    "7.1": 60,
+    "4.11": 70,
+    "9.2": 70,
+    "1.1": 80,
+    "6.1": 60,
+    "12.3": 60
+   },
+   "seVerify": {
+    "4.13": 70,
+    "5.1": 50,
+    "6.4": 70,
+    "8.1": 70,
+    "7.1": 60,
+    "4.11": 50,
+    "9.2": 70,
+    "1.1": 70,
+    "6.1": 50,
+    "12.3": 70
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": true,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 3,
+    "vit3": 3,
+    "lrn1": 4,
+    "lrn2": 3,
+    "lrn3": 4,
+    "clr1": 3,
+    "clr2": 3,
+    "fair1": 3,
+    "fair2": 3,
+    "fair3": 4
+   },
+   "hoursSaved": 10,
+   "hoursVerifying": 3,
+   "timeShiftPct": 11,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "non_user",
+   "location": "hoa_xuan",
+   "round": 6,
+   "seUse": {
+    "4.13": 40,
+    "5.1": 30,
+    "6.4": 50,
+    "8.1": 30,
+    "7.1": 50,
+    "4.11": 30,
+    "9.2": 40,
+    "1.1": 50,
+    "6.1": 30,
+    "12.3": 40
+   },
+   "seVerify": {
+    "4.13": 40,
+    "5.1": 20,
+    "6.4": 40,
+    "8.1": 30,
+    "7.1": 40,
+    "4.11": 30,
+    "9.2": 50,
+    "1.1": 30,
+    "6.1": 20,
+    "12.3": 30
+   },
+   "exercises": {
+    "ex1": false,
+    "ex2": true,
+    "ex3": false
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 3,
+    "vit3": 3,
+    "lrn1": 4,
+    "lrn2": 4,
+    "lrn3": 3,
+    "clr1": 2,
+    "clr2": 3,
+    "fair1": 4,
+    "fair2": 4,
+    "fair3": 3
+   },
+   "hoursSaved": 2,
+   "hoursVerifying": 0.5,
+   "timeShiftPct": 0,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "basic",
+   "location": "hoa_xuan",
+   "round": 6,
+   "seUse": {
+    "4.13": 60,
+    "5.1": 70,
+    "6.4": 70,
+    "8.1": 50,
+    "7.1": 70,
+    "4.11": 60,
+    "9.2": 60,
+    "1.1": 50,
+    "6.1": 40,
+    "12.3": 70
+   },
+   "seVerify": {
+    "4.13": 50,
+    "5.1": 50,
+    "6.4": 60,
+    "8.1": 50,
+    "7.1": 60,
+    "4.11": 30,
+    "9.2": 50,
+    "1.1": 60,
+    "6.1": 30,
+    "12.3": 30
+   },
+   "exercises": {
+    "ex1": false,
+    "ex2": true,
+    "ex3": false
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 4,
+    "vit3": 3,
+    "lrn1": 3,
+    "lrn2": 4,
+    "lrn3": 3,
+    "clr1": 2,
+    "clr2": 2,
+    "fair1": 3,
+    "fair2": 3,
+    "fair3": 2
+   },
+   "hoursSaved": 6,
+   "hoursVerifying": 2.5,
+   "timeShiftPct": 5,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "non_user",
+   "location": "hoa_xuan",
+   "round": 6,
+   "seUse": {
+    "4.13": 30,
+    "5.1": 50,
+    "6.4": 30,
+    "8.1": 30,
+    "7.1": 50,
+    "4.11": 50,
+    "9.2": 40,
+    "1.1": 40,
+    "6.1": 30,
+    "12.3": 30
+   },
+   "seVerify": {
+    "4.13": 30,
+    "5.1": 30,
+    "6.4": 30,
+    "8.1": 40,
+    "7.1": 40,
+    "4.11": 50,
+    "9.2": 50,
+    "1.1": 20,
+    "6.1": 40,
+    "12.3": 30
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": true,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 4,
+    "vit3": 2,
+    "lrn1": 3,
+    "lrn2": 4,
+    "lrn3": 2,
+    "clr1": 2,
+    "clr2": 2,
+    "fair1": 4,
+    "fair2": 4,
+    "fair3": 2
+   },
+   "hoursSaved": 2,
+   "hoursVerifying": 1,
+   "timeShiftPct": 0,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "basic",
+   "location": "hoa_xuan",
+   "round": 6,
+   "seUse": {
+    "4.13": 60,
+    "5.1": 70,
+    "6.4": 60,
+    "8.1": 40,
+    "7.1": 70,
+    "4.11": 60,
+    "9.2": 50,
+    "1.1": 50,
+    "6.1": 40,
+    "12.3": 60
+   },
+   "seVerify": {
+    "4.13": 50,
+    "5.1": 40,
+    "6.4": 60,
+    "8.1": 30,
+    "7.1": 50,
+    "4.11": 60,
+    "9.2": 60,
+    "1.1": 60,
+    "6.1": 30,
+    "12.3": 50
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": true,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 4,
+    "vit3": 3,
+    "lrn1": 4,
+    "lrn2": 4,
+    "lrn3": 4,
+    "clr1": 2,
+    "clr2": 4,
+    "fair1": 4,
+    "fair2": 3,
+    "fair3": 4
+   },
+   "hoursSaved": 6.5,
+   "hoursVerifying": 2.5,
+   "timeShiftPct": 8,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "self_taught",
+   "location": "hoa_xuan",
+   "round": 6,
+   "seUse": {
+    "4.13": 80,
+    "5.1": 70,
+    "6.4": 70,
+    "8.1": 60,
+    "7.1": 60,
+    "4.11": 60,
+    "9.2": 70,
     "1.1": 60,
     "6.1": 80,
     "12.3": 80
    },
    "seVerify": {
+    "4.13": 50,
+    "5.1": 60,
+    "6.4": 60,
+    "8.1": 60,
+    "7.1": 60,
+    "4.11": 80,
+    "9.2": 60,
+    "1.1": 80,
+    "6.1": 50,
+    "12.3": 50
+   },
+   "exercises": {
+    "ex1": false,
+    "ex2": false,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 4,
+    "vit3": 2,
+    "lrn1": 4,
+    "lrn2": 3,
+    "lrn3": 4,
+    "clr1": 3,
+    "clr2": 3,
+    "fair1": 3,
+    "fair2": 4,
+    "fair3": 3
+   },
+   "hoursSaved": 10.5,
+   "hoursVerifying": 4,
+   "timeShiftPct": 11,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "non_user",
+   "location": "hcm_tl_mt",
+   "round": 12,
+   "seUse": {
+    "4.13": 40,
+    "5.1": 60,
+    "6.4": 50,
+    "8.1": 50,
+    "7.1": 40,
+    "4.11": 50,
+    "9.2": 40,
+    "1.1": 40,
+    "6.1": 60,
+    "12.3": 40
+   },
+   "seVerify": {
+    "4.13": 40,
+    "5.1": 30,
+    "6.4": 50,
+    "8.1": 40,
+    "7.1": 40,
+    "4.11": 50,
+    "9.2": 60,
+    "1.1": 50,
+    "6.1": 40,
+    "12.3": 50
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": true,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 2,
+    "vit3": 3,
+    "lrn1": 4,
+    "lrn2": 4,
+    "lrn3": 3,
+    "clr1": 4,
+    "clr2": 3,
+    "fair1": 4,
+    "fair2": 2,
+    "fair3": 4
+   },
+   "hoursSaved": 2.5,
+   "hoursVerifying": 1,
+   "timeShiftPct": 0,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "basic",
+   "location": "hcm_tl_mt",
+   "round": 12,
+   "seUse": {
+    "4.13": 80,
+    "5.1": 50,
+    "6.4": 70,
+    "8.1": 50,
+    "7.1": 60,
+    "4.11": 70,
+    "9.2": 70,
+    "1.1": 80,
+    "6.1": 70,
+    "12.3": 60
+   },
+   "seVerify": {
+    "4.13": 50,
+    "5.1": 50,
+    "6.4": 40,
+    "8.1": 40,
+    "7.1": 60,
+    "4.11": 60,
+    "9.2": 40,
+    "1.1": 50,
+    "6.1": 50,
+    "12.3": 60
+   },
+   "exercises": {
+    "ex1": false,
+    "ex2": true,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 3,
+    "vit3": 2,
+    "lrn1": 4,
+    "lrn2": 3,
+    "lrn3": 3,
+    "clr1": 3,
+    "clr2": 3,
+    "fair1": 4,
+    "fair2": 4,
+    "fair3": 4
+   },
+   "hoursSaved": 8.5,
+   "hoursVerifying": 3,
+   "timeShiftPct": 12,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "self_taught",
+   "location": "hcm_tl_mt",
+   "round": 12,
+   "seUse": {
     "4.13": 80,
     "5.1": 60,
     "6.4": 80,
     "8.1": 80,
+    "7.1": 80,
+    "4.11": 80,
+    "9.2": 80,
+    "1.1": 60,
+    "6.1": 60,
+    "12.3": 70
+   },
+   "seVerify": {
+    "4.13": 60,
+    "5.1": 70,
+    "6.4": 80,
+    "8.1": 60,
+    "7.1": 70,
+    "4.11": 80,
+    "9.2": 80,
+    "1.1": 70,
+    "6.1": 60,
+    "12.3": 60
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": true,
+    "ex3": false
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 2,
+    "vit3": 2,
+    "lrn1": 3,
+    "lrn2": 3,
+    "lrn3": 3,
+    "clr1": 3,
+    "clr2": 3,
+    "fair1": 4,
+    "fair2": 4,
+    "fair3": 4
+   },
+   "hoursSaved": 11,
+   "hoursVerifying": 4.5,
+   "timeShiftPct": 12,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "non_user",
+   "location": "hcm_tl_mt",
+   "round": 12,
+   "seUse": {
+    "4.13": 60,
+    "5.1": 60,
+    "6.4": 60,
+    "8.1": 40,
+    "7.1": 60,
+    "4.11": 50,
+    "9.2": 60,
+    "1.1": 60,
+    "6.1": 40,
+    "12.3": 50
+   },
+   "seVerify": {
+    "4.13": 50,
+    "5.1": 50,
+    "6.4": 30,
+    "8.1": 60,
+    "7.1": 50,
+    "4.11": 50,
+    "9.2": 40,
+    "1.1": 60,
+    "6.1": 40,
+    "12.3": 60
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": true,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 4,
+    "vit3": 3,
+    "lrn1": 3,
+    "lrn2": 3,
+    "lrn3": 3,
+    "clr1": 3,
+    "clr2": 3,
+    "fair1": 3,
+    "fair2": 3,
+    "fair3": 3
+   },
+   "hoursSaved": 2.5,
+   "hoursVerifying": 1,
+   "timeShiftPct": 3,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "basic",
+   "location": "hcm_tl_mt",
+   "round": 12,
+   "seUse": {
+    "4.13": 60,
+    "5.1": 70,
+    "6.4": 60,
+    "8.1": 70,
+    "7.1": 80,
+    "4.11": 70,
+    "9.2": 80,
+    "1.1": 70,
+    "6.1": 70,
+    "12.3": 50
+   },
+   "seVerify": {
+    "4.13": 40,
+    "5.1": 40,
+    "6.4": 70,
+    "8.1": 60,
+    "7.1": 50,
+    "4.11": 50,
+    "9.2": 40,
+    "1.1": 50,
+    "6.1": 50,
+    "12.3": 60
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": true,
+    "ex3": false
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 4,
+    "vit3": 2,
+    "lrn1": 3,
+    "lrn2": 3,
+    "lrn3": 4,
+    "clr1": 3,
+    "clr2": 4,
+    "fair1": 4,
+    "fair2": 3,
+    "fair3": 4
+   },
+   "hoursSaved": 8.5,
+   "hoursVerifying": 3,
+   "timeShiftPct": 12,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "non_user",
+   "location": "hcm_tl_mt",
+   "round": 12,
+   "seUse": {
+    "4.13": 50,
+    "5.1": 60,
+    "6.4": 60,
+    "8.1": 50,
+    "7.1": 60,
+    "4.11": 60,
+    "9.2": 50,
+    "1.1": 50,
+    "6.1": 50,
+    "12.3": 60
+   },
+   "seVerify": {
+    "4.13": 50,
+    "5.1": 40,
+    "6.4": 50,
+    "8.1": 30,
+    "7.1": 30,
+    "4.11": 50,
+    "9.2": 50,
+    "1.1": 40,
+    "6.1": 50,
+    "12.3": 60
+   },
+   "exercises": {
+    "ex1": false,
+    "ex2": false,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 3,
+    "vit3": 3,
+    "lrn1": 4,
+    "lrn2": 4,
+    "lrn3": 4,
+    "clr1": 3,
+    "clr2": 3,
+    "fair1": 4,
+    "fair2": 3,
+    "fair3": 3
+   },
+   "hoursSaved": 3.5,
+   "hoursVerifying": 1,
+   "timeShiftPct": 2,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "basic",
+   "location": "hcm_tl_mt",
+   "round": 12,
+   "seUse": {
+    "4.13": 60,
+    "5.1": 60,
+    "6.4": 70,
+    "8.1": 50,
+    "7.1": 70,
+    "4.11": 60,
+    "9.2": 70,
+    "1.1": 70,
+    "6.1": 70,
+    "12.3": 60
+   },
+   "seVerify": {
+    "4.13": 70,
+    "5.1": 70,
+    "6.4": 40,
+    "8.1": 50,
+    "7.1": 50,
+    "4.11": 50,
+    "9.2": 60,
+    "1.1": 40,
+    "6.1": 40,
+    "12.3": 60
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": true,
+    "ex3": false
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 4,
+    "vit3": 3,
+    "lrn1": 3,
+    "lrn2": 4,
+    "lrn3": 4,
+    "clr1": 3,
+    "clr2": 3,
+    "fair1": 4,
+    "fair2": 4,
+    "fair3": 4
+   },
+   "hoursSaved": 7.5,
+   "hoursVerifying": 2.5,
+   "timeShiftPct": 12,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "self_taught",
+   "location": "hcm_tl_mt",
+   "round": 12,
+   "seUse": {
+    "4.13": 80,
+    "5.1": 80,
+    "6.4": 70,
+    "8.1": 80,
+    "7.1": 80,
+    "4.11": 70,
+    "9.2": 80,
+    "1.1": 70,
+    "6.1": 80,
+    "12.3": 60
+   },
+   "seVerify": {
+    "4.13": 80,
+    "5.1": 70,
+    "6.4": 60,
+    "8.1": 60,
+    "7.1": 60,
+    "4.11": 80,
+    "9.2": 70,
+    "1.1": 80,
+    "6.1": 70,
+    "12.3": 70
+   },
+   "exercises": {
+    "ex1": false,
+    "ex2": true,
+    "ex3": false
+   },
+   "likert": {
+    "vit1": 2,
+    "vit2": 3,
+    "vit3": 4,
+    "lrn1": 4,
+    "lrn2": 3,
+    "lrn3": 4,
+    "clr1": 3,
+    "clr2": 4,
+    "fair1": 3,
+    "fair2": 4,
+    "fair3": 4
+   },
+   "hoursSaved": 12,
+   "hoursVerifying": 5,
+   "timeShiftPct": 18,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "non_user",
+   "location": "hcm_tl_mt",
+   "round": 12,
+   "seUse": {
+    "4.13": 40,
+    "5.1": 50,
+    "6.4": 50,
+    "8.1": 40,
+    "7.1": 50,
+    "4.11": 60,
+    "9.2": 50,
+    "1.1": 60,
+    "6.1": 50,
+    "12.3": 50
+   },
+   "seVerify": {
+    "4.13": 30,
+    "5.1": 50,
+    "6.4": 30,
+    "8.1": 30,
+    "7.1": 50,
+    "4.11": 30,
+    "9.2": 30,
+    "1.1": 30,
+    "6.1": 40,
+    "12.3": 60
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": false,
+    "ex3": false
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 4,
+    "vit3": 2,
+    "lrn1": 3,
+    "lrn2": 4,
+    "lrn3": 4,
+    "clr1": 2,
+    "clr2": 3,
+    "fair1": 2,
+    "fair2": 3,
+    "fair3": 3
+   },
+   "hoursSaved": 3.5,
+   "hoursVerifying": 1.5,
+   "timeShiftPct": 3,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "basic",
+   "location": "hcm_lt",
+   "round": 12,
+   "seUse": {
+    "4.13": 80,
+    "5.1": 70,
+    "6.4": 70,
+    "8.1": 70,
+    "7.1": 70,
+    "4.11": 80,
+    "9.2": 50,
+    "1.1": 60,
+    "6.1": 80,
+    "12.3": 70
+   },
+   "seVerify": {
+    "4.13": 50,
+    "5.1": 50,
+    "6.4": 70,
+    "8.1": 40,
+    "7.1": 70,
+    "4.11": 60,
+    "9.2": 50,
+    "1.1": 60,
+    "6.1": 50,
+    "12.3": 60
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": true,
+    "ex3": false
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 3,
+    "vit3": 2,
+    "lrn1": 4,
+    "lrn2": 3,
+    "lrn3": 3,
+    "clr1": 4,
+    "clr2": 3,
+    "fair1": 3,
+    "fair2": 3,
+    "fair3": 3
+   },
+   "hoursSaved": 7,
+   "hoursVerifying": 3,
+   "timeShiftPct": 9,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "self_taught",
+   "location": "hcm_lt",
+   "round": 12,
+   "seUse": {
+    "4.13": 60,
+    "5.1": 70,
+    "6.4": 60,
+    "8.1": 80,
+    "7.1": 70,
+    "4.11": 80,
+    "9.2": 60,
+    "1.1": 80,
+    "6.1": 70,
+    "12.3": 60
+   },
+   "seVerify": {
+    "4.13": 70,
+    "5.1": 70,
+    "6.4": 80,
+    "8.1": 70,
+    "7.1": 70,
+    "4.11": 60,
+    "9.2": 70,
+    "1.1": 60,
+    "6.1": 60,
+    "12.3": 80
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": true,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 4,
+    "vit3": 4,
+    "lrn1": 3,
+    "lrn2": 3,
+    "lrn3": 4,
+    "clr1": 3,
+    "clr2": 4,
+    "fair1": 3,
+    "fair2": 4,
+    "fair3": 3
+   },
+   "hoursSaved": 11,
+   "hoursVerifying": 4,
+   "timeShiftPct": 15,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "non_user",
+   "location": "hcm_lt",
+   "round": 12,
+   "seUse": {
+    "4.13": 60,
+    "5.1": 60,
+    "6.4": 60,
+    "8.1": 60,
+    "7.1": 40,
+    "4.11": 40,
+    "9.2": 50,
+    "1.1": 60,
+    "6.1": 60,
+    "12.3": 60
+   },
+   "seVerify": {
+    "4.13": 50,
+    "5.1": 30,
+    "6.4": 40,
+    "8.1": 50,
+    "7.1": 40,
+    "4.11": 60,
+    "9.2": 50,
+    "1.1": 40,
+    "6.1": 60,
+    "12.3": 40
+   },
+   "exercises": {
+    "ex1": false,
+    "ex2": true,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 4,
+    "vit3": 3,
+    "lrn1": 3,
+    "lrn2": 3,
+    "lrn3": 3,
+    "clr1": 3,
+    "clr2": 4,
+    "fair1": 3,
+    "fair2": 3,
+    "fair3": 3
+   },
+   "hoursSaved": 2.5,
+   "hoursVerifying": 1,
+   "timeShiftPct": 1,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "basic",
+   "location": "hcm_lt",
+   "round": 12,
+   "seUse": {
+    "4.13": 70,
+    "5.1": 60,
+    "6.4": 50,
+    "8.1": 80,
+    "7.1": 50,
+    "4.11": 70,
+    "9.2": 70,
+    "1.1": 70,
+    "6.1": 60,
+    "12.3": 70
+   },
+   "seVerify": {
+    "4.13": 40,
+    "5.1": 50,
+    "6.4": 60,
+    "8.1": 50,
+    "7.1": 60,
+    "4.11": 60,
+    "9.2": 50,
+    "1.1": 70,
+    "6.1": 70,
+    "12.3": 60
+   },
+   "exercises": {
+    "ex1": false,
+    "ex2": true,
+    "ex3": false
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 3,
+    "vit3": 3,
+    "lrn1": 3,
+    "lrn2": 3,
+    "lrn3": 4,
+    "clr1": 4,
+    "clr2": 4,
+    "fair1": 3,
+    "fair2": 3,
+    "fair3": 3
+   },
+   "hoursSaved": 8,
+   "hoursVerifying": 3.5,
+   "timeShiftPct": 13,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "non_user",
+   "location": "hcm_lt",
+   "round": 12,
+   "seUse": {
+    "4.13": 50,
+    "5.1": 60,
+    "6.4": 60,
+    "8.1": 50,
+    "7.1": 40,
+    "4.11": 50,
+    "9.2": 60,
+    "1.1": 40,
+    "6.1": 60,
+    "12.3": 50
+   },
+   "seVerify": {
+    "4.13": 30,
+    "5.1": 40,
+    "6.4": 50,
+    "8.1": 50,
+    "7.1": 50,
+    "4.11": 30,
+    "9.2": 60,
+    "1.1": 60,
+    "6.1": 40,
+    "12.3": 40
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": true,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 3,
+    "vit3": 3,
+    "lrn1": 4,
+    "lrn2": 4,
+    "lrn3": 3,
+    "clr1": 3,
+    "clr2": 3,
+    "fair1": 2,
+    "fair2": 3,
+    "fair3": 4
+   },
+   "hoursSaved": 4,
+   "hoursVerifying": 2,
+   "timeShiftPct": 2,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "basic",
+   "location": "hcm_lt",
+   "round": 12,
+   "seUse": {
+    "4.13": 70,
+    "5.1": 80,
+    "6.4": 60,
+    "8.1": 60,
+    "7.1": 50,
+    "4.11": 50,
+    "9.2": 80,
+    "1.1": 70,
+    "6.1": 60,
+    "12.3": 50
+   },
+   "seVerify": {
+    "4.13": 50,
+    "5.1": 40,
+    "6.4": 40,
+    "8.1": 40,
+    "7.1": 70,
+    "4.11": 40,
+    "9.2": 40,
+    "1.1": 60,
+    "6.1": 40,
+    "12.3": 50
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": true,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 3,
+    "vit3": 2,
+    "lrn1": 4,
+    "lrn2": 4,
+    "lrn3": 4,
+    "clr1": 4,
+    "clr2": 3,
+    "fair1": 3,
+    "fair2": 4,
+    "fair3": 4
+   },
+   "hoursSaved": 7,
+   "hoursVerifying": 2,
+   "timeShiftPct": 12,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "self_taught",
+   "location": "hcm_lt",
+   "round": 12,
+   "seUse": {
+    "4.13": 70,
+    "5.1": 80,
+    "6.4": 80,
+    "8.1": 70,
+    "7.1": 70,
+    "4.11": 80,
+    "9.2": 80,
+    "1.1": 80,
+    "6.1": 70,
+    "12.3": 80
+   },
+   "seVerify": {
+    "4.13": 70,
+    "5.1": 60,
+    "6.4": 80,
+    "8.1": 80,
+    "7.1": 70,
+    "4.11": 80,
+    "9.2": 80,
+    "1.1": 60,
+    "6.1": 80,
+    "12.3": 60
+   },
+   "exercises": {
+    "ex1": false,
+    "ex2": false,
+    "ex3": false
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 3,
+    "vit3": 3,
+    "lrn1": 3,
+    "lrn2": 3,
+    "lrn3": 4,
+    "clr1": 3,
+    "clr2": 3,
+    "fair1": 4,
+    "fair2": 4,
+    "fair3": 3
+   },
+   "hoursSaved": 12.5,
+   "hoursVerifying": 5.5,
+   "timeShiftPct": 18,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "non_user",
+   "location": "hcm_lt",
+   "round": 12,
+   "seUse": {
+    "4.13": 40,
+    "5.1": 60,
+    "6.4": 50,
+    "8.1": 60,
+    "7.1": 60,
+    "4.11": 40,
+    "9.2": 60,
+    "1.1": 60,
+    "6.1": 40,
+    "12.3": 60
+   },
+   "seVerify": {
+    "4.13": 50,
+    "5.1": 30,
+    "6.4": 40,
+    "8.1": 60,
+    "7.1": 30,
+    "4.11": 40,
+    "9.2": 40,
+    "1.1": 30,
+    "6.1": 40,
+    "12.3": 40
+   },
+   "exercises": {
+    "ex1": false,
+    "ex2": true,
+    "ex3": false
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 4,
+    "vit3": 3,
+    "lrn1": 4,
+    "lrn2": 3,
+    "lrn3": 3,
+    "clr1": 2,
+    "clr2": 3,
+    "fair1": 2,
+    "fair2": 4,
+    "fair3": 3
+   },
+   "hoursSaved": 4,
+   "hoursVerifying": 1.5,
+   "timeShiftPct": 1,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "basic",
+   "location": "hcm_lt",
+   "round": 12,
+   "seUse": {
+    "4.13": 60,
+    "5.1": 70,
+    "6.4": 70,
+    "8.1": 50,
+    "7.1": 70,
+    "4.11": 50,
+    "9.2": 80,
+    "1.1": 60,
+    "6.1": 70,
+    "12.3": 70
+   },
+   "seVerify": {
+    "4.13": 60,
+    "5.1": 50,
+    "6.4": 60,
+    "8.1": 50,
+    "7.1": 40,
+    "4.11": 50,
+    "9.2": 60,
+    "1.1": 60,
+    "6.1": 60,
+    "12.3": 60
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": true,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 3,
+    "vit3": 3,
+    "lrn1": 4,
+    "lrn2": 4,
+    "lrn3": 3,
+    "clr1": 3,
+    "clr2": 4,
+    "fair1": 4,
+    "fair2": 4,
+    "fair3": 4
+   },
+   "hoursSaved": 6.5,
+   "hoursVerifying": 2,
+   "timeShiftPct": 14,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "self_taught",
+   "location": "dd_tl",
+   "round": 12,
+   "seUse": {
+    "4.13": 70,
+    "5.1": 80,
+    "6.4": 80,
+    "8.1": 80,
+    "7.1": 80,
+    "4.11": 80,
+    "9.2": 80,
+    "1.1": 90,
+    "6.1": 90,
+    "12.3": 80
+   },
+   "seVerify": {
+    "4.13": 80,
+    "5.1": 60,
+    "6.4": 60,
+    "8.1": 80,
+    "7.1": 60,
+    "4.11": 70,
+    "9.2": 70,
+    "1.1": 70,
+    "6.1": 60,
+    "12.3": 70
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": false,
+    "ex3": false
+   },
+   "likert": {
+    "vit1": 2,
+    "vit2": 2,
+    "vit3": 3,
+    "lrn1": 4,
+    "lrn2": 3,
+    "lrn3": 4,
+    "clr1": 4,
+    "clr2": 3,
+    "fair1": 4,
+    "fair2": 3,
+    "fair3": 3
+   },
+   "hoursSaved": 10,
+   "hoursVerifying": 4,
+   "timeShiftPct": 14,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "non_user",
+   "location": "dd_tl",
+   "round": 12,
+   "seUse": {
+    "4.13": 60,
+    "5.1": 60,
+    "6.4": 50,
+    "8.1": 40,
+    "7.1": 50,
+    "4.11": 60,
+    "9.2": 60,
+    "1.1": 40,
+    "6.1": 40,
+    "12.3": 50
+   },
+   "seVerify": {
+    "4.13": 30,
+    "5.1": 30,
+    "6.4": 60,
+    "8.1": 30,
+    "7.1": 30,
+    "4.11": 40,
+    "9.2": 50,
+    "1.1": 50,
+    "6.1": 50,
+    "12.3": 30
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": true,
+    "ex3": false
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 4,
+    "vit3": 2,
+    "lrn1": 3,
+    "lrn2": 3,
+    "lrn3": 4,
+    "clr1": 2,
+    "clr2": 2,
+    "fair1": 2,
+    "fair2": 2,
+    "fair3": 3
+   },
+   "hoursSaved": 2,
+   "hoursVerifying": 1,
+   "timeShiftPct": 2,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "basic",
+   "location": "dd_tl",
+   "round": 12,
+   "seUse": {
+    "4.13": 70,
+    "5.1": 50,
+    "6.4": 50,
+    "8.1": 60,
+    "7.1": 70,
+    "4.11": 50,
+    "9.2": 60,
+    "1.1": 70,
+    "6.1": 50,
+    "12.3": 60
+   },
+   "seVerify": {
+    "4.13": 50,
+    "5.1": 40,
+    "6.4": 50,
+    "8.1": 40,
+    "7.1": 60,
+    "4.11": 60,
+    "9.2": 50,
+    "1.1": 40,
+    "6.1": 60,
+    "12.3": 60
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": true,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 3,
+    "vit3": 3,
+    "lrn1": 3,
+    "lrn2": 4,
+    "lrn3": 3,
+    "clr1": 3,
+    "clr2": 2,
+    "fair1": 2,
+    "fair2": 4,
+    "fair3": 3
+   },
+   "hoursSaved": 6.5,
+   "hoursVerifying": 3,
+   "timeShiftPct": 11,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "non_user",
+   "location": "hn_cl",
+   "round": 12,
+   "seUse": {
+    "4.13": 50,
+    "5.1": 50,
+    "6.4": 60,
+    "8.1": 50,
+    "7.1": 60,
+    "4.11": 50,
+    "9.2": 40,
+    "1.1": 60,
+    "6.1": 60,
+    "12.3": 40
+   },
+   "seVerify": {
+    "4.13": 40,
+    "5.1": 60,
+    "6.4": 60,
+    "8.1": 50,
+    "7.1": 30,
+    "4.11": 40,
+    "9.2": 40,
+    "1.1": 50,
+    "6.1": 50,
+    "12.3": 60
+   },
+   "exercises": {
+    "ex1": false,
+    "ex2": false,
+    "ex3": false
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 4,
+    "vit3": 3,
+    "lrn1": 4,
+    "lrn2": 3,
+    "lrn3": 4,
+    "clr1": 2,
+    "clr2": 2,
+    "fair1": 3,
+    "fair2": 3,
+    "fair3": 3
+   },
+   "hoursSaved": 3.5,
+   "hoursVerifying": 1.5,
+   "timeShiftPct": 2,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "basic",
+   "location": "hn_cl",
+   "round": 12,
+   "seUse": {
+    "4.13": 60,
+    "5.1": 60,
+    "6.4": 60,
+    "8.1": 70,
+    "7.1": 70,
+    "4.11": 80,
+    "9.2": 70,
+    "1.1": 70,
+    "6.1": 70,
+    "12.3": 70
+   },
+   "seVerify": {
+    "4.13": 60,
+    "5.1": 40,
+    "6.4": 40,
+    "8.1": 70,
+    "7.1": 50,
+    "4.11": 60,
+    "9.2": 50,
+    "1.1": 60,
+    "6.1": 60,
+    "12.3": 60
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": false,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 3,
+    "vit3": 2,
+    "lrn1": 4,
+    "lrn2": 4,
+    "lrn3": 4,
+    "clr1": 4,
+    "clr2": 3,
+    "fair1": 3,
+    "fair2": 3,
+    "fair3": 3
+   },
+   "hoursSaved": 7,
+   "hoursVerifying": 2.5,
+   "timeShiftPct": 15,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "self_taught",
+   "location": "qn_pk",
+   "round": 12,
+   "seUse": {
+    "4.13": 80,
+    "5.1": 80,
+    "6.4": 60,
+    "8.1": 60,
+    "7.1": 80,
+    "4.11": 80,
+    "9.2": 70,
+    "1.1": 70,
+    "6.1": 80,
+    "12.3": 60
+   },
+   "seVerify": {
+    "4.13": 70,
+    "5.1": 60,
+    "6.4": 70,
+    "8.1": 60,
+    "7.1": 60,
+    "4.11": 70,
+    "9.2": 80,
+    "1.1": 80,
+    "6.1": 80,
+    "12.3": 80
+   },
+   "exercises": {
+    "ex1": false,
+    "ex2": true,
+    "ex3": false
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 4,
+    "vit3": 4,
+    "lrn1": 4,
+    "lrn2": 4,
+    "lrn3": 4,
+    "clr1": 3,
+    "clr2": 2,
+    "fair1": 2,
+    "fair2": 4,
+    "fair3": 2
+   },
+   "hoursSaved": 11,
+   "hoursVerifying": 4,
+   "timeShiftPct": 12,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "non_user",
+   "location": "qn_pk",
+   "round": 12,
+   "seUse": {
+    "4.13": 60,
+    "5.1": 50,
+    "6.4": 40,
+    "8.1": 40,
+    "7.1": 50,
+    "4.11": 60,
+    "9.2": 40,
+    "1.1": 50,
+    "6.1": 50,
+    "12.3": 40
+   },
+   "seVerify": {
+    "4.13": 50,
+    "5.1": 30,
+    "6.4": 30,
+    "8.1": 40,
+    "7.1": 60,
+    "4.11": 40,
+    "9.2": 40,
+    "1.1": 60,
+    "6.1": 40,
+    "12.3": 40
+   },
+   "exercises": {
+    "ex1": false,
+    "ex2": true,
+    "ex3": false
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 3,
+    "vit3": 3,
+    "lrn1": 4,
+    "lrn2": 4,
+    "lrn3": 4,
+    "clr1": 2,
+    "clr2": 3,
+    "fair1": 3,
+    "fair2": 3,
+    "fair3": 2
+   },
+   "hoursSaved": 3,
+   "hoursVerifying": 1,
+   "timeShiftPct": 0,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "basic",
+   "location": "qn_pk",
+   "round": 12,
+   "seUse": {
+    "4.13": 50,
+    "5.1": 70,
+    "6.4": 60,
+    "8.1": 80,
+    "7.1": 70,
+    "4.11": 50,
+    "9.2": 80,
+    "1.1": 60,
+    "6.1": 70,
+    "12.3": 80
+   },
+   "seVerify": {
+    "4.13": 40,
+    "5.1": 60,
+    "6.4": 50,
+    "8.1": 40,
+    "7.1": 60,
+    "4.11": 70,
+    "9.2": 40,
+    "1.1": 60,
+    "6.1": 50,
+    "12.3": 50
+   },
+   "exercises": {
+    "ex1": false,
+    "ex2": false,
+    "ex3": false
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 3,
+    "vit3": 3,
+    "lrn1": 3,
+    "lrn2": 4,
+    "lrn3": 3,
+    "clr1": 2,
+    "clr2": 2,
+    "fair1": 4,
+    "fair2": 3,
+    "fair3": 3
+   },
+   "hoursSaved": 8,
+   "hoursVerifying": 4,
+   "timeShiftPct": 9,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "self_taught",
+   "location": "dai_ngai",
+   "round": 12,
+   "seUse": {
+    "4.13": 70,
+    "5.1": 90,
+    "6.4": 70,
+    "8.1": 80,
+    "7.1": 60,
+    "4.11": 70,
+    "9.2": 60,
+    "1.1": 80,
+    "6.1": 70,
+    "12.3": 70
+   },
+   "seVerify": {
+    "4.13": 80,
+    "5.1": 60,
+    "6.4": 60,
+    "8.1": 80,
+    "7.1": 80,
+    "4.11": 60,
+    "9.2": 70,
+    "1.1": 70,
+    "6.1": 60,
+    "12.3": 60
+   },
+   "exercises": {
+    "ex1": false,
+    "ex2": true,
+    "ex3": false
+   },
+   "likert": {
+    "vit1": 2,
+    "vit2": 3,
+    "vit3": 3,
+    "lrn1": 4,
+    "lrn2": 4,
+    "lrn3": 4,
+    "clr1": 3,
+    "clr2": 3,
+    "fair1": 3,
+    "fair2": 4,
+    "fair3": 3
+   },
+   "hoursSaved": 12,
+   "hoursVerifying": 5.5,
+   "timeShiftPct": 16,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "non_user",
+   "location": "dai_ngai",
+   "round": 12,
+   "seUse": {
+    "4.13": 40,
+    "5.1": 60,
+    "6.4": 60,
+    "8.1": 50,
+    "7.1": 50,
+    "4.11": 50,
+    "9.2": 50,
+    "1.1": 40,
+    "6.1": 50,
+    "12.3": 40
+   },
+   "seVerify": {
+    "4.13": 50,
+    "5.1": 30,
+    "6.4": 40,
+    "8.1": 30,
+    "7.1": 50,
+    "4.11": 50,
+    "9.2": 30,
+    "1.1": 50,
+    "6.1": 50,
+    "12.3": 60
+   },
+   "exercises": {
+    "ex1": false,
+    "ex2": true,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 3,
+    "vit3": 3,
+    "lrn1": 4,
+    "lrn2": 3,
+    "lrn3": 3,
+    "clr1": 4,
+    "clr2": 3,
+    "fair1": 2,
+    "fair2": 3,
+    "fair3": 3
+   },
+   "hoursSaved": 2,
+   "hoursVerifying": 1,
+   "timeShiftPct": 0,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "basic",
+   "location": "dai_ngai",
+   "round": 12,
+   "seUse": {
+    "4.13": 70,
+    "5.1": 60,
+    "6.4": 70,
+    "8.1": 80,
     "7.1": 60,
     "4.11": 60,
     "9.2": 70,
+    "1.1": 70,
+    "6.1": 50,
+    "12.3": 50
+   },
+   "seVerify": {
+    "4.13": 60,
+    "5.1": 40,
+    "6.4": 40,
+    "8.1": 50,
+    "7.1": 40,
+    "4.11": 60,
+    "9.2": 60,
+    "1.1": 40,
+    "6.1": 50,
+    "12.3": 40
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": true,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 4,
+    "vit3": 2,
+    "lrn1": 3,
+    "lrn2": 4,
+    "lrn3": 3,
+    "clr1": 3,
+    "clr2": 3,
+    "fair1": 3,
+    "fair2": 3,
+    "fair3": 4
+   },
+   "hoursSaved": 7,
+   "hoursVerifying": 2.5,
+   "timeShiftPct": 14,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "non_user",
+   "location": "dai_ngai",
+   "round": 12,
+   "seUse": {
+    "4.13": 60,
+    "5.1": 40,
+    "6.4": 60,
+    "8.1": 40,
+    "7.1": 50,
+    "4.11": 50,
+    "9.2": 40,
+    "1.1": 60,
+    "6.1": 40,
+    "12.3": 50
+   },
+   "seVerify": {
+    "4.13": 30,
+    "5.1": 40,
+    "6.4": 50,
+    "8.1": 50,
+    "7.1": 40,
+    "4.11": 30,
+    "9.2": 40,
+    "1.1": 50,
+    "6.1": 60,
+    "12.3": 50
+   },
+   "exercises": {
+    "ex1": false,
+    "ex2": false,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 3,
+    "vit3": 2,
+    "lrn1": 3,
+    "lrn2": 4,
+    "lrn3": 4,
+    "clr1": 3,
+    "clr2": 3,
+    "fair1": 3,
+    "fair2": 3,
+    "fair3": 4
+   },
+   "hoursSaved": 2.5,
+   "hoursVerifying": 1,
+   "timeShiftPct": 0,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "basic",
+   "location": "dai_ngai",
+   "round": 12,
+   "seUse": {
+    "4.13": 60,
+    "5.1": 70,
+    "6.4": 70,
+    "8.1": 60,
+    "7.1": 70,
+    "4.11": 60,
+    "9.2": 50,
+    "1.1": 60,
+    "6.1": 60,
+    "12.3": 60
+   },
+   "seVerify": {
+    "4.13": 60,
+    "5.1": 60,
+    "6.4": 40,
+    "8.1": 40,
+    "7.1": 70,
+    "4.11": 60,
+    "9.2": 40,
+    "1.1": 40,
+    "6.1": 50,
+    "12.3": 60
+   },
+   "exercises": {
+    "ex1": false,
+    "ex2": true,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 3,
+    "vit3": 2,
+    "lrn1": 3,
+    "lrn2": 3,
+    "lrn3": 3,
+    "clr1": 3,
+    "clr2": 3,
+    "fair1": 3,
+    "fair2": 3,
+    "fair3": 4
+   },
+   "hoursSaved": 8.5,
+   "hoursVerifying": 2.5,
+   "timeShiftPct": 12,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "self_taught",
+   "location": "dai_ngai",
+   "round": 12,
+   "seUse": {
+    "4.13": 70,
+    "5.1": 70,
+    "6.4": 80,
+    "8.1": 80,
+    "7.1": 60,
+    "4.11": 60,
+    "9.2": 80,
+    "1.1": 80,
+    "6.1": 60,
+    "12.3": 60
+   },
+   "seVerify": {
+    "4.13": 80,
+    "5.1": 60,
+    "6.4": 70,
+    "8.1": 60,
+    "7.1": 70,
+    "4.11": 60,
+    "9.2": 60,
+    "1.1": 70,
+    "6.1": 60,
+    "12.3": 70
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": true,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 3,
+    "vit3": 3,
+    "lrn1": 3,
+    "lrn2": 3,
+    "lrn3": 4,
+    "clr1": 3,
+    "clr2": 3,
+    "fair1": 4,
+    "fair2": 4,
+    "fair3": 4
+   },
+   "hoursSaved": 12,
+   "hoursVerifying": 5,
+   "timeShiftPct": 17,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "non_user",
+   "location": "dai_ngai",
+   "round": 12,
+   "seUse": {
+    "4.13": 50,
+    "5.1": 40,
+    "6.4": 50,
+    "8.1": 60,
+    "7.1": 50,
+    "4.11": 50,
+    "9.2": 60,
+    "1.1": 40,
+    "6.1": 60,
+    "12.3": 50
+   },
+   "seVerify": {
+    "4.13": 50,
+    "5.1": 40,
+    "6.4": 30,
+    "8.1": 40,
+    "7.1": 50,
+    "4.11": 40,
+    "9.2": 50,
+    "1.1": 50,
+    "6.1": 50,
+    "12.3": 40
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": true,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 3,
+    "vit3": 3,
+    "lrn1": 3,
+    "lrn2": 4,
+    "lrn3": 4,
+    "clr1": 4,
+    "clr2": 3,
+    "fair1": 3,
+    "fair2": 4,
+    "fair3": 3
+   },
+   "hoursSaved": 2.5,
+   "hoursVerifying": 1,
+   "timeShiftPct": 2,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "basic",
+   "location": "dai_ngai",
+   "round": 12,
+   "seUse": {
+    "4.13": 50,
+    "5.1": 50,
+    "6.4": 60,
+    "8.1": 60,
+    "7.1": 50,
+    "4.11": 60,
+    "9.2": 50,
+    "1.1": 60,
+    "6.1": 70,
+    "12.3": 50
+   },
+   "seVerify": {
+    "4.13": 60,
+    "5.1": 50,
+    "6.4": 50,
+    "8.1": 50,
+    "7.1": 70,
+    "4.11": 60,
+    "9.2": 50,
+    "1.1": 40,
+    "6.1": 50,
+    "12.3": 60
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": true,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 4,
+    "vit3": 3,
+    "lrn1": 3,
+    "lrn2": 3,
+    "lrn3": 4,
+    "clr1": 3,
+    "clr2": 3,
+    "fair1": 4,
+    "fair2": 4,
+    "fair3": 3
+   },
+   "hoursSaved": 8,
+   "hoursVerifying": 3,
+   "timeShiftPct": 14,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "self_taught",
+   "location": "hoang_lien",
+   "round": 12,
+   "seUse": {
+    "4.13": 80,
+    "5.1": 70,
+    "6.4": 70,
+    "8.1": 60,
+    "7.1": 80,
+    "4.11": 90,
+    "9.2": 80,
+    "1.1": 60,
+    "6.1": 70,
+    "12.3": 70
+   },
+   "seVerify": {
+    "4.13": 70,
+    "5.1": 60,
+    "6.4": 80,
+    "8.1": 70,
+    "7.1": 60,
+    "4.11": 60,
+    "9.2": 80,
+    "1.1": 80,
+    "6.1": 70,
+    "12.3": 80
+   },
+   "exercises": {
+    "ex1": false,
+    "ex2": false,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 3,
+    "vit3": 4,
+    "lrn1": 4,
+    "lrn2": 4,
+    "lrn3": 4,
+    "clr1": 3,
+    "clr2": 3,
+    "fair1": 3,
+    "fair2": 3,
+    "fair3": 4
+   },
+   "hoursSaved": 10,
+   "hoursVerifying": 3.5,
+   "timeShiftPct": 15,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "non_user",
+   "location": "hoang_lien",
+   "round": 12,
+   "seUse": {
+    "4.13": 50,
+    "5.1": 60,
+    "6.4": 60,
+    "8.1": 50,
+    "7.1": 60,
+    "4.11": 50,
+    "9.2": 50,
+    "1.1": 60,
+    "6.1": 50,
+    "12.3": 50
+   },
+   "seVerify": {
+    "4.13": 40,
+    "5.1": 40,
+    "6.4": 50,
+    "8.1": 60,
+    "7.1": 40,
+    "4.11": 50,
+    "9.2": 50,
+    "1.1": 60,
+    "6.1": 50,
+    "12.3": 50
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": false,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 3,
+    "vit3": 3,
+    "lrn1": 3,
+    "lrn2": 3,
+    "lrn3": 4,
+    "clr1": 2,
+    "clr2": 1,
+    "fair1": 3,
+    "fair2": 3,
+    "fair3": 3
+   },
+   "hoursSaved": 2,
+   "hoursVerifying": 1,
+   "timeShiftPct": 0,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "basic",
+   "location": "vinh_tt",
+   "round": 12,
+   "seUse": {
+    "4.13": 50,
+    "5.1": 60,
+    "6.4": 70,
+    "8.1": 60,
+    "7.1": 60,
+    "4.11": 70,
+    "9.2": 50,
+    "1.1": 80,
+    "6.1": 80,
+    "12.3": 80
+   },
+   "seVerify": {
+    "4.13": 60,
+    "5.1": 50,
+    "6.4": 60,
+    "8.1": 60,
+    "7.1": 60,
+    "4.11": 60,
+    "9.2": 60,
+    "1.1": 60,
+    "6.1": 40,
+    "12.3": 50
+   },
+   "exercises": {
+    "ex1": false,
+    "ex2": true,
+    "ex3": false
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 3,
+    "vit3": 3,
+    "lrn1": 4,
+    "lrn2": 3,
+    "lrn3": 3,
+    "clr1": 3,
+    "clr2": 3,
+    "fair1": 4,
+    "fair2": 2,
+    "fair3": 3
+   },
+   "hoursSaved": 8.5,
+   "hoursVerifying": 4,
+   "timeShiftPct": 12,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "non_user",
+   "location": "vinh_tt",
+   "round": 12,
+   "seUse": {
+    "4.13": 60,
+    "5.1": 60,
+    "6.4": 40,
+    "8.1": 50,
+    "7.1": 50,
+    "4.11": 50,
+    "9.2": 50,
+    "1.1": 50,
+    "6.1": 60,
+    "12.3": 50
+   },
+   "seVerify": {
+    "4.13": 30,
+    "5.1": 40,
+    "6.4": 30,
+    "8.1": 50,
+    "7.1": 40,
+    "4.11": 40,
+    "9.2": 60,
+    "1.1": 60,
+    "6.1": 40,
+    "12.3": 40
+   },
+   "exercises": {
+    "ex1": false,
+    "ex2": true,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 4,
+    "vit3": 2,
+    "lrn1": 3,
+    "lrn2": 4,
+    "lrn3": 3,
+    "clr1": 3,
+    "clr2": 3,
+    "fair1": 2,
+    "fair2": 3,
+    "fair3": 4
+   },
+   "hoursSaved": 2,
+   "hoursVerifying": 1,
+   "timeShiftPct": 4,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "basic",
+   "location": "vinh_tt",
+   "round": 12,
+   "seUse": {
+    "4.13": 60,
+    "5.1": 50,
+    "6.4": 80,
+    "8.1": 80,
+    "7.1": 70,
+    "4.11": 60,
+    "9.2": 60,
+    "1.1": 60,
+    "6.1": 50,
+    "12.3": 50
+   },
+   "seVerify": {
+    "4.13": 60,
+    "5.1": 60,
+    "6.4": 50,
+    "8.1": 60,
+    "7.1": 70,
+    "4.11": 70,
+    "9.2": 40,
+    "1.1": 40,
+    "6.1": 50,
+    "12.3": 50
+   },
+   "exercises": {
+    "ex1": false,
+    "ex2": true,
+    "ex3": false
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 3,
+    "vit3": 2,
+    "lrn1": 4,
+    "lrn2": 4,
+    "lrn3": 4,
+    "clr1": 3,
+    "clr2": 3,
+    "fair1": 4,
+    "fair2": 2,
+    "fair3": 3
+   },
+   "hoursSaved": 7,
+   "hoursVerifying": 3,
+   "timeShiftPct": 14,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "self_taught",
+   "location": "thanh_hoa",
+   "round": 12,
+   "seUse": {
+    "4.13": 80,
+    "5.1": 90,
+    "6.4": 90,
+    "8.1": 70,
+    "7.1": 70,
+    "4.11": 60,
+    "9.2": 60,
+    "1.1": 70,
+    "6.1": 60,
+    "12.3": 70
+   },
+   "seVerify": {
+    "4.13": 80,
+    "5.1": 60,
+    "6.4": 60,
+    "8.1": 80,
+    "7.1": 80,
+    "4.11": 60,
+    "9.2": 60,
+    "1.1": 60,
+    "6.1": 70,
+    "12.3": 60
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": false,
+    "ex3": false
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 3,
+    "vit3": 2,
+    "lrn1": 3,
+    "lrn2": 4,
+    "lrn3": 4,
+    "clr1": 4,
+    "clr2": 3,
+    "fair1": 3,
+    "fair2": 4,
+    "fair3": 4
+   },
+   "hoursSaved": 11,
+   "hoursVerifying": 5,
+   "timeShiftPct": 18,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "non_user",
+   "location": "thanh_hoa",
+   "round": 12,
+   "seUse": {
+    "4.13": 60,
+    "5.1": 50,
+    "6.4": 40,
+    "8.1": 60,
+    "7.1": 60,
+    "4.11": 50,
+    "9.2": 50,
+    "1.1": 60,
+    "6.1": 50,
+    "12.3": 60
+   },
+   "seVerify": {
+    "4.13": 40,
+    "5.1": 50,
+    "6.4": 50,
+    "8.1": 60,
+    "7.1": 50,
+    "4.11": 40,
+    "9.2": 40,
+    "1.1": 60,
+    "6.1": 60,
+    "12.3": 60
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": true,
+    "ex3": false
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 4,
+    "vit3": 2,
+    "lrn1": 4,
+    "lrn2": 3,
+    "lrn3": 4,
+    "clr1": 3,
+    "clr2": 2,
+    "fair1": 3,
+    "fair2": 2,
+    "fair3": 3
+   },
+   "hoursSaved": 3.5,
+   "hoursVerifying": 1,
+   "timeShiftPct": 4,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "basic",
+   "location": "thanh_hoa",
+   "round": 12,
+   "seUse": {
+    "4.13": 70,
+    "5.1": 70,
+    "6.4": 60,
+    "8.1": 70,
+    "7.1": 70,
+    "4.11": 70,
+    "9.2": 50,
+    "1.1": 70,
+    "6.1": 60,
+    "12.3": 60
+   },
+   "seVerify": {
+    "4.13": 60,
+    "5.1": 50,
+    "6.4": 60,
+    "8.1": 70,
+    "7.1": 70,
+    "4.11": 40,
+    "9.2": 60,
+    "1.1": 50,
+    "6.1": 50,
+    "12.3": 70
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": true,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 3,
+    "vit3": 2,
+    "lrn1": 3,
+    "lrn2": 4,
+    "lrn3": 3,
+    "clr1": 3,
+    "clr2": 3,
+    "fair1": 4,
+    "fair2": 3,
+    "fair3": 3
+   },
+   "hoursSaved": 8,
+   "hoursVerifying": 3.5,
+   "timeShiftPct": 14,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "self_taught",
+   "location": "thanh_hoa",
+   "round": 12,
+   "seUse": {
+    "4.13": 70,
+    "5.1": 70,
+    "6.4": 80,
+    "8.1": 70,
+    "7.1": 70,
+    "4.11": 80,
+    "9.2": 60,
+    "1.1": 80,
+    "6.1": 80,
+    "12.3": 80
+   },
+   "seVerify": {
+    "4.13": 60,
+    "5.1": 60,
+    "6.4": 70,
+    "8.1": 60,
+    "7.1": 60,
+    "4.11": 70,
+    "9.2": 60,
     "1.1": 60,
     "6.1": 80,
     "12.3": 70
@@ -4476,148 +8709,1015 @@
     "vit2": 3,
     "vit3": 3,
     "lrn1": 3,
+    "lrn2": 3,
+    "lrn3": 4,
+    "clr1": 3,
+    "clr2": 4,
+    "fair1": 4,
+    "fair2": 4,
+    "fair3": 4
+   },
+   "hoursSaved": 12.5,
+   "hoursVerifying": 4,
+   "timeShiftPct": 13,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "non_user",
+   "location": "thanh_hoa",
+   "round": 12,
+   "seUse": {
+    "4.13": 50,
+    "5.1": 40,
+    "6.4": 60,
+    "8.1": 40,
+    "7.1": 50,
+    "4.11": 40,
+    "9.2": 40,
+    "1.1": 40,
+    "6.1": 60,
+    "12.3": 60
+   },
+   "seVerify": {
+    "4.13": 50,
+    "5.1": 30,
+    "6.4": 30,
+    "8.1": 60,
+    "7.1": 30,
+    "4.11": 30,
+    "9.2": 60,
+    "1.1": 60,
+    "6.1": 30,
+    "12.3": 40
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": true,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 4,
+    "vit3": 3,
+    "lrn1": 4,
+    "lrn2": 3,
+    "lrn3": 3,
+    "clr1": 3,
+    "clr2": 2,
+    "fair1": 3,
+    "fair2": 3,
+    "fair3": 3
+   },
+   "hoursSaved": 2,
+   "hoursVerifying": 1,
+   "timeShiftPct": 4,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "basic",
+   "location": "thanh_hoa",
+   "round": 12,
+   "seUse": {
+    "4.13": 60,
+    "5.1": 50,
+    "6.4": 50,
+    "8.1": 50,
+    "7.1": 50,
+    "4.11": 70,
+    "9.2": 50,
+    "1.1": 70,
+    "6.1": 50,
+    "12.3": 70
+   },
+   "seVerify": {
+    "4.13": 60,
+    "5.1": 60,
+    "6.4": 50,
+    "8.1": 70,
+    "7.1": 60,
+    "4.11": 60,
+    "9.2": 70,
+    "1.1": 60,
+    "6.1": 60,
+    "12.3": 40
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": true,
+    "ex3": false
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 3,
+    "vit3": 3,
+    "lrn1": 3,
+    "lrn2": 3,
+    "lrn3": 4,
+    "clr1": 3,
+    "clr2": 3,
+    "fair1": 3,
+    "fair2": 4,
+    "fair3": 4
+   },
+   "hoursSaved": 8.5,
+   "hoursVerifying": 3.5,
+   "timeShiftPct": 10,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "non_user",
+   "location": "thanh_hoa",
+   "round": 12,
+   "seUse": {
+    "4.13": 50,
+    "5.1": 40,
+    "6.4": 40,
+    "8.1": 60,
+    "7.1": 50,
+    "4.11": 50,
+    "9.2": 50,
+    "1.1": 60,
+    "6.1": 40,
+    "12.3": 40
+   },
+   "seVerify": {
+    "4.13": 30,
+    "5.1": 60,
+    "6.4": 50,
+    "8.1": 30,
+    "7.1": 40,
+    "4.11": 40,
+    "9.2": 50,
+    "1.1": 40,
+    "6.1": 30,
+    "12.3": 40
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": true,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 3,
+    "vit3": 2,
+    "lrn1": 4,
+    "lrn2": 4,
+    "lrn3": 3,
+    "clr1": 4,
+    "clr2": 4,
+    "fair1": 3,
+    "fair2": 4,
+    "fair3": 4
+   },
+   "hoursSaved": 1.5,
+   "hoursVerifying": 0.5,
+   "timeShiftPct": 2,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "basic",
+   "location": "thanh_hoa",
+   "round": 12,
+   "seUse": {
+    "4.13": 80,
+    "5.1": 50,
+    "6.4": 60,
+    "8.1": 70,
+    "7.1": 80,
+    "4.11": 60,
+    "9.2": 80,
+    "1.1": 60,
+    "6.1": 60,
+    "12.3": 70
+   },
+   "seVerify": {
+    "4.13": 60,
+    "5.1": 50,
+    "6.4": 50,
+    "8.1": 50,
+    "7.1": 50,
+    "4.11": 40,
+    "9.2": 60,
+    "1.1": 40,
+    "6.1": 40,
+    "12.3": 50
+   },
+   "exercises": {
+    "ex1": false,
+    "ex2": true,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 4,
+    "vit3": 3,
+    "lrn1": 4,
+    "lrn2": 4,
+    "lrn3": 3,
+    "clr1": 3,
+    "clr2": 4,
+    "fair1": 3,
+    "fair2": 3,
+    "fair3": 3
+   },
+   "hoursSaved": 8,
+   "hoursVerifying": 2.5,
+   "timeShiftPct": 12,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "self_taught",
+   "location": "hcm_tdm_ct",
+   "round": 12,
+   "seUse": {
+    "4.13": 80,
+    "5.1": 80,
+    "6.4": 80,
+    "8.1": 80,
+    "7.1": 60,
+    "4.11": 70,
+    "9.2": 80,
+    "1.1": 70,
+    "6.1": 80,
+    "12.3": 80
+   },
+   "seVerify": {
+    "4.13": 60,
+    "5.1": 60,
+    "6.4": 60,
+    "8.1": 70,
+    "7.1": 80,
+    "4.11": 60,
+    "9.2": 60,
+    "1.1": 70,
+    "6.1": 70,
+    "12.3": 70
+   },
+   "exercises": {
+    "ex1": false,
+    "ex2": false,
+    "ex3": false
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 3,
+    "vit3": 2,
+    "lrn1": 4,
+    "lrn2": 4,
+    "lrn3": 3,
+    "clr1": 3,
+    "clr2": 4,
+    "fair1": 4,
+    "fair2": 3,
+    "fair3": 3
+   },
+   "hoursSaved": 12,
+   "hoursVerifying": 5.5,
+   "timeShiftPct": 16,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "non_user",
+   "location": "hcm_tdm_ct",
+   "round": 12,
+   "seUse": {
+    "4.13": 50,
+    "5.1": 60,
+    "6.4": 50,
+    "8.1": 60,
+    "7.1": 40,
+    "4.11": 60,
+    "9.2": 40,
+    "1.1": 50,
+    "6.1": 60,
+    "12.3": 60
+   },
+   "seVerify": {
+    "4.13": 50,
+    "5.1": 40,
+    "6.4": 50,
+    "8.1": 40,
+    "7.1": 40,
+    "4.11": 50,
+    "9.2": 50,
+    "1.1": 60,
+    "6.1": 40,
+    "12.3": 40
+   },
+   "exercises": {
+    "ex1": false,
+    "ex2": true,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 4,
+    "vit3": 4,
+    "lrn1": 4,
+    "lrn2": 3,
+    "lrn3": 3,
+    "clr1": 3,
+    "clr2": 3,
+    "fair1": 3,
+    "fair2": 3,
+    "fair3": 2
+   },
+   "hoursSaved": 1.5,
+   "hoursVerifying": 0.5,
+   "timeShiftPct": 1,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "basic",
+   "location": "hcm_tdm_ct",
+   "round": 12,
+   "seUse": {
+    "4.13": 70,
+    "5.1": 60,
+    "6.4": 80,
+    "8.1": 70,
+    "7.1": 70,
+    "4.11": 50,
+    "9.2": 70,
+    "1.1": 60,
+    "6.1": 80,
+    "12.3": 60
+   },
+   "seVerify": {
+    "4.13": 60,
+    "5.1": 50,
+    "6.4": 50,
+    "8.1": 50,
+    "7.1": 40,
+    "4.11": 60,
+    "9.2": 70,
+    "1.1": 60,
+    "6.1": 60,
+    "12.3": 40
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": true,
+    "ex3": false
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 4,
+    "vit3": 3,
+    "lrn1": 4,
     "lrn2": 4,
     "lrn3": 3,
     "clr1": 4,
     "clr2": 3,
+    "fair1": 3,
+    "fair2": 3,
+    "fair3": 4
+   },
+   "hoursSaved": 7,
+   "hoursVerifying": 2,
+   "timeShiftPct": 12,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "self_taught",
+   "location": "hcm_tdm_ct",
+   "round": 12,
+   "seUse": {
+    "4.13": 80,
+    "5.1": 70,
+    "6.4": 60,
+    "8.1": 80,
+    "7.1": 70,
+    "4.11": 60,
+    "9.2": 80,
+    "1.1": 70,
+    "6.1": 70,
+    "12.3": 80
+   },
+   "seVerify": {
+    "4.13": 60,
+    "5.1": 70,
+    "6.4": 80,
+    "8.1": 70,
+    "7.1": 70,
+    "4.11": 60,
+    "9.2": 80,
+    "1.1": 70,
+    "6.1": 70,
+    "12.3": 70
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": true,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 3,
+    "vit3": 3,
+    "lrn1": 3,
+    "lrn2": 4,
+    "lrn3": 3,
+    "clr1": 4,
+    "clr2": 3,
+    "fair1": 3,
+    "fair2": 4,
+    "fair3": 4
+   },
+   "hoursSaved": 11,
+   "hoursVerifying": 3.5,
+   "timeShiftPct": 12,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "non_user",
+   "location": "hcm_tdm_ct",
+   "round": 12,
+   "seUse": {
+    "4.13": 50,
+    "5.1": 40,
+    "6.4": 60,
+    "8.1": 40,
+    "7.1": 40,
+    "4.11": 60,
+    "9.2": 50,
+    "1.1": 40,
+    "6.1": 60,
+    "12.3": 40
+   },
+   "seVerify": {
+    "4.13": 50,
+    "5.1": 40,
+    "6.4": 40,
+    "8.1": 50,
+    "7.1": 40,
+    "4.11": 50,
+    "9.2": 60,
+    "1.1": 50,
+    "6.1": 40,
+    "12.3": 50
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": true,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 4,
+    "vit3": 3,
+    "lrn1": 4,
+    "lrn2": 4,
+    "lrn3": 4,
+    "clr1": 3,
+    "clr2": 3,
+    "fair1": 3,
+    "fair2": 3,
+    "fair3": 3
+   },
+   "hoursSaved": 2.5,
+   "hoursVerifying": 1,
+   "timeShiftPct": 3,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "basic",
+   "location": "hcm_tdm_ct",
+   "round": 12,
+   "seUse": {
+    "4.13": 60,
+    "5.1": 60,
+    "6.4": 80,
+    "8.1": 50,
+    "7.1": 70,
+    "4.11": 60,
+    "9.2": 70,
+    "1.1": 80,
+    "6.1": 70,
+    "12.3": 70
+   },
+   "seVerify": {
+    "4.13": 60,
+    "5.1": 60,
+    "6.4": 50,
+    "8.1": 40,
+    "7.1": 60,
+    "4.11": 60,
+    "9.2": 60,
+    "1.1": 60,
+    "6.1": 50,
+    "12.3": 50
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": true,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 3,
+    "vit3": 3,
+    "lrn1": 3,
+    "lrn2": 3,
+    "lrn3": 3,
+    "clr1": 3,
+    "clr2": 3,
+    "fair1": 4,
+    "fair2": 3,
+    "fair3": 3
+   },
+   "hoursSaved": 7,
+   "hoursVerifying": 3,
+   "timeShiftPct": 13,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "non_user",
+   "location": "hcm_tdm_ct",
+   "round": 12,
+   "seUse": {
+    "4.13": 40,
+    "5.1": 40,
+    "6.4": 50,
+    "8.1": 40,
+    "7.1": 60,
+    "4.11": 50,
+    "9.2": 50,
+    "1.1": 50,
+    "6.1": 60,
+    "12.3": 50
+   },
+   "seVerify": {
+    "4.13": 50,
+    "5.1": 60,
+    "6.4": 40,
+    "8.1": 40,
+    "7.1": 50,
+    "4.11": 40,
+    "9.2": 60,
+    "1.1": 60,
+    "6.1": 40,
+    "12.3": 40
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": false,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 3,
+    "vit3": 2,
+    "lrn1": 4,
+    "lrn2": 4,
+    "lrn3": 3,
+    "clr1": 4,
+    "clr2": 2,
+    "fair1": 3,
+    "fair2": 4,
+    "fair3": 3
+   },
+   "hoursSaved": 4,
+   "hoursVerifying": 1.5,
+   "timeShiftPct": 5,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "basic",
+   "location": "hcm_tdm_ct",
+   "round": 12,
+   "seUse": {
+    "4.13": 80,
+    "5.1": 70,
+    "6.4": 60,
+    "8.1": 60,
+    "7.1": 60,
+    "4.11": 80,
+    "9.2": 60,
+    "1.1": 60,
+    "6.1": 50,
+    "12.3": 60
+   },
+   "seVerify": {
+    "4.13": 50,
+    "5.1": 60,
+    "6.4": 40,
+    "8.1": 60,
+    "7.1": 50,
+    "4.11": 40,
+    "9.2": 50,
+    "1.1": 40,
+    "6.1": 60,
+    "12.3": 50
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": true,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 4,
+    "vit3": 3,
+    "lrn1": 3,
+    "lrn2": 3,
+    "lrn3": 4,
+    "clr1": 4,
+    "clr2": 2,
+    "fair1": 3,
+    "fair2": 4,
+    "fair3": 3
+   },
+   "hoursSaved": 8.5,
+   "hoursVerifying": 4,
+   "timeShiftPct": 10,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "self_taught",
+   "location": "hcm_tdm_ct",
+   "round": 12,
+   "seUse": {
+    "4.13": 70,
+    "5.1": 80,
+    "6.4": 80,
+    "8.1": 70,
+    "7.1": 70,
+    "4.11": 80,
+    "9.2": 60,
+    "1.1": 90,
+    "6.1": 70,
+    "12.3": 60
+   },
+   "seVerify": {
+    "4.13": 80,
+    "5.1": 60,
+    "6.4": 60,
+    "8.1": 60,
+    "7.1": 70,
+    "4.11": 80,
+    "9.2": 80,
+    "1.1": 70,
+    "6.1": 70,
+    "12.3": 60
+   },
+   "exercises": {
+    "ex1": false,
+    "ex2": false,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 3,
+    "vit3": 4,
+    "lrn1": 4,
+    "lrn2": 3,
+    "lrn3": 3,
+    "clr1": 3,
+    "clr2": 3,
     "fair1": 4,
     "fair2": 4,
+    "fair3": 4
+   },
+   "hoursSaved": 11.5,
+   "hoursVerifying": 5.5,
+   "timeShiftPct": 12,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "non_user",
+   "location": "mt_ct",
+   "round": 12,
+   "seUse": {
+    "4.13": 40,
+    "5.1": 50,
+    "6.4": 60,
+    "8.1": 50,
+    "7.1": 50,
+    "4.11": 50,
+    "9.2": 40,
+    "1.1": 50,
+    "6.1": 60,
+    "12.3": 50
+   },
+   "seVerify": {
+    "4.13": 40,
+    "5.1": 50,
+    "6.4": 50,
+    "8.1": 50,
+    "7.1": 30,
+    "4.11": 60,
+    "9.2": 50,
+    "1.1": 40,
+    "6.1": 30,
+    "12.3": 50
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": true,
+    "ex3": false
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 4,
+    "vit3": 2,
+    "lrn1": 4,
+    "lrn2": 3,
+    "lrn3": 3,
+    "clr1": 3,
+    "clr2": 2,
+    "fair1": 3,
+    "fair2": 3,
+    "fair3": 3
+   },
+   "hoursSaved": 4.5,
+   "hoursVerifying": 1.5,
+   "timeShiftPct": 4,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "basic",
+   "location": "mt_ct",
+   "round": 12,
+   "seUse": {
+    "4.13": 60,
+    "5.1": 70,
+    "6.4": 70,
+    "8.1": 70,
+    "7.1": 60,
+    "4.11": 70,
+    "9.2": 70,
+    "1.1": 60,
+    "6.1": 60,
+    "12.3": 60
+   },
+   "seVerify": {
+    "4.13": 50,
+    "5.1": 60,
+    "6.4": 40,
+    "8.1": 60,
+    "7.1": 40,
+    "4.11": 70,
+    "9.2": 40,
+    "1.1": 50,
+    "6.1": 40,
+    "12.3": 50
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": true,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 3,
+    "vit3": 3,
+    "lrn1": 4,
+    "lrn2": 4,
+    "lrn3": 4,
+    "clr1": 3,
+    "clr2": 3,
+    "fair1": 3,
+    "fair2": 3,
+    "fair3": 3
+   },
+   "hoursSaved": 7,
+   "hoursVerifying": 2,
+   "timeShiftPct": 10,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "self_taught",
+   "location": "mt_ct",
+   "round": 12,
+   "seUse": {
+    "4.13": 80,
+    "5.1": 70,
+    "6.4": 60,
+    "8.1": 70,
+    "7.1": 70,
+    "4.11": 80,
+    "9.2": 80,
+    "1.1": 60,
+    "6.1": 80,
+    "12.3": 60
+   },
+   "seVerify": {
+    "4.13": 60,
+    "5.1": 60,
+    "6.4": 80,
+    "8.1": 80,
+    "7.1": 60,
+    "4.11": 80,
+    "9.2": 60,
+    "1.1": 70,
+    "6.1": 60,
+    "12.3": 80
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": true,
+    "ex3": false
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 3,
+    "vit3": 2,
+    "lrn1": 3,
+    "lrn2": 4,
+    "lrn3": 3,
+    "clr1": 4,
+    "clr2": 4,
+    "fair1": 4,
+    "fair2": 3,
     "fair3": 3
    },
    "hoursSaved": 11.5,
-   "hoursVerifying": 4.5,
-   "timeShiftPct": 18,
-   "learnedFromPeer": true
+   "hoursVerifying": 5.5,
+   "timeShiftPct": 16,
+   "learnedFrom": "trainer"
   },
   {
    "group": "non_user",
-   "location": "office",
+   "location": "mt_ct",
    "round": 12,
    "seUse": {
     "4.13": 50,
-    "5.1": 60,
-    "6.4": 50,
+    "5.1": 50,
+    "6.4": 40,
     "8.1": 50,
-    "7.1": 50,
-    "4.11": 50,
-    "9.2": 60,
-    "1.1": 40,
-    "6.1": 40,
-    "12.3": 40
-   },
-   "seVerify": {
-    "4.13": 50,
-    "5.1": 60,
-    "6.4": 30,
-    "8.1": 60,
     "7.1": 40,
-    "4.11": 30,
+    "4.11": 50,
     "9.2": 40,
     "1.1": 40,
     "6.1": 50,
-    "12.3": 60
+    "12.3": 50
+   },
+   "seVerify": {
+    "4.13": 40,
+    "5.1": 60,
+    "6.4": 40,
+    "8.1": 50,
+    "7.1": 60,
+    "4.11": 50,
+    "9.2": 60,
+    "1.1": 40,
+    "6.1": 30,
+    "12.3": 40
    },
    "exercises": {
     "ex1": false,
-    "ex2": false,
-    "ex3": true
-   },
-   "likert": {
-    "vit1": 4,
-    "vit2": 3,
-    "vit3": 3,
-    "lrn1": 3,
-    "lrn2": 3,
-    "lrn3": 3,
-    "clr1": 3,
-    "clr2": 3,
-    "fair1": 4,
-    "fair2": 3,
-    "fair3": 4
-   },
-   "hoursSaved": 3.5,
-   "hoursVerifying": 1.5,
-   "timeShiftPct": 3,
-   "learnedFromPeer": false
-  },
-  {
-   "group": "basic",
-   "location": "office",
-   "round": 12,
-   "seUse": {
-    "4.13": 60,
-    "5.1": 80,
-    "6.4": 50,
-    "8.1": 80,
-    "7.1": 70,
-    "4.11": 60,
-    "9.2": 60,
-    "1.1": 50,
-    "6.1": 70,
-    "12.3": 70
-   },
-   "seVerify": {
-    "4.13": 70,
-    "5.1": 40,
-    "6.4": 70,
-    "8.1": 40,
-    "7.1": 60,
-    "4.11": 40,
-    "9.2": 70,
-    "1.1": 60,
-    "6.1": 50,
-    "12.3": 70
-   },
-   "exercises": {
-    "ex1": true,
     "ex2": true,
     "ex3": true
    },
    "likert": {
-    "vit1": 4,
-    "vit2": 3,
-    "vit3": 2,
+    "vit1": 3,
+    "vit2": 4,
+    "vit3": 3,
     "lrn1": 3,
     "lrn2": 4,
     "lrn3": 4,
     "clr1": 3,
     "clr2": 3,
-    "fair1": 4,
+    "fair1": 3,
     "fair2": 3,
     "fair3": 3
+   },
+   "hoursSaved": 2,
+   "hoursVerifying": 1,
+   "timeShiftPct": 1,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "basic",
+   "location": "mt_ct",
+   "round": 12,
+   "seUse": {
+    "4.13": 70,
+    "5.1": 70,
+    "6.4": 60,
+    "8.1": 70,
+    "7.1": 50,
+    "4.11": 70,
+    "9.2": 80,
+    "1.1": 60,
+    "6.1": 50,
+    "12.3": 60
+   },
+   "seVerify": {
+    "4.13": 40,
+    "5.1": 60,
+    "6.4": 50,
+    "8.1": 50,
+    "7.1": 60,
+    "4.11": 50,
+    "9.2": 60,
+    "1.1": 60,
+    "6.1": 40,
+    "12.3": 50
+   },
+   "exercises": {
+    "ex1": false,
+    "ex2": false,
+    "ex3": false
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 4,
+    "vit3": 2,
+    "lrn1": 3,
+    "lrn2": 4,
+    "lrn3": 4,
+    "clr1": 4,
+    "clr2": 4,
+    "fair1": 3,
+    "fair2": 3,
+    "fair3": 4
    },
    "hoursSaved": 6,
    "hoursVerifying": 2.5,
    "timeShiftPct": 13,
-   "learnedFromPeer": true
+   "learnedFrom": "colleague"
   },
   {
-   "group": "self_taught",
-   "location": "office",
+   "group": "non_user",
+   "location": "mt_ct",
    "round": 12,
    "seUse": {
-    "4.13": 80,
-    "5.1": 60,
-    "6.4": 60,
-    "8.1": 80,
+    "4.13": 40,
+    "5.1": 40,
+    "6.4": 50,
+    "8.1": 50,
     "7.1": 60,
-    "4.11": 80,
-    "9.2": 70,
-    "1.1": 60,
-    "6.1": 60,
-    "12.3": 80
+    "4.11": 50,
+    "9.2": 50,
+    "1.1": 40,
+    "6.1": 40,
+    "12.3": 60
    },
    "seVerify": {
-    "4.13": 70,
+    "4.13": 50,
     "5.1": 60,
-    "6.4": 70,
-    "8.1": 70,
-    "7.1": 80,
+    "6.4": 30,
+    "8.1": 60,
+    "7.1": 40,
+    "4.11": 40,
+    "9.2": 60,
+    "1.1": 40,
+    "6.1": 50,
+    "12.3": 60
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": false,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 4,
+    "vit3": 3,
+    "lrn1": 4,
+    "lrn2": 4,
+    "lrn3": 3,
+    "clr1": 3,
+    "clr2": 3,
+    "fair1": 3,
+    "fair2": 3,
+    "fair3": 3
+   },
+   "hoursSaved": 2.5,
+   "hoursVerifying": 1,
+   "timeShiftPct": 2,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "basic",
+   "location": "mt_ct",
+   "round": 12,
+   "seUse": {
+    "4.13": 50,
+    "5.1": 60,
+    "6.4": 50,
+    "8.1": 60,
+    "7.1": 50,
     "4.11": 60,
-    "9.2": 70,
-    "1.1": 80,
-    "6.1": 70,
-    "12.3": 70
+    "9.2": 60,
+    "1.1": 70,
+    "6.1": 80,
+    "12.3": 60
+   },
+   "seVerify": {
+    "4.13": 60,
+    "5.1": 60,
+    "6.4": 40,
+    "8.1": 60,
+    "7.1": 60,
+    "4.11": 40,
+    "9.2": 60,
+    "1.1": 70,
+    "6.1": 60,
+    "12.3": 50
    },
    "exercises": {
     "ex1": false,
@@ -4625,1501 +9725,430 @@
     "ex3": false
    },
    "likert": {
-    "vit1": 2,
-    "vit2": 2,
-    "vit3": 3,
+    "vit1": 3,
+    "vit2": 4,
+    "vit3": 2,
     "lrn1": 3,
     "lrn2": 3,
-    "lrn3": 4,
+    "lrn3": 3,
     "clr1": 3,
     "clr2": 4,
     "fair1": 4,
     "fair2": 3,
-    "fair3": 3
+    "fair3": 4
    },
-   "hoursSaved": 12,
-   "hoursVerifying": 5.5,
-   "timeShiftPct": 12,
-   "learnedFromPeer": false
+   "hoursSaved": 6,
+   "hoursVerifying": 2,
+   "timeShiftPct": 9,
+   "learnedFrom": "trainer"
   },
   {
-   "group": "non_user",
-   "location": "office",
+   "group": "self_taught",
+   "location": "mt_ct",
    "round": 12,
    "seUse": {
-    "4.13": 40,
-    "5.1": 60,
-    "6.4": 60,
-    "8.1": 40,
-    "7.1": 40,
-    "4.11": 40,
-    "9.2": 50,
-    "1.1": 60,
-    "6.1": 60,
-    "12.3": 40
+    "4.13": 60,
+    "5.1": 70,
+    "6.4": 80,
+    "8.1": 90,
+    "7.1": 60,
+    "4.11": 80,
+    "9.2": 80,
+    "1.1": 70,
+    "6.1": 80,
+    "12.3": 80
    },
    "seVerify": {
-    "4.13": 30,
-    "5.1": 40,
-    "6.4": 50,
-    "8.1": 60,
-    "7.1": 40,
-    "4.11": 50,
-    "9.2": 50,
-    "1.1": 30,
-    "6.1": 50,
-    "12.3": 50
+    "4.13": 60,
+    "5.1": 80,
+    "6.4": 70,
+    "8.1": 70,
+    "7.1": 60,
+    "4.11": 70,
+    "9.2": 60,
+    "1.1": 60,
+    "6.1": 60,
+    "12.3": 60
    },
    "exercises": {
-    "ex1": true,
+    "ex1": false,
     "ex2": false,
     "ex3": false
    },
    "likert": {
     "vit1": 3,
-    "vit2": 2,
+    "vit2": 4,
     "vit3": 3,
-    "lrn1": 3,
-    "lrn2": 4,
+    "lrn1": 4,
+    "lrn2": 3,
     "lrn3": 4,
-    "clr1": 2,
+    "clr1": 4,
     "clr2": 3,
-    "fair1": 3,
+    "fair1": 4,
     "fair2": 3,
-    "fair3": 2
+    "fair3": 4
    },
-   "hoursSaved": 4.5,
-   "hoursVerifying": 2,
-   "timeShiftPct": 4,
-   "learnedFromPeer": false
+   "hoursSaved": 11,
+   "hoursVerifying": 4,
+   "timeShiftPct": 17,
+   "learnedFrom": "colleague"
   },
   {
-   "group": "basic",
-   "location": "office",
+   "group": "non_user",
+   "location": "hoa_xuan",
    "round": 12,
    "seUse": {
-    "4.13": 70,
-    "5.1": 60,
-    "6.4": 70,
+    "4.13": 60,
+    "5.1": 40,
+    "6.4": 60,
     "8.1": 60,
     "7.1": 60,
-    "4.11": 50,
-    "9.2": 70,
-    "1.1": 70,
+    "4.11": 60,
+    "9.2": 50,
+    "1.1": 60,
     "6.1": 50,
-    "12.3": 70
+    "12.3": 60
    },
    "seVerify": {
-    "4.13": 50,
-    "5.1": 40,
-    "6.4": 50,
+    "4.13": 40,
+    "5.1": 60,
+    "6.4": 40,
     "8.1": 60,
-    "7.1": 50,
-    "4.11": 40,
+    "7.1": 60,
+    "4.11": 30,
     "9.2": 50,
-    "1.1": 70,
-    "6.1": 70,
-    "12.3": 70
+    "1.1": 50,
+    "6.1": 40,
+    "12.3": 40
    },
    "exercises": {
-    "ex1": true,
+    "ex1": false,
     "ex2": true,
-    "ex3": false
+    "ex3": true
    },
    "likert": {
     "vit1": 4,
     "vit2": 3,
+    "vit3": 2,
+    "lrn1": 3,
+    "lrn2": 4,
+    "lrn3": 4,
+    "clr1": 3,
+    "clr2": 3,
+    "fair1": 3,
+    "fair2": 3,
+    "fair3": 4
+   },
+   "hoursSaved": 3.5,
+   "hoursVerifying": 1.5,
+   "timeShiftPct": 5,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "basic",
+   "location": "hoa_xuan",
+   "round": 12,
+   "seUse": {
+    "4.13": 60,
+    "5.1": 60,
+    "6.4": 70,
+    "8.1": 50,
+    "7.1": 80,
+    "4.11": 80,
+    "9.2": 70,
+    "1.1": 60,
+    "6.1": 70,
+    "12.3": 50
+   },
+   "seVerify": {
+    "4.13": 60,
+    "5.1": 50,
+    "6.4": 50,
+    "8.1": 60,
+    "7.1": 60,
+    "4.11": 50,
+    "9.2": 60,
+    "1.1": 60,
+    "6.1": 60,
+    "12.3": 40
+   },
+   "exercises": {
+    "ex1": true,
+    "ex2": false,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 4,
     "vit3": 3,
     "lrn1": 4,
     "lrn2": 3,
     "lrn3": 3,
-    "clr1": 4,
-    "clr2": 4,
-    "fair1": 4,
-    "fair2": 3,
+    "clr1": 3,
+    "clr2": 3,
+    "fair1": 3,
+    "fair2": 4,
     "fair3": 3
    },
    "hoursSaved": 7,
    "hoursVerifying": 3.5,
-   "timeShiftPct": 9,
-   "learnedFromPeer": false
-  },
-  {
-   "group": "non_user",
-   "location": "office",
-   "round": 12,
-   "seUse": {
-    "4.13": 60,
-    "5.1": 40,
-    "6.4": 60,
-    "8.1": 40,
-    "7.1": 40,
-    "4.11": 50,
-    "9.2": 40,
-    "1.1": 60,
-    "6.1": 40,
-    "12.3": 40
-   },
-   "seVerify": {
-    "4.13": 30,
-    "5.1": 30,
-    "6.4": 40,
-    "8.1": 40,
-    "7.1": 40,
-    "4.11": 40,
-    "9.2": 50,
-    "1.1": 40,
-    "6.1": 50,
-    "12.3": 40
-   },
-   "exercises": {
-    "ex1": true,
-    "ex2": false,
-    "ex3": true
-   },
-   "likert": {
-    "vit1": 3,
-    "vit2": 3,
-    "vit3": 2,
-    "lrn1": 3,
-    "lrn2": 4,
-    "lrn3": 3,
-    "clr1": 3,
-    "clr2": 3,
-    "fair1": 4,
-    "fair2": 4,
-    "fair3": 4
-   },
-   "hoursSaved": 2.5,
-   "hoursVerifying": 1,
-   "timeShiftPct": 4,
-   "learnedFromPeer": true
-  },
-  {
-   "group": "basic",
-   "location": "office",
-   "round": 12,
-   "seUse": {
-    "4.13": 50,
-    "5.1": 50,
-    "6.4": 80,
-    "8.1": 70,
-    "7.1": 70,
-    "4.11": 70,
-    "9.2": 50,
-    "1.1": 60,
-    "6.1": 50,
-    "12.3": 70
-   },
-   "seVerify": {
-    "4.13": 40,
-    "5.1": 50,
-    "6.4": 40,
-    "8.1": 60,
-    "7.1": 60,
-    "4.11": 40,
-    "9.2": 70,
-    "1.1": 70,
-    "6.1": 60,
-    "12.3": 60
-   },
-   "exercises": {
-    "ex1": true,
-    "ex2": true,
-    "ex3": false
-   },
-   "likert": {
-    "vit1": 3,
-    "vit2": 4,
-    "vit3": 2,
-    "lrn1": 3,
-    "lrn2": 3,
-    "lrn3": 4,
-    "clr1": 3,
-    "clr2": 3,
-    "fair1": 4,
-    "fair2": 4,
-    "fair3": 3
-   },
-   "hoursSaved": 8.5,
-   "hoursVerifying": 3.5,
-   "timeShiftPct": 9,
-   "learnedFromPeer": true
-  },
-  {
-   "group": "self_taught",
-   "location": "office",
-   "round": 12,
-   "seUse": {
-    "4.13": 70,
-    "5.1": 70,
-    "6.4": 80,
-    "8.1": 70,
-    "7.1": 60,
-    "4.11": 90,
-    "9.2": 80,
-    "1.1": 70,
-    "6.1": 80,
-    "12.3": 80
-   },
-   "seVerify": {
-    "4.13": 70,
-    "5.1": 60,
-    "6.4": 60,
-    "8.1": 80,
-    "7.1": 80,
-    "4.11": 80,
-    "9.2": 70,
-    "1.1": 60,
-    "6.1": 70,
-    "12.3": 70
-   },
-   "exercises": {
-    "ex1": false,
-    "ex2": false,
-    "ex3": false
-   },
-   "likert": {
-    "vit1": 4,
-    "vit2": 4,
-    "vit3": 4,
-    "lrn1": 4,
-    "lrn2": 4,
-    "lrn3": 4,
-    "clr1": 4,
-    "clr2": 4,
-    "fair1": 4,
-    "fair2": 4,
-    "fair3": 3
-   },
-   "hoursSaved": 11,
-   "hoursVerifying": 4.5,
-   "timeShiftPct": 16,
-   "learnedFromPeer": false
-  },
-  {
-   "group": "non_user",
-   "location": "office",
-   "round": 12,
-   "seUse": {
-    "4.13": 40,
-    "5.1": 50,
-    "6.4": 60,
-    "8.1": 40,
-    "7.1": 60,
-    "4.11": 50,
-    "9.2": 50,
-    "1.1": 40,
-    "6.1": 60,
-    "12.3": 40
-   },
-   "seVerify": {
-    "4.13": 40,
-    "5.1": 50,
-    "6.4": 40,
-    "8.1": 60,
-    "7.1": 50,
-    "4.11": 50,
-    "9.2": 30,
-    "1.1": 30,
-    "6.1": 60,
-    "12.3": 30
-   },
-   "exercises": {
-    "ex1": true,
-    "ex2": true,
-    "ex3": true
-   },
-   "likert": {
-    "vit1": 4,
-    "vit2": 3,
-    "vit3": 2,
-    "lrn1": 3,
-    "lrn2": 3,
-    "lrn3": 4,
-    "clr1": 2,
-    "clr2": 3,
-    "fair1": 4,
-    "fair2": 3,
-    "fair3": 4
-   },
-   "hoursSaved": 3,
-   "hoursVerifying": 1,
-   "timeShiftPct": 3,
-   "learnedFromPeer": true
-  },
-  {
-   "group": "basic",
-   "location": "office",
-   "round": 12,
-   "seUse": {
-    "4.13": 60,
-    "5.1": 50,
-    "6.4": 60,
-    "8.1": 60,
-    "7.1": 50,
-    "4.11": 60,
-    "9.2": 80,
-    "1.1": 50,
-    "6.1": 70,
-    "12.3": 50
-   },
-   "seVerify": {
-    "4.13": 40,
-    "5.1": 40,
-    "6.4": 70,
-    "8.1": 70,
-    "7.1": 50,
-    "4.11": 60,
-    "9.2": 50,
-    "1.1": 60,
-    "6.1": 50,
-    "12.3": 60
-   },
-   "exercises": {
-    "ex1": true,
-    "ex2": true,
-    "ex3": true
-   },
-   "likert": {
-    "vit1": 3,
-    "vit2": 4,
-    "vit3": 3,
-    "lrn1": 4,
-    "lrn2": 3,
-    "lrn3": 3,
-    "clr1": 4,
-    "clr2": 3,
-    "fair1": 3,
-    "fair2": 3,
-    "fair3": 3
-   },
-   "hoursSaved": 8,
-   "hoursVerifying": 3.5,
-   "timeShiftPct": 14,
-   "learnedFromPeer": true
-  },
-  {
-   "group": "self_taught",
-   "location": "office",
-   "round": 12,
-   "seUse": {
-    "4.13": 70,
-    "5.1": 60,
-    "6.4": 70,
-    "8.1": 70,
-    "7.1": 70,
-    "4.11": 70,
-    "9.2": 80,
-    "1.1": 70,
-    "6.1": 80,
-    "12.3": 80
-   },
-   "seVerify": {
-    "4.13": 80,
-    "5.1": 80,
-    "6.4": 60,
-    "8.1": 70,
-    "7.1": 80,
-    "4.11": 70,
-    "9.2": 80,
-    "1.1": 80,
-    "6.1": 60,
-    "12.3": 60
-   },
-   "exercises": {
-    "ex1": true,
-    "ex2": true,
-    "ex3": false
-   },
-   "likert": {
-    "vit1": 3,
-    "vit2": 2,
-    "vit3": 3,
-    "lrn1": 4,
-    "lrn2": 3,
-    "lrn3": 3,
-    "clr1": 3,
-    "clr2": 3,
-    "fair1": 4,
-    "fair2": 3,
-    "fair3": 4
-   },
-   "hoursSaved": 11,
-   "hoursVerifying": 4,
    "timeShiftPct": 15,
-   "learnedFromPeer": true
+   "learnedFrom": "colleague"
   },
   {
-   "group": "non_user",
-   "location": "office",
-   "round": 12,
-   "seUse": {
-    "4.13": 40,
-    "5.1": 40,
-    "6.4": 60,
-    "8.1": 40,
-    "7.1": 60,
-    "4.11": 60,
-    "9.2": 60,
-    "1.1": 40,
-    "6.1": 60,
-    "12.3": 40
-   },
-   "seVerify": {
-    "4.13": 30,
-    "5.1": 30,
-    "6.4": 30,
-    "8.1": 60,
-    "7.1": 50,
-    "4.11": 30,
-    "9.2": 40,
-    "1.1": 40,
-    "6.1": 30,
-    "12.3": 30
-   },
-   "exercises": {
-    "ex1": true,
-    "ex2": true,
-    "ex3": true
-   },
-   "likert": {
-    "vit1": 3,
-    "vit2": 3,
-    "vit3": 2,
-    "lrn1": 3,
-    "lrn2": 4,
-    "lrn3": 4,
-    "clr1": 3,
-    "clr2": 3,
-    "fair1": 3,
-    "fair2": 4,
-    "fair3": 4
-   },
-   "hoursSaved": 1.5,
-   "hoursVerifying": 0.5,
-   "timeShiftPct": 4,
-   "learnedFromPeer": false
-  },
-  {
-   "group": "basic",
-   "location": "site_near",
+   "group": "self_taught",
+   "location": "hoa_xuan",
    "round": 12,
    "seUse": {
     "4.13": 70,
-    "5.1": 60,
-    "6.4": 70,
-    "8.1": 80,
-    "7.1": 80,
-    "4.11": 80,
-    "9.2": 50,
-    "1.1": 60,
-    "6.1": 50,
-    "12.3": 60
-   },
-   "seVerify": {
-    "4.13": 60,
-    "5.1": 60,
-    "6.4": 50,
+    "5.1": 80,
+    "6.4": 80,
     "8.1": 70,
-    "7.1": 40,
-    "4.11": 70,
-    "9.2": 50,
-    "1.1": 60,
-    "6.1": 60,
-    "12.3": 40
-   },
-   "exercises": {
-    "ex1": true,
-    "ex2": true,
-    "ex3": true
-   },
-   "likert": {
-    "vit1": 4,
-    "vit2": 4,
-    "vit3": 2,
-    "lrn1": 4,
-    "lrn2": 4,
-    "lrn3": 3,
-    "clr1": 3,
-    "clr2": 4,
-    "fair1": 4,
-    "fair2": 3,
-    "fair3": 4
-   },
-   "hoursSaved": 8,
-   "hoursVerifying": 3.5,
-   "timeShiftPct": 15,
-   "learnedFromPeer": false
-  },
-  {
-   "group": "non_user",
-   "location": "site_near",
-   "round": 12,
-   "seUse": {
-    "4.13": 60,
-    "5.1": 60,
-    "6.4": 40,
-    "8.1": 50,
-    "7.1": 50,
-    "4.11": 50,
+    "7.1": 70,
+    "4.11": 80,
     "9.2": 60,
-    "1.1": 60,
-    "6.1": 60,
-    "12.3": 40
-   },
-   "seVerify": {
-    "4.13": 50,
-    "5.1": 30,
-    "6.4": 60,
-    "8.1": 40,
-    "7.1": 30,
-    "4.11": 50,
-    "9.2": 40,
-    "1.1": 50,
-    "6.1": 50,
-    "12.3": 30
-   },
-   "exercises": {
-    "ex1": false,
-    "ex2": false,
-    "ex3": false
-   },
-   "likert": {
-    "vit1": 3,
-    "vit2": 3,
-    "vit3": 3,
-    "lrn1": 3,
-    "lrn2": 3,
-    "lrn3": 3,
-    "clr1": 2,
-    "clr2": 4,
-    "fair1": 4,
-    "fair2": 3,
-    "fair3": 2
-   },
-   "hoursSaved": 3.5,
-   "hoursVerifying": 1.5,
-   "timeShiftPct": 2,
-   "learnedFromPeer": true
-  },
-  {
-   "group": "basic",
-   "location": "site_near",
-   "round": 12,
-   "seUse": {
-    "4.13": 80,
-    "5.1": 60,
-    "6.4": 50,
-    "8.1": 50,
-    "7.1": 50,
-    "4.11": 70,
-    "9.2": 70,
     "1.1": 70,
     "6.1": 60,
     "12.3": 70
    },
    "seVerify": {
-    "4.13": 40,
-    "5.1": 60,
-    "6.4": 60,
-    "8.1": 60,
-    "7.1": 50,
-    "4.11": 40,
-    "9.2": 50,
-    "1.1": 50,
-    "6.1": 60,
-    "12.3": 70
-   },
-   "exercises": {
-    "ex1": true,
-    "ex2": false,
-    "ex3": true
-   },
-   "likert": {
-    "vit1": 3,
-    "vit2": 4,
-    "vit3": 2,
-    "lrn1": 4,
-    "lrn2": 4,
-    "lrn3": 3,
-    "clr1": 4,
-    "clr2": 4,
-    "fair1": 4,
-    "fair2": 3,
-    "fair3": 3
-   },
-   "hoursSaved": 6.5,
-   "hoursVerifying": 2,
-   "timeShiftPct": 11,
-   "learnedFromPeer": true
-  },
-  {
-   "group": "self_taught",
-   "location": "site_near",
-   "round": 12,
-   "seUse": {
-    "4.13": 60,
-    "5.1": 60,
+    "4.13": 70,
+    "5.1": 70,
     "6.4": 80,
-    "8.1": 80,
-    "7.1": 70,
-    "4.11": 80,
-    "9.2": 70,
-    "1.1": 80,
-    "6.1": 80,
-    "12.3": 60
-   },
-   "seVerify": {
-    "4.13": 80,
-    "5.1": 80,
-    "6.4": 70,
-    "8.1": 80,
-    "7.1": 70,
+    "8.1": 60,
+    "7.1": 80,
     "4.11": 70,
     "9.2": 80,
-    "1.1": 60,
-    "6.1": 60,
-    "12.3": 70
-   },
-   "exercises": {
-    "ex1": true,
-    "ex2": false,
-    "ex3": true
-   },
-   "likert": {
-    "vit1": 4,
-    "vit2": 4,
-    "vit3": 2,
-    "lrn1": 4,
-    "lrn2": 3,
-    "lrn3": 3,
-    "clr1": 4,
-    "clr2": 4,
-    "fair1": 3,
-    "fair2": 3,
-    "fair3": 3
-   },
-   "hoursSaved": 10,
-   "hoursVerifying": 3.5,
-   "timeShiftPct": 17,
-   "learnedFromPeer": false
-  },
-  {
-   "group": "non_user",
-   "location": "site_near",
-   "round": 12,
-   "seUse": {
-    "4.13": 50,
-    "5.1": 40,
-    "6.4": 50,
-    "8.1": 40,
-    "7.1": 40,
-    "4.11": 60,
-    "9.2": 40,
-    "1.1": 60,
-    "6.1": 40,
-    "12.3": 40
-   },
-   "seVerify": {
-    "4.13": 40,
-    "5.1": 60,
-    "6.4": 60,
-    "8.1": 50,
-    "7.1": 30,
-    "4.11": 60,
-    "9.2": 40,
-    "1.1": 40,
-    "6.1": 30,
-    "12.3": 50
-   },
-   "exercises": {
-    "ex1": false,
-    "ex2": false,
-    "ex3": false
-   },
-   "likert": {
-    "vit1": 3,
-    "vit2": 3,
-    "vit3": 2,
-    "lrn1": 4,
-    "lrn2": 3,
-    "lrn3": 4,
-    "clr1": 2,
-    "clr2": 3,
-    "fair1": 3,
-    "fair2": 4,
-    "fair3": 2
-   },
-   "hoursSaved": 2.5,
-   "hoursVerifying": 1,
-   "timeShiftPct": 0,
-   "learnedFromPeer": false
-  },
-  {
-   "group": "basic",
-   "location": "site_near",
-   "round": 12,
-   "seUse": {
-    "4.13": 60,
-    "5.1": 50,
-    "6.4": 60,
-    "8.1": 80,
-    "7.1": 60,
-    "4.11": 60,
-    "9.2": 60,
     "1.1": 70,
     "6.1": 70,
     "12.3": 80
    },
-   "seVerify": {
-    "4.13": 40,
-    "5.1": 70,
-    "6.4": 50,
-    "8.1": 70,
-    "7.1": 60,
-    "4.11": 60,
-    "9.2": 50,
-    "1.1": 50,
-    "6.1": 60,
-    "12.3": 60
-   },
-   "exercises": {
-    "ex1": false,
-    "ex2": true,
-    "ex3": false
-   },
-   "likert": {
-    "vit1": 3,
-    "vit2": 3,
-    "vit3": 2,
-    "lrn1": 4,
-    "lrn2": 4,
-    "lrn3": 3,
-    "clr1": 3,
-    "clr2": 3,
-    "fair1": 3,
-    "fair2": 4,
-    "fair3": 3
-   },
-   "hoursSaved": 7.5,
-   "hoursVerifying": 3.5,
-   "timeShiftPct": 13,
-   "learnedFromPeer": true
-  },
-  {
-   "group": "self_taught",
-   "location": "site_near",
-   "round": 12,
-   "seUse": {
-    "4.13": 60,
-    "5.1": 60,
-    "6.4": 80,
-    "8.1": 70,
-    "7.1": 60,
-    "4.11": 70,
-    "9.2": 70,
-    "1.1": 70,
-    "6.1": 80,
-    "12.3": 90
-   },
-   "seVerify": {
-    "4.13": 80,
-    "5.1": 70,
-    "6.4": 80,
-    "8.1": 70,
-    "7.1": 70,
-    "4.11": 80,
-    "9.2": 70,
-    "1.1": 80,
-    "6.1": 60,
-    "12.3": 80
-   },
-   "exercises": {
-    "ex1": false,
-    "ex2": true,
-    "ex3": false
-   },
-   "likert": {
-    "vit1": 3,
-    "vit2": 2,
-    "vit3": 2,
-    "lrn1": 4,
-    "lrn2": 3,
-    "lrn3": 4,
-    "clr1": 3,
-    "clr2": 4,
-    "fair1": 4,
-    "fair2": 4,
-    "fair3": 3
-   },
-   "hoursSaved": 12,
-   "hoursVerifying": 5.5,
-   "timeShiftPct": 13,
-   "learnedFromPeer": false
-  },
-  {
-   "group": "non_user",
-   "location": "site_near",
-   "round": 12,
-   "seUse": {
-    "4.13": 50,
-    "5.1": 50,
-    "6.4": 60,
-    "8.1": 40,
-    "7.1": 60,
-    "4.11": 60,
-    "9.2": 50,
-    "1.1": 40,
-    "6.1": 50,
-    "12.3": 50
-   },
-   "seVerify": {
-    "4.13": 60,
-    "5.1": 50,
-    "6.4": 30,
-    "8.1": 40,
-    "7.1": 50,
-    "4.11": 40,
-    "9.2": 50,
-    "1.1": 40,
-    "6.1": 40,
-    "12.3": 50
-   },
    "exercises": {
     "ex1": false,
     "ex2": false,
-    "ex3": true
-   },
-   "likert": {
-    "vit1": 4,
-    "vit2": 4,
-    "vit3": 2,
-    "lrn1": 3,
-    "lrn2": 4,
-    "lrn3": 3,
-    "clr1": 3,
-    "clr2": 4,
-    "fair1": 3,
-    "fair2": 2,
-    "fair3": 3
-   },
-   "hoursSaved": 3,
-   "hoursVerifying": 1,
-   "timeShiftPct": 3,
-   "learnedFromPeer": true
-  },
-  {
-   "group": "basic",
-   "location": "site_near",
-   "round": 12,
-   "seUse": {
-    "4.13": 80,
-    "5.1": 70,
-    "6.4": 60,
-    "8.1": 70,
-    "7.1": 70,
-    "4.11": 70,
-    "9.2": 60,
-    "1.1": 80,
-    "6.1": 80,
-    "12.3": 50
-   },
-   "seVerify": {
-    "4.13": 40,
-    "5.1": 40,
-    "6.4": 60,
-    "8.1": 60,
-    "7.1": 50,
-    "4.11": 50,
-    "9.2": 60,
-    "1.1": 50,
-    "6.1": 40,
-    "12.3": 60
-   },
-   "exercises": {
-    "ex1": true,
-    "ex2": true,
-    "ex3": true
-   },
-   "likert": {
-    "vit1": 4,
-    "vit2": 4,
-    "vit3": 3,
-    "lrn1": 3,
-    "lrn2": 3,
-    "lrn3": 3,
-    "clr1": 3,
-    "clr2": 3,
-    "fair1": 4,
-    "fair2": 4,
-    "fair3": 4
-   },
-   "hoursSaved": 8,
-   "hoursVerifying": 3.5,
-   "timeShiftPct": 11,
-   "learnedFromPeer": true
-  },
-  {
-   "group": "non_user",
-   "location": "site_near",
-   "round": 12,
-   "seUse": {
-    "4.13": 40,
-    "5.1": 40,
-    "6.4": 40,
-    "8.1": 50,
-    "7.1": 60,
-    "4.11": 50,
-    "9.2": 40,
-    "1.1": 40,
-    "6.1": 40,
-    "12.3": 40
-   },
-   "seVerify": {
-    "4.13": 40,
-    "5.1": 50,
-    "6.4": 50,
-    "8.1": 40,
-    "7.1": 40,
-    "4.11": 40,
-    "9.2": 40,
-    "1.1": 30,
-    "6.1": 40,
-    "12.3": 30
-   },
-   "exercises": {
-    "ex1": true,
-    "ex2": true,
-    "ex3": true
-   },
-   "likert": {
-    "vit1": 3,
-    "vit2": 3,
-    "vit3": 3,
-    "lrn1": 3,
-    "lrn2": 3,
-    "lrn3": 4,
-    "clr1": 2,
-    "clr2": 3,
-    "fair1": 4,
-    "fair2": 4,
-    "fair3": 4
-   },
-   "hoursSaved": 3.5,
-   "hoursVerifying": 1.5,
-   "timeShiftPct": 1,
-   "learnedFromPeer": true
-  },
-  {
-   "group": "basic",
-   "location": "site_near",
-   "round": 12,
-   "seUse": {
-    "4.13": 60,
-    "5.1": 70,
-    "6.4": 60,
-    "8.1": 70,
-    "7.1": 60,
-    "4.11": 50,
-    "9.2": 70,
-    "1.1": 50,
-    "6.1": 60,
-    "12.3": 80
-   },
-   "seVerify": {
-    "4.13": 60,
-    "5.1": 60,
-    "6.4": 70,
-    "8.1": 50,
-    "7.1": 50,
-    "4.11": 60,
-    "9.2": 50,
-    "1.1": 60,
-    "6.1": 50,
-    "12.3": 70
-   },
-   "exercises": {
-    "ex1": true,
-    "ex2": true,
-    "ex3": false
-   },
-   "likert": {
-    "vit1": 3,
-    "vit2": 3,
-    "vit3": 3,
-    "lrn1": 3,
-    "lrn2": 3,
-    "lrn3": 4,
-    "clr1": 3,
-    "clr2": 3,
-    "fair1": 3,
-    "fair2": 3,
-    "fair3": 4
-   },
-   "hoursSaved": 6.5,
-   "hoursVerifying": 2,
-   "timeShiftPct": 10,
-   "learnedFromPeer": false
-  },
-  {
-   "group": "self_taught",
-   "location": "site_near",
-   "round": 12,
-   "seUse": {
-    "4.13": 90,
-    "5.1": 80,
-    "6.4": 70,
-    "8.1": 80,
-    "7.1": 80,
-    "4.11": 60,
-    "9.2": 80,
-    "1.1": 80,
-    "6.1": 80,
-    "12.3": 60
-   },
-   "seVerify": {
-    "4.13": 80,
-    "5.1": 80,
-    "6.4": 80,
-    "8.1": 80,
-    "7.1": 80,
-    "4.11": 80,
-    "9.2": 80,
-    "1.1": 60,
-    "6.1": 80,
-    "12.3": 70
-   },
-   "exercises": {
-    "ex1": true,
-    "ex2": true,
     "ex3": true
    },
    "likert": {
     "vit1": 2,
-    "vit2": 2,
-    "vit3": 4,
+    "vit2": 4,
+    "vit3": 3,
     "lrn1": 3,
-    "lrn2": 3,
+    "lrn2": 4,
     "lrn3": 4,
-    "clr1": 4,
-    "clr2": 4,
+    "clr1": 3,
+    "clr2": 3,
     "fair1": 4,
-    "fair2": 4,
-    "fair3": 4
+    "fair2": 3,
+    "fair3": 3
    },
-   "hoursSaved": 10.5,
-   "hoursVerifying": 5,
-   "timeShiftPct": 13,
-   "learnedFromPeer": false
+   "hoursSaved": 10,
+   "hoursVerifying": 4.5,
+   "timeShiftPct": 14,
+   "learnedFrom": "colleague"
   },
   {
    "group": "non_user",
-   "location": "site_near",
+   "location": "hoa_xuan",
    "round": 12,
    "seUse": {
     "4.13": 50,
     "5.1": 60,
     "6.4": 60,
-    "8.1": 60,
+    "8.1": 40,
     "7.1": 60,
     "4.11": 60,
     "9.2": 40,
-    "1.1": 40,
-    "6.1": 40,
+    "1.1": 60,
+    "6.1": 50,
     "12.3": 40
    },
    "seVerify": {
-    "4.13": 50,
-    "5.1": 50,
-    "6.4": 50,
-    "8.1": 50,
-    "7.1": 60,
-    "4.11": 50,
-    "9.2": 50,
-    "1.1": 60,
+    "4.13": 30,
+    "5.1": 40,
+    "6.4": 60,
+    "8.1": 40,
+    "7.1": 50,
+    "4.11": 40,
+    "9.2": 40,
+    "1.1": 50,
     "6.1": 50,
     "12.3": 40
    },
    "exercises": {
     "ex1": true,
+    "ex2": true,
+    "ex3": true
+   },
+   "likert": {
+    "vit1": 4,
+    "vit2": 3,
+    "vit3": 2,
+    "lrn1": 4,
+    "lrn2": 3,
+    "lrn3": 4,
+    "clr1": 3,
+    "clr2": 3,
+    "fair1": 3,
+    "fair2": 4,
+    "fair3": 3
+   },
+   "hoursSaved": 2.5,
+   "hoursVerifying": 1,
+   "timeShiftPct": 4,
+   "learnedFrom": "trainer"
+  },
+  {
+   "group": "basic",
+   "location": "hoa_xuan",
+   "round": 12,
+   "seUse": {
+    "4.13": 50,
+    "5.1": 60,
+    "6.4": 60,
+    "8.1": 70,
+    "7.1": 60,
+    "4.11": 70,
+    "9.2": 70,
+    "1.1": 60,
+    "6.1": 60,
+    "12.3": 60
+   },
+   "seVerify": {
+    "4.13": 60,
+    "5.1": 50,
+    "6.4": 70,
+    "8.1": 40,
+    "7.1": 70,
+    "4.11": 50,
+    "9.2": 50,
+    "1.1": 50,
+    "6.1": 50,
+    "12.3": 50
+   },
+   "exercises": {
+    "ex1": false,
     "ex2": false,
     "ex3": true
    },
    "likert": {
     "vit1": 4,
     "vit2": 4,
-    "vit3": 2,
-    "lrn1": 4,
-    "lrn2": 3,
-    "lrn3": 3,
-    "clr1": 4,
-    "clr2": 4,
-    "fair1": 2,
-    "fair2": 4,
+    "vit3": 3,
+    "lrn1": 3,
+    "lrn2": 4,
+    "lrn3": 4,
+    "clr1": 3,
+    "clr2": 3,
+    "fair1": 3,
+    "fair2": 3,
     "fair3": 3
    },
-   "hoursSaved": 4,
-   "hoursVerifying": 1.5,
-   "timeShiftPct": 4,
-   "learnedFromPeer": true
+   "hoursSaved": 7.5,
+   "hoursVerifying": 3,
+   "timeShiftPct": 13,
+   "learnedFrom": "colleague"
   },
   {
-   "group": "basic",
-   "location": "site_far",
+   "group": "non_user",
+   "location": "hoa_xuan",
    "round": 12,
    "seUse": {
     "4.13": 60,
-    "5.1": 70,
-    "6.4": 50,
-    "8.1": 80,
+    "5.1": 50,
+    "6.4": 60,
+    "8.1": 60,
+    "7.1": 40,
+    "4.11": 40,
+    "9.2": 60,
+    "1.1": 50,
+    "6.1": 40,
+    "12.3": 40
+   },
+   "seVerify": {
+    "4.13": 50,
+    "5.1": 40,
+    "6.4": 60,
+    "8.1": 40,
+    "7.1": 60,
+    "4.11": 50,
+    "9.2": 50,
+    "1.1": 40,
+    "6.1": 30,
+    "12.3": 50
+   },
+   "exercises": {
+    "ex1": false,
+    "ex2": true,
+    "ex3": false
+   },
+   "likert": {
+    "vit1": 3,
+    "vit2": 3,
+    "vit3": 2,
+    "lrn1": 3,
+    "lrn2": 4,
+    "lrn3": 3,
+    "clr1": 3,
+    "clr2": 3,
+    "fair1": 3,
+    "fair2": 3,
+    "fair3": 4
+   },
+   "hoursSaved": 2,
+   "hoursVerifying": 0.5,
+   "timeShiftPct": 1,
+   "learnedFrom": "colleague"
+  },
+  {
+   "group": "basic",
+   "location": "hoa_xuan",
+   "round": 12,
+   "seUse": {
+    "4.13": 70,
+    "5.1": 50,
+    "6.4": 60,
+    "8.1": 60,
     "7.1": 70,
     "4.11": 70,
     "9.2": 50,
-    "1.1": 50,
-    "6.1": 70,
-    "12.3": 60
-   },
-   "seVerify": {
-    "4.13": 40,
-    "5.1": 50,
-    "6.4": 40,
-    "8.1": 50,
-    "7.1": 60,
-    "4.11": 60,
-    "9.2": 60,
-    "1.1": 60,
-    "6.1": 70,
-    "12.3": 60
-   },
-   "exercises": {
-    "ex1": true,
-    "ex2": true,
-    "ex3": true
-   },
-   "likert": {
-    "vit1": 4,
-    "vit2": 3,
-    "vit3": 2,
-    "lrn1": 4,
-    "lrn2": 4,
-    "lrn3": 4,
-    "clr1": 3,
-    "clr2": 2,
-    "fair1": 3,
-    "fair2": 2,
-    "fair3": 2
-   },
-   "hoursSaved": 7.5,
-   "hoursVerifying": 2.5,
-   "timeShiftPct": 11,
-   "learnedFromPeer": true
-  },
-  {
-   "group": "self_taught",
-   "location": "site_far",
-   "round": 12,
-   "seUse": {
-    "4.13": 80,
-    "5.1": 60,
-    "6.4": 90,
-    "8.1": 60,
-    "7.1": 80,
-    "4.11": 60,
-    "9.2": 70,
-    "1.1": 80,
-    "6.1": 70,
-    "12.3": 80
-   },
-   "seVerify": {
-    "4.13": 80,
-    "5.1": 60,
-    "6.4": 80,
-    "8.1": 70,
-    "7.1": 60,
-    "4.11": 60,
-    "9.2": 60,
-    "1.1": 80,
-    "6.1": 70,
-    "12.3": 60
-   },
-   "exercises": {
-    "ex1": false,
-    "ex2": false,
-    "ex3": false
-   },
-   "likert": {
-    "vit1": 3,
-    "vit2": 3,
-    "vit3": 3,
-    "lrn1": 3,
-    "lrn2": 4,
-    "lrn3": 3,
-    "clr1": 2,
-    "clr2": 2,
-    "fair1": 2,
-    "fair2": 3,
-    "fair3": 4
-   },
-   "hoursSaved": 10.5,
-   "hoursVerifying": 4.5,
-   "timeShiftPct": 17,
-   "learnedFromPeer": false
-  },
-  {
-   "group": "non_user",
-   "location": "site_far",
-   "round": 12,
-   "seUse": {
-    "4.13": 50,
-    "5.1": 50,
-    "6.4": 60,
-    "8.1": 50,
-    "7.1": 60,
-    "4.11": 40,
-    "9.2": 50,
-    "1.1": 40,
-    "6.1": 60,
-    "12.3": 50
-   },
-   "seVerify": {
-    "4.13": 60,
-    "5.1": 30,
-    "6.4": 50,
-    "8.1": 50,
-    "7.1": 40,
-    "4.11": 50,
-    "9.2": 50,
-    "1.1": 40,
-    "6.1": 40,
-    "12.3": 40
-   },
-   "exercises": {
-    "ex1": true,
-    "ex2": false,
-    "ex3": true
-   },
-   "likert": {
-    "vit1": 3,
-    "vit2": 3,
-    "vit3": 3,
-    "lrn1": 4,
-    "lrn2": 4,
-    "lrn3": 4,
-    "clr1": 2,
-    "clr2": 3,
-    "fair1": 3,
-    "fair2": 2,
-    "fair3": 2
-   },
-   "hoursSaved": 4.5,
-   "hoursVerifying": 2,
-   "timeShiftPct": 4,
-   "learnedFromPeer": false
-  },
-  {
-   "group": "basic",
-   "location": "site_far",
-   "round": 12,
-   "seUse": {
-    "4.13": 70,
-    "5.1": 70,
-    "6.4": 60,
-    "8.1": 50,
-    "7.1": 80,
-    "4.11": 70,
-    "9.2": 50,
-    "1.1": 80,
-    "6.1": 60,
-    "12.3": 60
-   },
-   "seVerify": {
-    "4.13": 70,
-    "5.1": 50,
-    "6.4": 70,
-    "8.1": 50,
-    "7.1": 50,
-    "4.11": 50,
-    "9.2": 60,
-    "1.1": 40,
-    "6.1": 50,
-    "12.3": 50
-   },
-   "exercises": {
-    "ex1": false,
-    "ex2": true,
-    "ex3": true
-   },
-   "likert": {
-    "vit1": 3,
-    "vit2": 4,
-    "vit3": 2,
-    "lrn1": 3,
-    "lrn2": 3,
-    "lrn3": 4,
-    "clr1": 3,
-    "clr2": 2,
-    "fair1": 4,
-    "fair2": 4,
-    "fair3": 4
-   },
-   "hoursSaved": 8.5,
-   "hoursVerifying": 3.5,
-   "timeShiftPct": 15,
-   "learnedFromPeer": true
-  },
-  {
-   "group": "non_user",
-   "location": "site_far",
-   "round": 12,
-   "seUse": {
-    "4.13": 40,
-    "5.1": 50,
-    "6.4": 40,
-    "8.1": 60,
-    "7.1": 40,
-    "4.11": 60,
-    "9.2": 50,
-    "1.1": 60,
-    "6.1": 40,
-    "12.3": 60
-   },
-   "seVerify": {
-    "4.13": 40,
-    "5.1": 50,
-    "6.4": 30,
-    "8.1": 50,
-    "7.1": 40,
-    "4.11": 40,
-    "9.2": 50,
-    "1.1": 40,
-    "6.1": 50,
-    "12.3": 50
-   },
-   "exercises": {
-    "ex1": true,
-    "ex2": false,
-    "ex3": true
-   },
-   "likert": {
-    "vit1": 3,
-    "vit2": 3,
-    "vit3": 3,
-    "lrn1": 3,
-    "lrn2": 4,
-    "lrn3": 3,
-    "clr1": 3,
-    "clr2": 2,
-    "fair1": 3,
-    "fair2": 3,
-    "fair3": 3
-   },
-   "hoursSaved": 4,
-   "hoursVerifying": 1.5,
-   "timeShiftPct": 3,
-   "learnedFromPeer": false
-  },
-  {
-   "group": "basic",
-   "location": "site_far",
-   "round": 12,
-   "seUse": {
-    "4.13": 60,
-    "5.1": 50,
-    "6.4": 60,
-    "8.1": 50,
-    "7.1": 60,
-    "4.11": 70,
-    "9.2": 50,
-    "1.1": 50,
-    "6.1": 60,
-    "12.3": 80
-   },
-   "seVerify": {
-    "4.13": 50,
-    "5.1": 50,
-    "6.4": 60,
-    "8.1": 60,
-    "7.1": 50,
-    "4.11": 50,
-    "9.2": 60,
-    "1.1": 50,
-    "6.1": 50,
-    "12.3": 60
-   },
-   "exercises": {
-    "ex1": true,
-    "ex2": true,
-    "ex3": false
-   },
-   "likert": {
-    "vit1": 3,
-    "vit2": 4,
-    "vit3": 2,
-    "lrn1": 4,
-    "lrn2": 3,
-    "lrn3": 3,
-    "clr1": 3,
-    "clr2": 3,
-    "fair1": 3,
-    "fair2": 3,
-    "fair3": 2
-   },
-   "hoursSaved": 6.5,
-   "hoursVerifying": 2.5,
-   "timeShiftPct": 14,
-   "learnedFromPeer": true
-  },
-  {
-   "group": "self_taught",
-   "location": "site_far",
-   "round": 12,
-   "seUse": {
-    "4.13": 80,
-    "5.1": 70,
-    "6.4": 80,
-    "8.1": 90,
-    "7.1": 80,
-    "4.11": 70,
-    "9.2": 60,
-    "1.1": 60,
-    "6.1": 70,
-    "12.3": 60
-   },
-   "seVerify": {
-    "4.13": 80,
-    "5.1": 70,
-    "6.4": 70,
-    "8.1": 70,
-    "7.1": 60,
-    "4.11": 70,
-    "9.2": 80,
     "1.1": 70,
     "6.1": 60,
-    "12.3": 80
+    "12.3": 50
+   },
+   "seVerify": {
+    "4.13": 50,
+    "5.1": 60,
+    "6.4": 60,
+    "8.1": 60,
+    "7.1": 40,
+    "4.11": 40,
+    "9.2": 60,
+    "1.1": 50,
+    "6.1": 60,
+    "12.3": 50
    },
    "exercises": {
-    "ex1": false,
+    "ex1": true,
     "ex2": true,
-    "ex3": false
+    "ex3": true
    },
    "likert": {
     "vit1": 3,
-    "vit2": 4,
-    "vit3": 4,
-    "lrn1": 3,
+    "vit2": 3,
+    "vit3": 2,
+    "lrn1": 4,
     "lrn2": 3,
     "lrn3": 4,
     "clr1": 4,
     "clr2": 3,
-    "fair1": 4,
+    "fair1": 3,
     "fair2": 3,
-    "fair3": 3
+    "fair3": 4
    },
-   "hoursSaved": 10.5,
-   "hoursVerifying": 4,
-   "timeShiftPct": 12,
-   "learnedFromPeer": false
+   "hoursSaved": 7,
+   "hoursVerifying": 3,
+   "timeShiftPct": 14,
+   "learnedFrom": "colleague"
   }
  ],
  "records": {

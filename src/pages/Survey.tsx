@@ -29,7 +29,7 @@ export default function Survey() {
   const [hoursSaved, setHoursSaved] = useState('');
   const [hoursVerifying, setHoursVerifying] = useState('');
   const [timeShift, setTimeShift] = useState('');
-  const [peer, setPeer] = useState<'' | 'yes' | 'no'>('');
+  const [peer, setPeer] = useState<'' | 'colleague' | 'trainer'>('');
   const [error, setError] = useState('');
   const headingRef = useRef<HTMLHeadingElement>(null);
 
@@ -44,7 +44,7 @@ export default function Survey() {
 
   const submitStart = (e: FormEvent) => {
     e.preventDefault();
-    if (!group || !location || round === '') return setError('Vui lòng chọn đủ nhóm người dùng, nơi làm việc và đợt đo.');
+    if (!group || !location || round === '') return setError('Vui lòng chọn đủ nhóm người dùng, dự án và đợt đo.');
     go('se');
   };
 
@@ -94,7 +94,7 @@ export default function Survey() {
       hoursSaved: hs,
       hoursVerifying: hv,
       timeShiftPct: ts,
-      learnedFromPeer: peer === 'yes',
+      learnedFrom: peer as 'colleague' | 'trainer',
     });
     go('thanks');
   };
@@ -139,8 +139,15 @@ export default function Survey() {
         <form onSubmit={submitStart} noValidate>
           <ChoiceGroup legend="Bạn thuộc nhóm người dùng AI nào?" name="group" value={group} onChange={(v) => setGroup(v as UserGroup)}
             options={USER_GROUPS.map((g) => ({ value: g.id, label: g.label }))} />
-          <ChoiceGroup legend="Nơi làm việc chính của bạn" name="location" value={location} onChange={(v) => setLocation(v as Location)}
-            options={LOCATIONS.map((l) => ({ value: l.id, label: l.label }))} />
+          <div className="field">
+            <label htmlFor="location">Dự án bạn đang làm việc</label>
+            <select id="location" value={location} onChange={(e) => setLocation(e.target.value as Location)}>
+              <option value="">Chọn dự án</option>
+              {LOCATIONS.map((l) => (
+                <option key={l.id} value={l.id}>{l.label}</option>
+              ))}
+            </select>
+          </div>
           <ChoiceGroup legend="Đợt đo" name="round" value={round === '' ? '' : String(round)} onChange={(v) => setRound(Number(v) as Round)}
             options={ROUNDS.map((r) => ({ value: String(r.id), label: r.label }))} />
           {errorBox}
@@ -184,12 +191,33 @@ export default function Survey() {
       <div className="page narrow">
         {progress}
         <h1 ref={headingRef} tabIndex={-1}>Bài kiểm tra kết quả AI</h1>
-        <p>Mỗi đoạn dưới đây do AI soạn và có đúng một lỗi. Chọn dòng có lỗi. Đáp án hiện ra sau khi bạn nộp bài.</p>
+        <p>Mỗi bài có <strong>dữ liệu gốc</strong> (số đo, kết quả thí nghiệm) và <strong>bản AI soạn</strong> từ dữ liệu đó. Bản AI soạn có đúng một dòng sai so với dữ liệu gốc. Hãy đối chiếu và chọn dòng sai. Đáp án hiện ra sau khi bạn nộp bài. Số liệu là ví dụ minh họa.</p>
         <form onSubmit={submitEx} noValidate>
           {EXERCISES.map((x) => (
             <fieldset className="exercise" key={x.id} disabled={exSubmitted}>
               <legend>{x.title}</legend>
-              <p>{x.intro}</p>
+              <div className="source-doc">
+                <p className="doc-label">Dữ liệu gốc: {x.source.title}</p>
+                <table className="source-table">
+                  <caption className="sr-only">{x.source.title}</caption>
+                  <thead>
+                    <tr>
+                      {x.source.columns.map((c) => (
+                        <th key={c} scope="col">{c}</th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {x.source.rows.map((row, ri) => (
+                      <tr key={ri}>
+                        {row.map((cellText, ci) => (ci === 0 ? <th key={ci} scope="row">{cellText}</th> : <td key={ci}>{cellText}</td>))}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+                {x.source.note && <p className="doc-note">{x.source.note}</p>}
+              </div>
+              <p className="doc-label">Bản AI soạn. {x.intro}</p>
               <div className="doc-snippet">
                 {x.lines.map((line, i) => {
                   const isAnswer = exSubmitted && i === x.answer;
@@ -256,8 +284,9 @@ export default function Survey() {
             </label>
             <input id="ts" type="number" inputMode="numeric" min={0} max={100} step={1} value={timeShift} onChange={(e) => setTimeShift(e.target.value)} />
           </div>
-          <ChoiceGroup legend="Bạn học cách dùng AI chủ yếu từ đồng nghiệp hoặc champion?" name="peer" value={peer}
-            onChange={(v) => setPeer(v as 'yes' | 'no')} options={[{ value: 'yes', label: 'Có' }, { value: 'no', label: 'Không' }]} />
+          <ChoiceGroup legend="Bạn học cách dùng AI chủ yếu từ đồng nghiệp hay từ trainer?" name="peer" value={peer}
+            onChange={(v) => setPeer(v as 'colleague' | 'trainer')}
+            options={[{ value: 'colleague', label: 'Đồng nghiệp' }, { value: 'trainer', label: 'Trainer' }]} />
           {errorBox}
           <NavButtons onBack={() => go('likert')} nextLabel="Gửi khảo sát" />
         </form>

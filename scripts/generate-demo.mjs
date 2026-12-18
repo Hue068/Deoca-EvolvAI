@@ -1,4 +1,4 @@
-// Generates src/data/demo.json: ~120 FICTIONAL survey responses plus
+// Generates src/data/demo.json: ~200 FICTIONAL survey responses plus
 // organisation-level demo records. Deterministic (seeded) so re-runs match.
 // Illustrative only. Not Deo Ca data.
 import { writeFileSync } from 'node:fs';
@@ -21,12 +21,28 @@ const LIKERT = {
 };
 const REVERSE = new Set(['vit3']);
 
-// Responses per round and location. The remote site is deliberately low.
-const PLAN = {
-  0: { office: 20, site_near: 12, site_far: 6 },
-  6: { office: 21, site_near: 13, site_far: 6 },
-  12: { office: 22, site_near: 13, site_far: 7 },
+// Responses per round and project. Remote projects (mountain/border) are
+// deliberately low so diagnostic rule 3 has something to show.
+const PROJECTS = {
+  hcm_tl_mt: { remote: false, base: 8 },
+  hcm_lt: { remote: false, base: 8 },
+  dd_tl: { remote: true, base: 3 },
+  hn_cl: { remote: true, base: 2 },
+  qn_pk: { remote: true, base: 3 },
+  dai_ngai: { remote: false, base: 7 },
+  hoang_lien: { remote: true, base: 2 },
+  vinh_tt: { remote: true, base: 3 },
+  thanh_hoa: { remote: false, base: 7 },
+  hcm_tdm_ct: { remote: false, base: 8 },
+  mt_ct: { remote: false, base: 7 },
+  hoa_xuan: { remote: false, base: 6 },
 };
+const PLAN = Object.fromEntries(
+  [0, 6, 12].map((round, i) => [
+    round,
+    Object.fromEntries(Object.entries(PROJECTS).map(([id, p]) => [id, p.base + (p.remote ? 0 : i === 2 ? 1 : 0)])),
+  ]),
+);
 const GROUP_CYCLE = ['non_user', 'basic', 'self_taught', 'non_user', 'basic', 'non_user', 'basic', 'self_taught'];
 const step = { 0: 0, 6: 1, 12: 2 };
 
@@ -42,7 +58,7 @@ const P = {
   clarity: { non_user: [2.3, 0.2, 0.5], basic: [2.6, 0.3, 0.7], self_taught: [2.8, 0.3, 0.7] },
   fairness: { non_user: [2.9, 0.1, 0.3], basic: [3.0, 0.2, 0.4], self_taught: [3.2, 0.2, 0.4] },
   saved: { non_user: [0.5, 1.5, 2.5], basic: [2, 4, 5.5], self_taught: [4, 6, 7] },
-  peer: { non_user: [0.1, 0.5, 0.55], basic: [0.15, 0.45, 0.5], self_taught: [0.1, 0.3, 0.35] },
+  peer: { non_user: [0.4, 0.15, 0.2], basic: [0.45, 0.1, 0.15], self_taught: [0.6, 0.05, 0.1] }, // P(colleague), else trainer
 };
 const at = (arr, round) => {
   const s = step[round];
@@ -55,7 +71,7 @@ for (const round of [0, 6, 12]) {
   for (const [location, count] of Object.entries(PLAN[round])) {
     for (let i = 0; i < count; i++) {
       const group = GROUP_CYCLE[k++ % GROUP_CYCLE.length];
-      const siteFar = location === 'site_far';
+      const siteFar = PROJECTS[location].remote;
       const seUse = {};
       const seVerify = {};
       for (const id of SURVEY_TASK_IDS) {
@@ -87,7 +103,7 @@ for (const round of [0, 6, 12]) {
         hoursSaved: saved,
         hoursVerifying: verifying,
         timeShiftPct,
-        learnedFromPeer: rand() < at(P.peer[group], round),
+        learnedFrom: rand() < at(P.peer[group], round) ? 'colleague' : 'trainer',
       });
     }
   }

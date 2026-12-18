@@ -1,6 +1,6 @@
 import { HEADCOUNT_BY_LOCATION } from '../data/config';
 import { RULES, THRESHOLDS, type DiagnosticRule } from '../data/rules';
-import type { Round, SurveyResponse } from '../data/types';
+import { LOCATIONS, type Round, type SurveyResponse } from '../data/types';
 import { surveyMetric } from './metrics';
 import { selectResponses, type Filter } from './privacy';
 
@@ -79,20 +79,23 @@ export function evaluateRules(responses: SurveyResponse[], f: Filter): RuleResul
     if (round < THRESHOLDS.remoteRuleFromRound) {
       results.push({ rule, state: 'insufficient', evidence: 'Quy tắc này áp dụng từ đợt đo sau 3 tháng (tháng 6 trở đi).' });
     } else {
-      const count = (loc: 'office' | 'site_far') =>
-        selectResponses(responses, { round, group: 'all', location: loc }).length;
-      const officeN = count('office');
-      const officeRate = officeN / HEADCOUNT_BY_LOCATION.office;
-      const farN = count('site_far');
-      const farRate = farN / HEADCOUNT_BY_LOCATION.site_far;
-      const triggered = farRate < officeRate;
-      // Only the comparison is shown; the far-site rate itself obeys the size rule.
-      const officeText = officeN >= 5 ? `${fmt(100 * officeRate)}%` : 'chưa đủ 5 phản hồi để hiển thị tỷ lệ';
-      const farText = farN >= 5 ? `${fmt(100 * farRate)}%` : 'chưa đủ 5 phản hồi để hiển thị tỷ lệ';
+      const rate = (remote: boolean) => {
+        const locs = LOCATIONS.filter((l) => l.remote === remote);
+        const n = selectResponses(responses, { round, group: 'all', location: 'all' }).filter((r) =>
+          locs.some((l) => l.id === r.location),
+        ).length;
+        const headcount = locs.reduce((s, l) => s + HEADCOUNT_BY_LOCATION[l.id], 0);
+        return { n, rate: n / headcount };
+      };
+      const others = rate(false);
+      const far = rate(true);
+      const triggered = far.rate < others.rate;
+      // Only the comparison is shown; each rate itself obeys the size rule.
+      const text = (x: { n: number; rate: number }) => (x.n >= 5 ? `${fmt(100 * x.rate)}%` : 'chưa đủ 5 phản hồi để hiển thị tỷ lệ');
       results.push({
         rule,
         state: triggered ? 'triggered' : 'not_triggered',
-        evidence: `Tỷ lệ tham gia đợt tháng ${round}: văn phòng ${officeText}, công trường xa ${farText}.`,
+        evidence: `Tỷ lệ tham gia đợt tháng ${round}: các dự án vùng xa ${text(far)}, các dự án còn lại ${text(others)}.`,
       });
     }
   }

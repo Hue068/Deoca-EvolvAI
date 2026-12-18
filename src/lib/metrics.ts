@@ -34,8 +34,10 @@ function computeSurvey(rs: SurveyResponse[], key: MetricKey): number | null {
       const all = rs.flatMap((r) => Object.values(r.exercises));
       return all.length ? (100 * all.filter(Boolean).length) / all.length : null;
     }
-    case 'learnedFromPeer':
-      return rs.length ? (100 * rs.filter((r) => r.learnedFromPeer).length) / rs.length : null;
+    case 'learnedFromColleague':
+      return rs.length ? (100 * rs.filter((r) => r.learnedFrom === 'colleague').length) / rs.length : null;
+    case 'learnedFromTrainer':
+      return rs.length ? (100 * rs.filter((r) => r.learnedFrom === 'trainer').length) / rs.length : null;
     case 'vitality':
     case 'learning':
     case 'clarity':

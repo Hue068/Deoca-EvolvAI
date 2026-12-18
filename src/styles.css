@@ -194,3 +194,13 @@ fieldset:disabled .snippet-line { cursor: default; }
   .logo-stage { padding: 32px 0; }
 }
 main:focus { outline: none; }
+
+/* Exercise source document */
+.source-doc { border: 1px solid var(--border); background: var(--tint); border-radius: 6px; padding: 0.5rem 0.75rem; margin-bottom: 0.75rem; }
+.doc-label { font-weight: 700; margin: 0.25rem 0 0.4rem; }
+.source-table { width: 100%; border-collapse: collapse; background: var(--white); font-size: 0.92rem; }
+.source-table th, .source-table td { border: 1px solid var(--border); padding: 0.35rem 0.5rem; text-align: left; }
+.source-table thead th { color: var(--navy); }
+.source-table tbody th { font-weight: 500; }
+.doc-note { margin: 0.4rem 0 0; font-size: 0.9rem; }
+.data-table tfoot th, .data-table tfoot td { background: var(--tint); font-weight: 600; }

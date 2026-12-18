@@ -1,7 +1,20 @@
 // Shared types for the prototype.
 
 export type UserGroup = 'non_user' | 'basic' | 'self_taught';
-export type Location = 'office' | 'site_near' | 'site_far';
+/** Project (work location) ids. Labels and the "remote" flag are in LOCATIONS. */
+export type Location =
+  | 'hcm_tl_mt'
+  | 'hcm_lt'
+  | 'dd_tl'
+  | 'hn_cl'
+  | 'qn_pk'
+  | 'dai_ngai'
+  | 'hoang_lien'
+  | 'vinh_tt'
+  | 'thanh_hoa'
+  | 'hcm_tdm_ct'
+  | 'mt_ct'
+  | 'hoa_xuan';
 export type Round = 0 | 6 | 12;
 
 export const USER_GROUPS: { id: UserGroup; label: string }[] = [
@@ -10,10 +23,24 @@ export const USER_GROUPS: { id: UserGroup; label: string }[] = [
   { id: 'self_taught', label: 'Self-taught user (tự học, dùng thường xuyên)' },
 ];
 
-export const LOCATIONS: { id: Location; label: string }[] = [
-  { id: 'office', label: 'Văn phòng' },
-  { id: 'site_near', label: 'Công trường gần' },
-  { id: 'site_far', label: 'Công trường xa' },
+/**
+ * Work locations = the 12 projects.
+ * `remote` is an ASSUMPTION of the prototype (mountain or border projects far from
+ * head office), used only by diagnostic rule 3. Edit it here.
+ */
+export const LOCATIONS: { id: Location; label: string; remote: boolean }[] = [
+  { id: 'hcm_tl_mt', label: 'Cao tốc TP.HCM – Trung Lương – Mỹ Thuận', remote: false },
+  { id: 'hcm_lt', label: 'Cao tốc TP.HCM – Long Thành', remote: false },
+  { id: 'dd_tl', label: 'Cao tốc Đồng Đăng – Trà Lĩnh', remote: true },
+  { id: 'hn_cl', label: 'Cao tốc Hữu Nghị – Chi Lăng', remote: true },
+  { id: 'qn_pk', label: 'Cao tốc Quy Nhơn – Pleiku', remote: true },
+  { id: 'dai_ngai', label: 'Cầu Đại Ngãi 1', remote: false },
+  { id: 'hoang_lien', label: 'Hầm Hoàng Liên', remote: true },
+  { id: 'vinh_tt', label: 'Cao tốc Vinh – Thanh Thủy', remote: true },
+  { id: 'thanh_hoa', label: 'Đường bộ ven biển Thanh Hóa, dự án thành phần 1 (Hoằng Thanh – Sầm Sơn)', remote: false },
+  { id: 'hcm_tdm_ct', label: 'Cao tốc TP.HCM – Thủ Dầu Một – Chơn Thành', remote: false },
+  { id: 'mt_ct', label: 'Cao tốc Mỹ Thuận – Cần Thơ', remote: false },
+  { id: 'hoa_xuan', label: 'Cụm nút giao thông cầu Hòa Xuân, TP. Đà Nẵng', remote: false },
 ];
 
 export const ROUNDS: { id: Round; label: string }[] = [
@@ -44,8 +71,8 @@ export interface SurveyResponse {
   hoursVerifying: number;
   /** Self-reported % of working time shifted from Category A to Category C work. */
   timeShiftPct: number;
-  /** Learned AI use mainly from a colleague or champion. */
-  learnedFromPeer: boolean;
+  /** Learned AI use mainly from a colleague or from a trainer. */
+  learnedFrom: 'colleague' | 'trainer';
 }
 
 /** Organisation-level records (not survey). Demo values only. */

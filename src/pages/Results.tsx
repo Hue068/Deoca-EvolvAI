@@ -39,7 +39,7 @@ export default function Results() {
       {mode === 'demo' && (
         <div className="demo-banner" role="status">
           <strong>Dữ liệu minh họa, không phải dữ liệu của Deo Ca</strong>
-          <span> · 120 phản hồi giả lập để thử dashboard.</span>
+          <span> · {DEMO.responses.length} phản hồi giả lập để thử dashboard.</span>
         </div>
       )}
       <div className="results-head">
@@ -56,7 +56,7 @@ export default function Results() {
 
       <p className="muted">
         Đang dùng {responses.length} phản hồi. Mọi số liệu dưới {MIN_REPORTING_SIZE} phản hồi đều bị ẩn. Thay đổi so với
-        baseline được tính trên cùng nhóm và nơi làm việc.
+        baseline được tính trên cùng nhóm và dự án.
       </p>
 
       <form className="filters" onSubmit={(e) => e.preventDefault()} aria-label="Bộ lọc">
@@ -78,9 +78,9 @@ export default function Results() {
           </select>
         </div>
         <div className="field">
-          <label htmlFor="f-loc">Nơi làm việc</label>
+          <label htmlFor="f-loc">Dự án</label>
           <select id="f-loc" value={filter.location} onChange={(e) => setFilter({ ...filter, location: e.target.value as Filter['location'] })}>
-            <option value="all">Tất cả nơi làm việc</option>
+            <option value="all">Tất cả dự án</option>
             {LOCATIONS.map((l) => (
               <option key={l.id} value={l.id}>{l.label}</option>
             ))}
@@ -115,8 +115,8 @@ export default function Results() {
       <section aria-labelledby="gap-title" className="panel">
         <h2 id="gap-title">Confidence vs verification gap</h2>
         <p className="muted">
-          Mức tự tin kiểm tra kết quả AI (0–100) đặt cạnh tỷ lệ làm đúng bài kiểm tra (%), {ROUND_SHORT[round]}, nơi làm
-          việc: {filter.location === 'all' ? 'tất cả' : LOCATIONS.find((l) => l.id === filter.location)?.label}. Chênh lệch từ{' '}
+          Mức tự tin kiểm tra kết quả AI (0–100) đặt cạnh tỷ lệ làm đúng bài kiểm tra (%), {ROUND_SHORT[round]}, dự án:{' '}
+          {filter.location === 'all' ? 'tất cả' : LOCATIONS.find((l) => l.id === filter.location)?.label}. Chênh lệch từ{' '}
           {GAP_ATTENTION} điểm được đánh dấu là rủi ro tự tin quá mức (ngưỡng giả định).
         </p>
         <PairedBars
@@ -132,8 +132,8 @@ export default function Results() {
       </section>
 
       <section aria-labelledby="part-title" className="panel">
-        <h2 id="part-title">Tỷ lệ tham gia theo nơi làm việc, {ROUND_SHORT[round]}</h2>
-        <p className="muted">Số phản hồi chia cho số kỹ sư thuộc diện khảo sát (số kỹ sư là số giả định, sửa trong src/data/config.ts). Thứ tự cố định, không xếp hạng.</p>
+        <h2 id="part-title">Tỷ lệ tham gia theo dự án, {ROUND_SHORT[round]}</h2>
+        <p className="muted">Số phản hồi chia cho số kỹ sư thuộc diện khảo sát của từng dự án. Thứ tự cố định, không xếp hạng.</p>
         <Participation responses={responses} round={round} />
       </section>
 
@@ -199,39 +199,61 @@ function RuleList({ results, compact }: { results: RuleResult[]; compact?: boole
 
 function Participation({ responses, round }: { responses: SurveyResponse[]; round: Round }) {
   const rows = participationByLocation(responses, round, LOCATIONS.map((l) => l.id));
-  const office = rows.find((r) => r.location === 'office');
+  const groupRate = (remote: boolean) => {
+    const locs = LOCATIONS.filter((l) => l.remote === remote).map((l) => l.id);
+    const sel = rows.filter((r) => locs.includes(r.location));
+    const n = sel.reduce((a, r) => a + r.n, 0);
+    const hc = sel.reduce((a, r) => a + r.headcount, 0);
+    return n >= MIN_REPORTING_SIZE ? (100 * n) / hc : null;
+  };
+  const othersRate = groupRate(false);
+  const farRate = groupRate(true);
+  const rateCell = (rate: number | null, low: boolean) =>
+    rate === null ? (
+      <span className="muted">{HIDDEN_TEXT}</span>
+    ) : (
+      <span className="bar-cell">
+        <span className={`hbar ${low ? 'red' : 'navy'}`} style={{ width: `${Math.min(100, rate) * 2}px` }} />
+        <span>{formatValue(rate, 0, '%')}</span>
+      </span>
+    );
+  const farLow = othersRate !== null && (farRate === null || farRate < othersRate);
   return (
-    <table className="data-table">
-      <thead>
-        <tr>
-          <th scope="col">Nơi làm việc</th>
-          <th scope="col">Tỷ lệ tham gia</th>
-          <th scope="col">Ghi chú</th>
-        </tr>
-      </thead>
-      <tbody>
-        {rows.map((r) => {
-          const label = LOCATIONS.find((l) => l.id === r.location)!.label;
-          const low = r.location === 'site_far' && office?.rate != null && (r.rate === null || r.rate < office.rate);
-          return (
-            <tr key={r.location}>
-              <th scope="row">{label}</th>
-              <td>
-                {r.rate === null ? (
-                  <span className="muted">{HIDDEN_TEXT}</span>
-                ) : (
-                  <span className="bar-cell">
-                    <span className={`hbar ${low ? 'red' : 'navy'}`} style={{ width: `${Math.min(100, r.rate)}%` }} />
-                    <span>{formatValue(r.rate, 0, '%')}</span>
-                  </span>
-                )}
-              </td>
-              <td>{low ? <span className="attention-text">⚠ Thấp hơn văn phòng (xem quy tắc 3)</span> : ''}</td>
-            </tr>
-          );
-        })}
-      </tbody>
-    </table>
+    <div className="table-wrap">
+      <table className="data-table">
+        <thead>
+          <tr>
+            <th scope="col">Dự án</th>
+            <th scope="col">Tỷ lệ tham gia</th>
+            <th scope="col">Ghi chú</th>
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map((r) => {
+            const loc = LOCATIONS.find((l) => l.id === r.location)!;
+            return (
+              <tr key={r.location}>
+                <th scope="row">{loc.label}</th>
+                <td>{rateCell(r.rate, false)}</td>
+                <td>{loc.remote ? 'Vùng xa' : ''}</td>
+              </tr>
+            );
+          })}
+        </tbody>
+        <tfoot>
+          <tr>
+            <th scope="row">Nhóm dự án vùng xa (gộp)</th>
+            <td>{rateCell(farRate, farLow)}</td>
+            <td>{farLow ? <span className="attention-text">⚠ Thấp hơn các dự án còn lại (xem quy tắc 3)</span> : ''}</td>
+          </tr>
+          <tr>
+            <th scope="row">Các dự án còn lại (gộp)</th>
+            <td>{rateCell(othersRate, false)}</td>
+            <td />
+          </tr>
+        </tfoot>
+      </table>
+    </div>
   );
 }
 
