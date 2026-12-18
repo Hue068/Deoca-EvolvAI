@@ -78,8 +78,8 @@ export const INDICATORS: Indicator[] = [
   {
     id: '1',
     construct: 'Self-efficacy',
-    nameVi: 'Mức tự tin khi dùng và kiểm tra AI, theo 3 nhóm người dùng',
-    nameEn: 'Confidence score in using and verifying AI, by the 3 user groups',
+    nameVi: 'Mức tự tin khi dùng và kiểm tra AI, theo 2 nhóm người dùng (chưa dùng / đã dùng AI)',
+    nameEn: 'Confidence score in using and verifying AI, by user group (2 groups: non-user, user)',
     pillars: ['P3'],
     amo: 'Ability',
     howMeasured: 'Scaled survey, before and after',

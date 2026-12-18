@@ -43,18 +43,19 @@ const PLAN = Object.fromEntries(
     Object.fromEntries(Object.entries(PROJECTS).map(([id, p]) => [id, p.base + (p.remote ? 0 : i === 2 ? 1 : 0)])),
   ]),
 );
+// Internal answer profiles used to make the fictional data plausible.
 const GROUP_CYCLE = ['non_user', 'basic', 'self_taught', 'non_user', 'basic', 'non_user', 'basic', 'self_taught'];
 const step = { 0: 0, 6: 1, 12: 2 };
 
 const P = {
   seUse: { non_user: [25, 15, 25], basic: [45, 10, 18], self_taught: [62, 5, 10] },
-  seVerify: { non_user: [20, 14, 24], basic: [35, 10, 18], self_taught: [58, 6, 12] },
-  pass: { non_user: [0.35, 0.1, 0.2], basic: [0.5, 0.1, 0.2], self_taught: [0.36, 0.06, 0.12] },
+  seVerify: { non_user: [20, 14, 24], basic: [48, 10, 16], self_taught: [58, 6, 12] },
+  pass: { non_user: [0.35, 0.1, 0.2], basic: [0.42, 0.06, 0.12], self_taught: [0.36, 0.06, 0.12] },
   // Non-users gain confidence but barely change behaviour (diagnostic rule 1).
   shift: { non_user: [0, 1, 2], basic: [0, 6, 12], self_taught: [0, 9, 15] },
   // Self-taught users change behaviour but vitality drops at month 12 (rule 2).
-  vitality: { non_user: [3.3, 0, 0.05], basic: [3.3, 0.1, 0.2], self_taught: [3.5, 0, -0.45] },
-  learning: { non_user: [3.1, 0.2, 0.4], basic: [3.2, 0.2, 0.4], self_taught: [3.6, 0.05, -0.1] },
+  vitality: { non_user: [3.3, 0, 0.05], basic: [3.3, 0.05, -0.3], self_taught: [3.5, 0, -0.45] },
+  learning: { non_user: [3.1, 0.2, 0.4], basic: [3.2, 0.1, -0.1], self_taught: [3.6, 0.05, -0.1] },
   clarity: { non_user: [2.3, 0.2, 0.5], basic: [2.6, 0.3, 0.7], self_taught: [2.8, 0.3, 0.7] },
   fairness: { non_user: [2.9, 0.1, 0.3], basic: [3.0, 0.2, 0.4], self_taught: [3.2, 0.2, 0.4] },
   saved: { non_user: [0.5, 1.5, 2.5], basic: [2, 4, 5.5], self_taught: [4, 6, 7] },
@@ -93,7 +94,8 @@ for (const round of [0, 6, 12]) {
       const verifying = Math.max(0, Math.round(saved * (0.3 + rand() * 0.2) * 2) / 2);
       const timeShiftPct = clamp(Math.round(at(P.shift[group], round) + noise(3)), 0, 60);
       responses.push({
-        group,
+        // Two groups in the survey; basic and self-taught profiles both answer "Đã dùng AI".
+        group: group === 'non_user' ? 'non_user' : 'user',
         location,
         round,
         seUse,

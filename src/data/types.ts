@@ -1,6 +1,6 @@
 // Shared types for the prototype.
 
-export type UserGroup = 'non_user' | 'basic' | 'self_taught';
+export type UserGroup = 'non_user' | 'user';
 /** Project (work location) ids. Labels and the "remote" flag are in LOCATIONS. */
 export type Location =
   | 'hcm_tl_mt'
@@ -18,9 +18,8 @@ export type Location =
 export type Round = 0 | 6 | 12;
 
 export const USER_GROUPS: { id: UserGroup; label: string }[] = [
-  { id: 'non_user', label: 'Non-user (chưa dùng AI)' },
-  { id: 'basic', label: 'Basic user (dùng cơ bản)' },
-  { id: 'self_taught', label: 'Self-taught user (tự học, dùng thường xuyên)' },
+  { id: 'non_user', label: 'Chưa dùng AI (Non-user)' },
+  { id: 'user', label: 'Đã dùng AI (User)' },
 ];
 
 /**
