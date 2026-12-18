@@ -204,8 +204,6 @@ main:focus { outline: none; }
 .source-table tbody th { font-weight: 500; }
 .doc-note { margin: 0.4rem 0 0; font-size: 0.9rem; }
 .data-table tfoot th, .data-table tfoot td { background: var(--tint); font-weight: 600; }
-.demo-badge { display: inline-block; background: var(--red); color: var(--white); font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; padding: 0.15rem 0.5rem; border-radius: 4px; margin-right: 0.5rem; vertical-align: middle; }
-h1 .demo-badge { font-size: 0.8rem; margin-left: 0.5rem; }
 .demo-banner.local { border-left-color: var(--navy); }
 .small { font-size: 0.85rem; }
 .about-table td, .about-table th { min-width: 0; }

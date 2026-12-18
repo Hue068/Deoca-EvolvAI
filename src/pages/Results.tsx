@@ -32,13 +32,7 @@ export default function Results() {
 
   return (
     <div className="page">
-      {mode === 'demo' ? (
-        <div className="demo-banner" role="status">
-          <span className="demo-badge">Illustrative</span>
-          <strong>Illustrative data, not Deo Ca data.</strong>
-          <span> {DEMO.responses.length} fictional responses to show how the dashboard works.</span>
-        </div>
-      ) : (
+      {mode === 'local' && (
         <div className="demo-banner local" role="status">
           <strong>Data on this device only.</strong>
           <span>
@@ -50,7 +44,7 @@ export default function Results() {
       )}
       <div className="results-head">
         <h1>
-          Aggregated results {mode === 'demo' && <span className="demo-badge">Illustrative</span>}
+          Aggregated results
         </h1>
         <div className="source-toggle" role="group" aria-label="Data source">
           <button type="button" className={`btn ${mode === 'demo' ? 'btn-primary' : 'btn-secondary'}`} aria-pressed={mode === 'demo'} onClick={() => setMode('demo')}>

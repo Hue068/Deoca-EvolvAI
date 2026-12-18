@@ -13,11 +13,6 @@ export default function About() {
   return (
     <div className="page">
       <h1>How we measure</h1>
-      <p className="lead">
-        Each indicator below is measured as described. The scales are <em>adapted from</em> Bandura (2006), Porath et al.
-        (2012) and a group-written questionnaire. This is a prototype: it uses illustrative data and no internal Deo Ca
-        data.
-      </p>
 
       <table className="data-table about-table">
         <caption className="sr-only">Indicators, how and when they are measured, and the source of each scale</caption>
@@ -111,18 +106,6 @@ export default function About() {
         ))}
       </details>
 
-      <h2>References</h2>
-      <ul className="refs">
-        <li>
-          Bandura, A 2006, &lsquo;Guide for constructing self-efficacy scales&rsquo;, in F Pajares &amp; T Urdan (eds),{' '}
-          <em>Self-efficacy beliefs of adolescents</em>, Information Age Publishing, Greenwich, CT, pp. 307–337.
-        </li>
-        <li>
-          Porath, C, Spreitzer, G, Gibson, C &amp; Garnett, FG 2012, &lsquo;Thriving at work: toward its measurement,
-          construct validation, and theoretical refinement&rsquo;, <em>Journal of Organizational Behavior</em>, vol. 33,
-          no. 2, pp. 250–275.
-        </li>
-      </ul>
     </div>
   );
 }
