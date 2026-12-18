@@ -88,9 +88,9 @@ export function recordSeries(records: OrgRecords, key: MetricKey): { labels: str
     case 'paymentDays':
       return { labels: q, values: records.paymentDossierDays };
     case 'attrition':
-      return { labels: ['Baseline', 'Tháng 12'], values: [records.attritionPct.baseline, records.attritionPct.month12] };
+      return { labels: ['Baseline', 'Month 12'], values: [records.attritionPct.baseline, records.attritionPct.month12] };
     case 'transfers':
-      return { labels: ['Baseline', 'Tháng 12'], values: [records.internalTransfers.baseline, records.internalTransfers.month12] };
+      return { labels: ['Baseline', 'Month 12'], values: [records.internalTransfers.baseline, records.internalTransfers.month12] };
     default:
       return null;
   }
@@ -116,5 +116,5 @@ export function participationByLocation(responses: SurveyResponse[], round: Roun
 
 export function formatValue(v: number | null, digits: number, unit = ''): string {
   if (v === null || Number.isNaN(v)) return '–';
-  return `${v.toLocaleString('vi-VN', { minimumFractionDigits: digits, maximumFractionDigits: digits })}${unit}`;
+  return `${v.toLocaleString('en-US', { minimumFractionDigits: digits, maximumFractionDigits: digits })}${unit}`;
 }

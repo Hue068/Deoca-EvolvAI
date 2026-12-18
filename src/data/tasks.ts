@@ -24,9 +24,9 @@ export interface TaskArea {
 }
 
 export const CATEGORY_LABELS: Record<Category, string> = {
-  A: 'Category A: AI làm phần lớn, kỹ sư kiểm tra và ký',
-  B: 'Category B: AI gợi ý phương án, kỹ sư quyết định',
-  C: 'Category C: chỉ kỹ sư làm được',
+  A: 'Category A: AI does most of the work, the engineer checks and signs',
+  B: 'Category B: AI suggests options, the engineer decides',
+  C: 'Category C: only the engineer can do it',
   'A+C': 'Mixed (A + C)',
   'B+C': 'Mixed (B + C)',
 };
@@ -204,17 +204,3 @@ export const SURVEY_TASKS: Task[] = SURVEY_TASK_IDS.map((id) => {
   if (!found) throw new Error(`SURVEY_TASK_IDS: unknown task ${id}`);
   return found;
 });
-
-/** Vietnamese short labels for the survey (the source table is in English). */
-export const TASK_LABELS_VI: Record<string, string> = {
-  '4.13': 'Lập báo cáo ngày, tuần, tháng',
-  '5.1': 'Đối chiếu các bản vẽ với nhau để tìm sai lệch kích thước, cao độ, khối lượng',
-  '6.4': 'Lập hồ sơ nghiệm thu (phiếu yêu cầu, biên bản, kết quả thí nghiệm)',
-  '8.1': 'Lập bảng khối lượng nghiệm thu và đối chiếu với dự toán, hợp đồng',
-  '7.1': 'Tổng hợp số liệu đo đạc và tính khối lượng đào đắp',
-  '4.11': 'So sánh tiến độ thực tế với kế hoạch và cập nhật biểu đồ tiến độ',
-  '9.2': 'Quản lý phiên bản bản vẽ để công trường luôn dùng bản mới nhất có hiệu lực',
-  '1.1': 'Nghiên cứu hồ sơ thiết kế và bóc tách khối lượng từng hạng mục',
-  '6.1': 'Lập biện pháp thi công chi tiết (trình tự, thiết bị, an toàn, giao thông)',
-  '12.3': 'Đề xuất giải pháp kèm ưu nhược điểm, chi phí và thời gian',
-};

@@ -80,4 +80,4 @@ export function cellVisibility(responses: SurveyResponse[], f: Filter, min = MIN
   return { visible: true, n };
 }
 
-export const HIDDEN_TEXT = 'Chưa đủ 5 phản hồi để hiển thị';
+export const HIDDEN_TEXT = 'Fewer than 5 responses, not shown';

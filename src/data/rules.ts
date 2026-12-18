@@ -33,25 +33,26 @@ export interface DiagnosticRule {
 export const RULES: DiagnosticRule[] = [
   {
     id: 'R1',
-    condition: 'Self-efficacy tăng nhưng hành vi không đổi',
+    condition: 'self-efficacy rises but behaviour does not change',
     meaning:
-      'Kỹ sư đã học nhưng không áp dụng được. Rào cản là Opportunity (pillar 2: Human–AI working rules, trách nhiệm ký), không phải Ability.',
-    action: 'Sửa quy tắc làm việc, công cụ và thời gian trước khi thêm đào tạo.',
+      'Engineers learned but cannot apply it, so the barrier is Opportunity (pillar 2: Human–AI working rules, accountability), not Ability.',
+    action: 'Fix rules, tools and time before adding more training.',
     status: 'week8',
   },
   {
     id: 'R2',
-    condition: 'Hành vi thay đổi nhưng thriving giảm',
-    meaning: 'Chương trình đang tạo thêm áp lực.',
-    action: 'Xem lại cơ chế Time Dividend.',
+    condition: 'behaviour changes but thriving falls',
+    meaning: 'The programme is adding pressure.',
+    action: 'Review the Time Dividend mechanism.',
     status: 'week8',
   },
   {
     id: 'R3',
-    condition: 'Sau 3 tháng, tỷ lệ tham gia ở các dự án vùng xa thấp hơn các dự án còn lại',
-    meaning:
-      'Chương trình chưa tới được kỹ sư ở công trường xa. (Bản gốc so với văn phòng; bản mẫu không còn lựa chọn văn phòng nên so nhóm dự án vùng xa với các dự án còn lại.)',
-    action: 'Bổ sung champion tại công trường và rút ngắn các học phần.',
+    condition: 'after 3 months, participation at remote sites is lower than elsewhere',
+    meaning: 'The programme is not reaching engineers at remote sites.',
+    action: 'Add an on-site champion and shorter learning modules.',
+    // Draft rule, not in the Week 8 brief. Compares the remote region with the other regions
+    // because the survey no longer has an office option (see README).
     status: 'draft',
   },
 ];

@@ -30,7 +30,7 @@ export default function App() {
   return (
     <>
       <a className="skip-link" href="#main" onClick={(e) => { e.preventDefault(); document.getElementById('main')?.focus(); }}>
-        Bỏ qua tới nội dung chính
+        Skip to main content
       </a>
       <Header route={route} />
       <main id="main" tabIndex={-1}>

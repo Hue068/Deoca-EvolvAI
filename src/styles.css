@@ -176,7 +176,7 @@ fieldset:disabled .snippet-line { cursor: default; }
 .data-table thead th { background: var(--tint); color: var(--navy); }
 .bar-cell { display: flex; align-items: center; gap: 0.5rem; }
 .bar-cell .hbar { max-width: 200px; }
-.about-table td, .about-table th { min-width: 90px; }
+
 .refs li { margin-bottom: 0.5rem; }
 
 @media (max-width: 640px) {
@@ -204,3 +204,15 @@ main:focus { outline: none; }
 .source-table tbody th { font-weight: 500; }
 .doc-note { margin: 0.4rem 0 0; font-size: 0.9rem; }
 .data-table tfoot th, .data-table tfoot td { background: var(--tint); font-weight: 600; }
+.demo-badge { display: inline-block; background: var(--red); color: var(--white); font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; padding: 0.15rem 0.5rem; border-radius: 4px; margin-right: 0.5rem; vertical-align: middle; }
+h1 .demo-badge { font-size: 0.8rem; margin-left: 0.5rem; }
+.demo-banner.local { border-left-color: var(--navy); }
+.small { font-size: 0.85rem; }
+.about-table td, .about-table th { min-width: 0; }
+@media (max-width: 640px) {
+  .about-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .about-table, .about-table tbody, .about-table tr, .about-table th, .about-table td { display: block; width: 100%; }
+  .about-table tr { border: 1px solid var(--border); border-radius: 8px; margin-bottom: 0.75rem; padding: 0.5rem 0.75rem; }
+  .about-table th, .about-table td { border: none; padding: 0.25rem 0; }
+  .about-table td::before, .about-table th::before { content: attr(data-label); display: block; font-size: 0.75rem; font-weight: 700; color: var(--muted); text-transform: uppercase; }
+}

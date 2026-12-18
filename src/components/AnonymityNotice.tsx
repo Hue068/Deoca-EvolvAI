@@ -3,12 +3,13 @@ import { MIN_REPORTING_SIZE } from '../data/config';
 export default function AnonymityNotice() {
   return (
     <section className="notice" aria-labelledby="anon-title">
-      <h2 id="anon-title">Cam kết ẩn danh</h2>
+      <h2 id="anon-title">Anonymity promise</h2>
       <ul>
-        <li>Không hỏi tên, email hay mã nhân viên. Không ghi IP, không dùng cookie, không lưu thời điểm trả lời.</li>
-        <li>Chỉ hiển thị số liệu tổng hợp của nhóm từ {MIN_REPORTING_SIZE} phản hồi trở lên. Không có trang hay file nào liệt kê từng câu trả lời.</li>
-        <li>Kết quả không dùng để đánh giá cá nhân, không xếp hạng người, đội hay công trường.</li>
-        <li>Số giờ làm việc là số tự báo cáo và không bao giờ dùng để đánh giá cá nhân.</li>
+        <li>No name, email or employee ID. No IP address, no cookies, no time of answering.</li>
+        <li>Work location is asked only as a broad region, not a project.</li>
+        <li>Only group results from {MIN_REPORTING_SIZE} or more responses are shown. No page or file lists individual answers.</li>
+        <li>Results are never used to evaluate individuals, and people, teams or sites are never ranked.</li>
+        <li>Working hours are self-reported and never used to evaluate individuals.</li>
       </ul>
     </section>
   );

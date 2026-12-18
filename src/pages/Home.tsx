@@ -3,17 +3,17 @@ import AnonymityNotice from '../components/AnonymityNotice';
 export default function Home() {
   return (
     <div className="page narrow">
-      <h1>Đo lường chương trình chuyển đổi Human–AI</h1>
+      <h1>Measuring the Human–AI career transition</h1>
       <p className="lead">
-        Trang này hỗ trợ đề xuất Human–AI Career Transition Programme cho kỹ sư kỹ thuật của Deo Ca Group. Kỹ sư trả lời một
-        pulse survey ẩn danh vào các mốc baseline (tháng 0), tháng 6 và tháng 12. Hệ thống chỉ hiển thị kết quả tổng hợp
-        theo nhóm, để ban dự án thấy chương trình có đang giúp kỹ sư tự tin hơn, kiểm tra kết quả AI tốt hơn, dành thời
-        gian cho việc Category C và vẫn giữ được sức khỏe làm việc (thriving) hay không. Đây là bản mẫu dùng dữ liệu minh
-        họa.
+        This site supports the proposed Human–AI Career Transition Programme for technical engineers at Deo Ca Group.
+        Engineers answer a short anonymous pulse survey at baseline (month 0), month 6 and month 12. The site only shows
+        group results, so the programme team can see whether engineers are becoming more confident with AI, better at
+        checking AI output, spending more time on Category C work, and still thriving at work. This is a prototype with
+        illustrative data; it uses no internal Deo Ca data.
       </p>
       <div className="button-row">
-        <a className="btn btn-primary" href="#/survey">Làm khảo sát</a>
-        <a className="btn btn-secondary" href="#/results">Xem kết quả</a>
+        <a className="btn btn-primary" href="#/survey">Take the survey</a>
+        <a className="btn btn-secondary" href="#/results">View results</a>
       </div>
       <AnonymityNotice />
     </div>

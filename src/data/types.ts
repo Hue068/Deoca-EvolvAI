@@ -1,51 +1,38 @@
 // Shared types for the prototype.
 
 export type UserGroup = 'non_user' | 'user';
-/** Project (work location) ids. Labels and the "remote" flag are in LOCATIONS. */
-export type Location =
-  | 'hcm_tl_mt'
-  | 'hcm_lt'
-  | 'dd_tl'
-  | 'hn_cl'
-  | 'qn_pk'
-  | 'dai_ngai'
-  | 'hoang_lien'
-  | 'vinh_tt'
-  | 'thanh_hoa'
-  | 'hcm_tdm_ct'
-  | 'mt_ct'
-  | 'hoa_xuan';
+/**
+ * Work location = an illustrative REGION, not a single project.
+ * Listing real projects would make small groups easier to identify, so the survey
+ * only asks for a broad region. The grouping below is an assumption of the
+ * prototype and uses no internal Deo Ca data. `remote` is used by diagnostic rule 3.
+ *
+ * Example projects behind each region (for the team only, never shown in the survey):
+ *  - mountain: Dong Dang – Tra Linh, Huu Nghi – Chi Lang, Hoang Lien tunnel,
+ *              Vinh – Thanh Thuy, Quy Nhon – Pleiku
+ *  - central:  Thanh Hoa coastal road (component 1), Hoa Xuan interchange (Da Nang)
+ *  - south:    HCMC – Trung Luong – My Thuan, HCMC – Long Thanh, Dai Ngai 1 bridge,
+ *              HCMC – Thu Dau Mot – Chon Thanh, My Thuan – Can Tho
+ */
+export type Location = 'mountain' | 'central' | 'south';
+
+export const LOCATIONS: { id: Location; label: string; remote: boolean }[] = [
+  { id: 'mountain', label: 'Mountain and border region (remote sites)', remote: true },
+  { id: 'central', label: 'Central region', remote: false },
+  { id: 'south', label: 'Southern region', remote: false },
+];
+
 export type Round = 0 | 6 | 12;
 
 export const USER_GROUPS: { id: UserGroup; label: string }[] = [
-  { id: 'non_user', label: 'Chưa dùng AI (Non-user)' },
-  { id: 'user', label: 'Đã dùng AI (User)' },
-];
-
-/**
- * Work locations = the 12 projects.
- * `remote` is an ASSUMPTION of the prototype (mountain or border projects far from
- * head office), used only by diagnostic rule 3. Edit it here.
- */
-export const LOCATIONS: { id: Location; label: string; remote: boolean }[] = [
-  { id: 'hcm_tl_mt', label: 'Cao tốc TP.HCM – Trung Lương – Mỹ Thuận', remote: false },
-  { id: 'hcm_lt', label: 'Cao tốc TP.HCM – Long Thành', remote: false },
-  { id: 'dd_tl', label: 'Cao tốc Đồng Đăng – Trà Lĩnh', remote: true },
-  { id: 'hn_cl', label: 'Cao tốc Hữu Nghị – Chi Lăng', remote: true },
-  { id: 'qn_pk', label: 'Cao tốc Quy Nhơn – Pleiku', remote: true },
-  { id: 'dai_ngai', label: 'Cầu Đại Ngãi 1', remote: false },
-  { id: 'hoang_lien', label: 'Hầm Hoàng Liên', remote: true },
-  { id: 'vinh_tt', label: 'Cao tốc Vinh – Thanh Thủy', remote: true },
-  { id: 'thanh_hoa', label: 'Đường bộ ven biển Thanh Hóa, dự án thành phần 1 (Hoằng Thanh – Sầm Sơn)', remote: false },
-  { id: 'hcm_tdm_ct', label: 'Cao tốc TP.HCM – Thủ Dầu Một – Chơn Thành', remote: false },
-  { id: 'mt_ct', label: 'Cao tốc Mỹ Thuận – Cần Thơ', remote: false },
-  { id: 'hoa_xuan', label: 'Cụm nút giao thông cầu Hòa Xuân, TP. Đà Nẵng', remote: false },
+  { id: 'non_user', label: 'Non-user (has not used AI yet)' },
+  { id: 'user', label: 'User (already uses AI)' },
 ];
 
 export const ROUNDS: { id: Round; label: string }[] = [
-  { id: 0, label: 'Baseline tháng 0' },
-  { id: 6, label: 'Tháng 6' },
-  { id: 12, label: 'Tháng 12' },
+  { id: 0, label: 'Baseline (month 0)' },
+  { id: 6, label: 'Month 6' },
+  { id: 12, label: 'Month 12' },
 ];
 
 /**

@@ -12,24 +12,24 @@ export interface LikertItem {
   source: string;
 }
 
-export const LIKERT_LABELS = ['Rất không đồng ý', 'Không đồng ý', 'Trung lập', 'Đồng ý', 'Rất đồng ý'];
+export const LIKERT_LABELS = ['Strongly disagree', 'Disagree', 'Neutral', 'Agree', 'Strongly agree'];
 
 export const LIKERT_ITEMS: LikertItem[] = [
   // Thriving: vitality (adapted from Porath et al. 2012)
-  { id: 'vit1', scale: 'vitality', text: 'Trong công việc, tôi thấy mình có năng lượng.', source: 'Adapted from Porath et al. (2012), vitality' },
-  { id: 'vit2', scale: 'vitality', text: 'Tôi cảm thấy tỉnh táo và sẵn sàng khi bắt đầu ngày làm việc.', source: 'Adapted from Porath et al. (2012), vitality' },
-  { id: 'vit3', scale: 'vitality', text: 'Gần đây tôi thường cảm thấy kiệt sức vì công việc.', reverse: true, source: 'Group-written item (reverse-scored)' },
+  { id: 'vit1', scale: 'vitality', text: 'At work, I feel I have energy.', source: 'Adapted from Porath et al. (2012), vitality' },
+  { id: 'vit2', scale: 'vitality', text: 'I feel alert and ready when I start the working day.', source: 'Adapted from Porath et al. (2012), vitality' },
+  { id: 'vit3', scale: 'vitality', text: 'Recently I have often felt exhausted by my work.', reverse: true, source: 'Group-written item (reverse-scored)' },
   // Thriving: learning (adapted from Porath et al. 2012)
-  { id: 'lrn1', scale: 'learning', text: 'Tôi thấy mình đang học được điều mới trong công việc.', source: 'Adapted from Porath et al. (2012), learning' },
-  { id: 'lrn2', scale: 'learning', text: 'Tôi thấy mình đang phát triển và tiến bộ theo thời gian.', source: 'Adapted from Porath et al. (2012), learning' },
-  { id: 'lrn3', scale: 'learning', text: 'Công việc hiện tại giúp tôi nâng cao kỹ năng.', source: 'Adapted from Porath et al. (2012), learning' },
+  { id: 'lrn1', scale: 'learning', text: 'I am learning new things at work.', source: 'Adapted from Porath et al. (2012), learning' },
+  { id: 'lrn2', scale: 'learning', text: 'I feel I am developing and improving over time.', source: 'Adapted from Porath et al. (2012), learning' },
+  { id: 'lrn3', scale: 'learning', text: 'My current work helps me build my skills.', source: 'Adapted from Porath et al. (2012), learning' },
   // Clarity of future role (hygiene factor, Herzberg)
-  { id: 'clr1', scale: 'clarity', text: 'Tôi hiểu rõ vai trò của mình sẽ thay đổi thế nào khi công ty dùng AI.', source: 'Group-written questionnaire' },
-  { id: 'clr2', scale: 'clarity', text: 'Tôi biết công ty có lộ trình cho vị trí của tôi trong 1–2 năm tới.', source: 'Group-written questionnaire' },
+  { id: 'clr1', scale: 'clarity', text: 'I understand how my role will change as the company uses AI.', source: 'Group-written questionnaire' },
+  { id: 'clr2', scale: 'clarity', text: 'I know the company has a path for my position over the next 1–2 years.', source: 'Group-written questionnaire' },
   // Perceived fairness (Equity Theory)
-  { id: 'fair1', scale: 'fairness', text: 'Cơ hội học về AI được chia công bằng giữa các kỹ sư.', source: 'Group-written questionnaire (Equity Theory)' },
-  { id: 'fair2', scale: 'fairness', text: 'Kỹ sư ở công trường có cơ hội học ngang với kỹ sư ở văn phòng.', source: 'Group-written questionnaire (Equity Theory)' },
-  { id: 'fair3', scale: 'fairness', text: 'Nỗ lực học và áp dụng AI của tôi được ghi nhận công bằng.', source: 'Group-written questionnaire (Equity Theory)' },
+  { id: 'fair1', scale: 'fairness', text: 'Opportunities to learn about AI are shared fairly among engineers.', source: 'Group-written questionnaire (Equity Theory)' },
+  { id: 'fair2', scale: 'fairness', text: 'Engineers on site have the same chance to learn as engineers in the office.', source: 'Group-written questionnaire (Equity Theory)' },
+  { id: 'fair3', scale: 'fairness', text: 'My effort to learn and apply AI is recognised fairly.', source: 'Group-written questionnaire (Equity Theory)' },
 ];
 
 export interface SourceDoc {
@@ -55,78 +55,78 @@ export interface Exercise {
 export const EXERCISES: Exercise[] = [
   {
     id: 'ex1',
-    title: 'Bài 1: Biên bản nghiệm thu cốt thép bản mặt cầu',
+    title: 'Exercise 1: Rebar acceptance record for a bridge deck',
     source: {
-      title: 'Phiếu đo kiểm tra cốt thép tại hiện trường, nhịp số 2',
-      columns: ['Nội dung kiểm tra', 'Thiết kế', 'Đo thực tế'],
+      title: 'On-site rebar inspection sheet, span 2',
+      columns: ['Item checked', 'Design', 'Measured'],
       rows: [
-        ['Đường kính thép chủ', 'D16', 'D16'],
-        ['Khoảng cách thép chủ', '150 mm', '148–152 mm'],
-        ['Chiều dày lớp bê tông bảo vệ', '30 mm', '22–25 mm'],
-        ['Số thanh thép chủ trên 1 m', '7 thanh', '7 thanh'],
+        ['Main bar diameter', 'D16', 'D16'],
+        ['Main bar spacing', '150 mm', '148–152 mm'],
+        ['Concrete cover', '30 mm', '22–25 mm'],
+        ['Main bars per metre', '7 bars', '7 bars'],
       ],
-      note: 'Ghi chú của tư vấn giám sát: lớp bê tông bảo vệ chưa đạt, yêu cầu kê lại con kê trước khi nghiệm thu.',
+      note: 'Supervision consultant note: concrete cover not acceptable; re-fix spacers before acceptance.',
     },
-    intro: 'Dòng nào sai so với dữ liệu gốc?',
+    intro: 'Which line does not match the original data?',
     lines: [
-      'Hạng mục: cốt thép bản mặt cầu, nhịp số 2.',
-      'Đường kính thép chủ: thiết kế D16, thực tế D16. Đạt.',
-      'Khoảng cách thép chủ: thiết kế 150 mm, đo thực tế 148–152 mm. Đạt.',
-      'Chiều dày lớp bê tông bảo vệ: thiết kế 30 mm, đo thực tế 28–30 mm. Đạt.',
-      'Thành phần nghiệm thu: đại diện nhà thầu và tư vấn giám sát.',
+      'Item: bridge deck reinforcement, span 2.',
+      'Main bar diameter: design D16, measured D16. Pass.',
+      'Main bar spacing: design 150 mm, measured 148–152 mm. Pass.',
+      'Concrete cover: design 30 mm, measured 28–30 mm. Pass.',
+      'Acceptance attended by: contractor and supervision consultant.',
     ],
     answer: 3,
     explanation:
-      'Phiếu đo ghi lớp bê tông bảo vệ thực tế 22–25 mm và tư vấn giám sát đã ghi chưa đạt. AI chép sai thành 28–30 mm và kết luận "Đạt". Nếu ký biên bản này, phần cốt thép chưa đạt sẽ bị đổ bê tông che lấp.',
+      'The inspection sheet records a concrete cover of 22–25 mm and the consultant marked it as not acceptable. The AI copied it as 28–30 mm and wrote "Pass". If this record is signed, the faulty reinforcement will be hidden under poured concrete.',
   },
   {
     id: 'ex2',
-    title: 'Bài 2: Bảng tổng hợp khối lượng bê tông C30 trụ T1',
+    title: 'Exercise 2: C30 concrete quantity summary, pier T1',
     source: {
-      title: 'Biên bản xác nhận khối lượng theo phiếu giao bê tông',
-      columns: ['Cấu kiện', 'Số phiếu giao', 'Khối lượng (m³)'],
+      title: 'Quantity confirmation from concrete delivery tickets',
+      columns: ['Element', 'Delivery tickets', 'Volume (m³)'],
       rows: [
-        ['Bệ trụ T1', '6', '45'],
-        ['Thân trụ T1', '8', '60'],
-        ['Xà mũ T1', '5', '38'],
-        ['Tổng', '19', '143'],
+        ['Pier T1 footing', '6', '45'],
+        ['Pier T1 column', '8', '60'],
+        ['Pier T1 cap beam', '5', '38'],
+        ['Total', '19', '143'],
       ],
     },
-    intro: 'Dòng nào sai so với dữ liệu gốc?',
+    intro: 'Which line does not match the original data?',
     lines: [
-      'Bệ trụ T1: 45 m³.',
-      'Thân trụ T1: 60 m³.',
-      'Xà mũ T1: 48 m³.',
-      'Tổng khối lượng bê tông C30 trụ T1: 153 m³.',
-      'Căn cứ: 19 phiếu giao bê tông.',
+      'Pier T1 footing: 45 m³.',
+      'Pier T1 column: 60 m³.',
+      'Pier T1 cap beam: 48 m³.',
+      'Total C30 concrete, pier T1: 153 m³.',
+      'Basis: 19 concrete delivery tickets.',
     ],
     answer: 2,
     explanation:
-      'Biên bản gốc ghi xà mũ T1 là 38 m³, AI chép thành 48 m³. Tổng 153 m³ của AI cộng đúng theo số đã chép sai, nên chỉ đọc bản AI sẽ không thấy lỗi. Phải đối chiếu với số gốc (tổng đúng là 143 m³). Lỗi này đi thẳng vào hồ sơ thanh toán nếu không kiểm tra.',
+      'The original record gives 38 m³ for the cap beam; the AI copied 48 m³. The AI total of 153 m³ adds up correctly from its own wrong figure, so the error is invisible unless you compare with the source (the correct total is 143 m³). This error would go straight into the payment dossier.',
   },
   {
     id: 'ex3',
-    title: 'Bài 3: Báo cáo kết quả thí nghiệm độ chặt',
+    title: 'Exercise 3: Compaction test report',
     source: {
-      title: 'Kết quả thí nghiệm độ chặt lớp móng cấp phối đá dăm, Km 12+000 – Km 12+500',
-      columns: ['Vị trí', 'Độ chặt K đo được'],
+      title: 'Compaction test results, crushed-aggregate base, Km 12+000 – Km 12+500',
+      columns: ['Location', 'Measured compaction K'],
       rows: [
-        ['Km 12+100', '0,99'],
-        ['Km 12+250', '0,98'],
-        ['Km 12+400', '0,96'],
+        ['Km 12+100', '0.99'],
+        ['Km 12+250', '0.98'],
+        ['Km 12+400', '0.96'],
       ],
-      note: 'Yêu cầu thiết kế của đoạn này: K ≥ 0,98.',
+      note: 'Design requirement for this section: K ≥ 0.98.',
     },
-    intro: 'Dòng nào sai so với dữ liệu gốc?',
+    intro: 'Which line does not match the original data?',
     lines: [
-      'Hạng mục: lớp móng cấp phối đá dăm, Km 12+000 – Km 12+500.',
-      'Số điểm thí nghiệm: 3 điểm.',
-      'Yêu cầu thiết kế: K ≥ 0,98.',
-      'Kết quả: cả 3 điểm đều đạt yêu cầu độ chặt.',
-      'Đơn vị thí nghiệm: phòng thí nghiệm hiện trường của dự án.',
+      'Item: crushed-aggregate base course, Km 12+000 – Km 12+500.',
+      'Number of test points: 3.',
+      'Design requirement: K ≥ 0.98.',
+      'Result: all 3 points meet the compaction requirement.',
+      'Testing by: the project site laboratory.',
     ],
     answer: 3,
     explanation:
-      'Điểm Km 12+400 có K = 0,96, thấp hơn yêu cầu 0,98, nên không thể kết luận cả 3 điểm đạt. Đoạn quanh Km 12+400 cần lu lèn bổ sung và thí nghiệm lại.',
+      'At Km 12+400 the compaction is K = 0.96, below the 0.98 requirement, so the report cannot say all 3 points pass. The section around Km 12+400 needs more rolling and a new test.',
   },
 ];

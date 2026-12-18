@@ -1,4 +1,4 @@
-import { HEADCOUNT_BY_LOCATION } from '../data/config';
+import { HEADCOUNT_BY_LOCATION, MIN_REPORTING_SIZE } from '../data/config';
 import { RULES, THRESHOLDS, type DiagnosticRule } from '../data/rules';
 import { LOCATIONS, type Round, type SurveyResponse } from '../data/types';
 import { surveyMetric } from './metrics';
@@ -12,7 +12,7 @@ export interface RuleResult {
   evidence: string;
 }
 
-const fmt = (v: number, d = 0) => v.toLocaleString('vi-VN', { minimumFractionDigits: d, maximumFractionDigits: d });
+const fmt = (v: number, d = 0) => v.toLocaleString('en-US', { minimumFractionDigits: d, maximumFractionDigits: d });
 const signed = (v: number, d = 0) => `${v >= 0 ? '+' : ''}${fmt(v, d)}`;
 
 function delta(responses: SurveyResponse[], f: Filter, key: Parameters<typeof surveyMetric>[2]) {
@@ -45,13 +45,13 @@ export function evaluateRules(responses: SurveyResponse[], f: Filter): RuleResul
     const seD = delta(responses, cell, 'seUse');
     const bD = delta(responses, cell, 'timeShift');
     if (atBaseline || seD === null || bD === null) {
-      results.push({ rule, state: 'insufficient', evidence: atBaseline ? 'Cần một đợt đo sau baseline để so sánh.' : 'Chưa đủ dữ liệu (dưới 5 phản hồi ở đợt này hoặc ở baseline).' });
+      results.push({ rule, state: 'insufficient', evidence: atBaseline ? 'Needs a round after baseline to compare.' : 'Not enough data (fewer than 5 responses in this round or at baseline).' });
     } else {
       const triggered = seD >= THRESHOLDS.seRisePoints && bD < THRESHOLDS.behaviourChangePct;
       results.push({
         rule,
         state: triggered ? 'triggered' : 'not_triggered',
-        evidence: `Self-efficacy (dùng AI) ${signed(seD)} điểm so với baseline; thời gian chuyển sang Category C ${signed(bD, 1)} điểm %.`,
+        evidence: `Self-efficacy (using AI) ${signed(seD)} points vs baseline; time shifted to Category C ${signed(bD, 1)} percentage points.`,
       });
     }
   }
@@ -62,13 +62,13 @@ export function evaluateRules(responses: SurveyResponse[], f: Filter): RuleResul
     const bD = delta(responses, cell, 'timeShift');
     const tD = thrivingDelta(responses, cell);
     if (atBaseline || bD === null || tD === null) {
-      results.push({ rule, state: 'insufficient', evidence: atBaseline ? 'Cần một đợt đo sau baseline để so sánh.' : 'Chưa đủ dữ liệu (dưới 5 phản hồi ở đợt này hoặc ở baseline).' });
+      results.push({ rule, state: 'insufficient', evidence: atBaseline ? 'Needs a round after baseline to compare.' : 'Not enough data (fewer than 5 responses in this round or at baseline).' });
     } else {
       const triggered = bD >= THRESHOLDS.behaviourChangePct && tD <= THRESHOLDS.thrivingFall;
       results.push({
         rule,
         state: triggered ? 'triggered' : 'not_triggered',
-        evidence: `Thời gian chuyển sang Category C ${signed(bD, 1)} điểm %; thriving (vitality và learning) ${signed(tD, 2)} trên thang 1–5.`,
+        evidence: `Time shifted to Category C ${signed(bD, 1)} percentage points; thriving (vitality and learning) ${signed(tD, 2)} on the 1–5 scale.`,
       });
     }
   }
@@ -76,26 +76,26 @@ export function evaluateRules(responses: SurveyResponse[], f: Filter): RuleResul
   // Rule 3 (draft): participation, so it looks at all user groups for the round.
   {
     const rule = RULES[2];
+    const rate = (remote: boolean) => {
+      const locs = LOCATIONS.filter((l) => l.remote === remote);
+      const n = selectResponses(responses, { round, group: 'all', location: 'all' }).filter((r) =>
+        locs.some((l) => l.id === r.location),
+      ).length;
+      const headcount = locs.reduce((s, l) => s + HEADCOUNT_BY_LOCATION[l.id], 0);
+      return { n, rate: n / headcount };
+    };
+    const others = rate(false);
+    const far = rate(true);
     if (round < THRESHOLDS.remoteRuleFromRound) {
-      results.push({ rule, state: 'insufficient', evidence: 'Quy tắc này áp dụng từ đợt đo sau 3 tháng (tháng 6 trở đi).' });
+      results.push({ rule, state: 'insufficient', evidence: 'This rule applies from the first round after 3 months (month 6 onwards).' });
+    } else if (far.n < MIN_REPORTING_SIZE || others.n < MIN_REPORTING_SIZE) {
+      // Same as rules 1 and 2: below the minimum size we draw no conclusion either way.
+      results.push({ rule, state: 'insufficient', evidence: `Not enough data (fewer than ${MIN_REPORTING_SIZE} responses at remote sites or elsewhere).` });
     } else {
-      const rate = (remote: boolean) => {
-        const locs = LOCATIONS.filter((l) => l.remote === remote);
-        const n = selectResponses(responses, { round, group: 'all', location: 'all' }).filter((r) =>
-          locs.some((l) => l.id === r.location),
-        ).length;
-        const headcount = locs.reduce((s, l) => s + HEADCOUNT_BY_LOCATION[l.id], 0);
-        return { n, rate: n / headcount };
-      };
-      const others = rate(false);
-      const far = rate(true);
-      const triggered = far.rate < others.rate;
-      // Only the comparison is shown; each rate itself obeys the size rule.
-      const text = (x: { n: number; rate: number }) => (x.n >= 5 ? `${fmt(100 * x.rate)}%` : 'chưa đủ 5 phản hồi để hiển thị tỷ lệ');
       results.push({
         rule,
-        state: triggered ? 'triggered' : 'not_triggered',
-        evidence: `Tỷ lệ tham gia đợt tháng ${round}: các dự án vùng xa ${text(far)}, các dự án còn lại ${text(others)}.`,
+        state: far.rate < others.rate ? 'triggered' : 'not_triggered',
+        evidence: `Participation in month ${round}: remote sites ${fmt(100 * far.rate)}%, other regions ${fmt(100 * others.rate)}%.`,
       });
     }
   }

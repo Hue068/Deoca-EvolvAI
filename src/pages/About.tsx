@@ -1,6 +1,9 @@
 import { INDICATORS, PILLARS } from '../data/indicators';
 import { RULES } from '../data/rules';
 import { CATEGORY_LABELS, SURVEY_TASKS, TASK_AREAS, type Category } from '../data/tasks';
+import { LOCATIONS } from '../data/types';
+
+const DIRECTION = { up: 'Higher is better', down: 'Lower is better', neutral: 'Read in context' } as const;
 
 export default function About() {
   const counts = TASK_AREAS.flatMap((a) => a.tasks).reduce<Record<string, number>>((acc, t) => {
@@ -9,96 +12,98 @@ export default function About() {
   }, {});
   return (
     <div className="page">
-      <h1>Cách đo các chỉ số</h1>
+      <h1>How we measure</h1>
       <p className="lead">
-        Mỗi chỉ số dưới đây được đọc từ một file cấu hình duy nhất (src/data/indicators.ts). Các thang đo là{' '}
-        <em>adapted from</em> Bandura (2006), Porath et al. (2012) và bảng hỏi do nhóm tự viết, chưa được kiểm định cho bối
-        cảnh Deo Ca.
+        Each indicator below is measured as described. The scales are <em>adapted from</em> Bandura (2006), Porath et al.
+        (2012) and a group-written questionnaire. This is a prototype: it uses illustrative data and no internal Deo Ca
+        data.
       </p>
 
-      <div className="table-wrap">
-        <table className="data-table about-table">
-          <caption className="sr-only">Danh sách chỉ số, cách đo, thời điểm đo và nguồn thang đo</caption>
-          <thead>
-            <tr>
-              <th scope="col">#</th>
-              <th scope="col">Chỉ số</th>
-              <th scope="col">Pillar</th>
-              <th scope="col">AMO</th>
-              <th scope="col">Cách đo</th>
-              <th scope="col">Khi nào</th>
-              <th scope="col">Đơn vị</th>
-              <th scope="col">Nguồn thang đo</th>
+      <table className="data-table about-table">
+        <caption className="sr-only">Indicators, how and when they are measured, and the source of each scale</caption>
+        <thead>
+          <tr>
+            <th scope="col">#</th>
+            <th scope="col">Indicator</th>
+            <th scope="col">Pillar / AMO</th>
+            <th scope="col">How and when</th>
+            <th scope="col">Source</th>
+          </tr>
+        </thead>
+        <tbody>
+          {INDICATORS.map((i) => (
+            <tr key={i.id}>
+              <th scope="row" data-label="#">{i.id}</th>
+              <td data-label="Indicator">
+                <strong>{i.construct}</strong>
+                <br />
+                {i.nameEn}
+                <br />
+                <span className="muted small">
+                  {i.unit} · {DIRECTION[i.direction]}
+                </span>
+              </td>
+              <td data-label="Pillar / AMO">
+                {i.pillars.join(', ')}
+                <br />
+                <span className="muted small">{i.amo}</span>
+              </td>
+              <td data-label="How and when">
+                {i.howMeasured}
+                <br />
+                <span className="muted small">{i.whenMeasured}</span>
+              </td>
+              <td data-label="Source" className="small">{i.adaptedFrom}</td>
             </tr>
-          </thead>
-          <tbody>
-            {INDICATORS.map((i) => (
-              <tr key={i.id}>
-                <th scope="row">{i.id}</th>
-                <td>
-                  <strong>{i.construct}</strong>
-                  <br />
-                  {i.nameVi}
-                  <br />
-                  <span className="muted" lang="en">{i.nameEn}</span>
-                </td>
-                <td>{i.pillars.join(', ')}</td>
-                <td>{i.amo}</td>
-                <td lang="en">{i.howMeasured}</td>
-                <td lang="en">{i.whenMeasured}</td>
-                <td>
-                  {i.unit}
-                  <br />
-                  <span className="muted">
-                    {i.direction === 'up' ? 'Tăng là tốt' : i.direction === 'down' ? 'Giảm là tốt' : 'Đọc theo ngữ cảnh'}
-                  </span>
-                </td>
-                <td lang="en">{i.adaptedFrom}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
-      <p className="muted">
-        S1 và S2 là chỉ số bổ sung cho dashboard, không nằm trong bảng 13 chỉ số. AMO được gán theo giả định của bản mẫu,
-        cần đối chiếu với đề xuất. {Object.entries(PILLARS).map(([k, v]) => `${k}: ${v.replace(/^P\d /, '')}`).join('; ')}.
+          ))}
+        </tbody>
+      </table>
+      <p className="muted small">
+        S1 and S2 are supplementary dashboard views built from the survey. Pillars:{' '}
+        {Object.values(PILLARS).join('; ')}.
       </p>
 
       <h2>Diagnostic rules</h2>
       <ol>
         {RULES.map((r) => (
           <li key={r.id}>
-            Nếu {r.condition.toLowerCase()}: {r.meaning} <strong>Hành động: {r.action}</strong>
-            {r.status === 'draft' && <span className="tag">Draft, chưa có trong Week 8</span>}
+            If {r.condition}: {r.meaning} <strong>Action: {r.action}</strong>
           </li>
         ))}
       </ol>
 
-      <h2>Phân loại công việc</h2>
+      <h2>Work regions</h2>
+      <p>
+        To protect anonymity, the survey asks for a broad region rather than a project:{' '}
+        {LOCATIONS.map((l) => l.label).join('; ')}. The grouping is illustrative.
+      </p>
+
+      <h2>Task classification</h2>
       <ul>
         {(['A', 'B', 'C', 'A+C', 'B+C'] as Category[]).map((c) => (
           <li key={c}>
-            {CATEGORY_LABELS[c]}: {counts[c] ?? 0} việc
+            {CATEGORY_LABELS[c]}: {counts[c] ?? 0} tasks
           </li>
         ))}
       </ul>
       <p>
-        Phần self-efficacy của khảo sát hỏi {SURVEY_TASKS.length} việc đại diện (Category A và B), mỗi việc hai câu: tự tin
-        dùng AI và tự tin kiểm tra kết quả AI. Việc Category C không hỏi vì AI không làm thay được. Danh sách sửa trong
-        src/data/tasks.ts.
+        The self-efficacy section asks about {SURVEY_TASKS.length} representative Category A and B tasks, with two
+        questions each: confidence in using AI and confidence in checking AI output. Category C tasks are not included
+        because AI cannot do them.
       </p>
       <details>
-        <summary>Xem toàn bộ 61 việc</summary>
+        <summary>Show all 61 tasks</summary>
         {TASK_AREAS.map((a) => (
           <div key={a.id}>
             <h3>
-              {a.id}. <span lang="en">{a.name}</span>
+              {a.id}. {a.name}
             </h3>
             <ul>
               {a.tasks.map((t) => (
                 <li key={t.id}>
-                  {t.id} <span lang="en">{t.task}</span> <span className="tag">{t.category === 'A+C' || t.category === 'B+C' ? `Mixed (${t.category.replace('+', ' + ')})` : t.category}</span>
-                  {t.whyHuman.length > 0 && <span className="muted"> · Cần con người: {t.whyHuman.join(', ')}</span>}
+                  {t.id} {t.task}{' '}
+                  <span className="tag">{t.category === 'A+C' || t.category === 'B+C' ? `Mixed (${t.category.replace('+', ' + ')})` : t.category}</span>
+                  {t.whyHuman.length > 0 && <span className="muted"> · Human needed for: {t.whyHuman.join(', ')}</span>}
                 </li>
               ))}
             </ul>
@@ -106,7 +111,7 @@ export default function About() {
         ))}
       </details>
 
-      <h2>Nguồn tham khảo</h2>
+      <h2>References</h2>
       <ul className="refs">
         <li>
           Bandura, A 2006, &lsquo;Guide for constructing self-efficacy scales&rsquo;, in F Pajares &amp; T Urdan (eds),{' '}
